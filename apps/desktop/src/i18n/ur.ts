@@ -45,7 +45,7 @@ export const ur = defineLocale({
     delete: 'حذف کریں',
     docs: 'دستاویزات',
     done: 'مکمل',
-    tryHint: term => `کوشش کریں “${term}”`,
+    tryHint: term => `کوشش کریں “${term}”`
   },
   fileMenu: {
     revealFinder: 'Finder میں دکھائیں',
@@ -60,18 +60,19 @@ export const ur = defineLocale({
     renameLabel: 'نیا نام',
     deleteTitle: name => `کیا آپ ${name} حذف کرنا چاہتے ہیں؟`,
     deleteBody: 'یہ ٹریش میں منتقل ہو جائے گا — آپ اسے وہاں سے بحال کر سکتے ہیں۔',
-    pathCopied: 'مسیر نقل شدہ',
+    pathCopied: 'مسیر نقل شدہ'
   },
   notifications: {
     errors: {
       elevenLabsRejectedKey: 'ElevenLabs نے API کلید کو مسترد کر دیا (401)۔',
       gatewayAuthFailed: 'Gateway کی تصدیق ناکام ہوئی — اپنی API_SERVER_KEY چیک کریں۔',
-      methodNotAllowed: 'ڈیسک ٹاپ بیک اینڈ نے یہ درخواست مسترد کر دی (405 Method Not Allowed)۔ OpenAmer Desktop کو دوبارہ شروع کرکے دوبارہ کوشش کریں۔',
+      methodNotAllowed:
+        'ڈیسک ٹاپ بیک اینڈ نے یہ درخواست مسترد کر دی (405 Method Not Allowed)۔ OpenAmer Desktop کو دوبارہ شروع کرکے دوبارہ کوشش کریں۔',
       microphonePermission: 'مائیکروفون کی اجازت نہ دی گئی۔',
       openaiRejectedApiKey: 'OpenAI نے API کلید کو مسترد کر دیا۔',
       openaiTtsNeedsKey: 'OpenAI TTS کے لیے VOICE_TOOLS_OPENAI_KEY یا OPENAI_API_KEY درکار ہے۔',
       elevenLabsNeedsKey: 'ElevenLabs STT کو ELEVENLABS_API_KEY کی ضرورت ہے۔',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI نے API کلید (${status} invalid_api_key) مسترد کر دی۔`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI نے API کلید (${status} invalid_api_key) مسترد کر دی۔`
     },
     voice: {
       configureSpeechToText: 'وائس موڈ استعمال کرنے کے لیے اسپیچ-ٹو-ٹیکسٹ ترتیب دیں۔',
@@ -90,7 +91,7 @@ export const ur = defineLocale({
       transcriptionFailed: 'وائس ٹرانسکرپشن ناکام',
       transcriptionUnavailable: 'وائس ٹرانسکرپشن ابھی دستیاب نہیں ہے۔',
       tryRecordingAgain: 'دوبارہ ریکارڈنگ کی کوشش کریں۔',
-      unavailable: 'وائس دستیاب نہیں',
+      unavailable: 'وائس دستیاب نہیں'
     },
     native: {
       approvalTitle: 'منظوری درکار ہے',
@@ -103,7 +104,7 @@ export const ur = defineLocale({
       turnErrorTitle: 'ٹرن ناکام',
       backgroundDoneTitle: 'پس منظری کام مکمل',
       backgroundFailedTitle: 'پس منظری کام ناکام',
-      creditsTitle: 'کریڈٹس',
+      creditsTitle: 'کریڈٹس'
     },
     region: 'اطلاعات',
     hide: 'چھپائیں',
@@ -115,12 +116,13 @@ export const ur = defineLocale({
     copyDetail: 'تفصیل کاپی کریں',
     copyDetailFailed: 'نوٹیفکیشن کی تفصیل کاپی نہیں ہو سکی',
     backendOutOfDateTitle: 'بیک اینڈ پرانا ہے',
-    backendOutOfDateMessage: 'آپ کا OpenAmer بیک اینڈ اس ڈیسک ٹاپ بنڈل سے پرانا ہے اور صحیح کام نہیں کر سکتا۔ انہیں ہم آہنگ کرنے کے لیے اپ ڈیٹ کریں۔',
+    backendOutOfDateMessage:
+      'آپ کا OpenAmer بیک اینڈ اس ڈیسک ٹاپ بنڈل سے پرانا ہے اور صحیح کام نہیں کر سکتا۔ انہیں ہم آہنگ کرنے کے لیے اپ ڈیٹ کریں۔',
     installMethodUnsupportedTitle: 'غیر معاون تنصیب کا طریقہ',
     updateOpenAmer: 'OpenAmer اپ ڈیٹ کریں',
     updateReadyTitle: 'اپ ڈیٹ تیار ہے',
     updateReadyMessage: count => `${count} نئی تبدیلی${count === 1 ? '' : 's'} دستیاب ہے۔`,
-    seeWhatsNew: "نیا کیا ہے دیکھیں",
+    seeWhatsNew: 'نیا کیا ہے دیکھیں'
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer کریڈٹس ختم ہو گئے',
@@ -128,7 +130,7 @@ export const ur = defineLocale({
     openBilling: 'بلنگ کھولیں',
     addCredits: 'کریڈٹس شامل کریں',
     dismiss: 'بند کریں',
-    titleProvider: provider => `کریڈٹ ختم — ${provider}`,
+    titleProvider: provider => `کریڈٹ ختم — ${provider}`
   },
   titlebar: {
     hideSidebar: 'سائیڈ بار چھپائیں',
@@ -145,7 +147,7 @@ export const ur = defineLocale({
     openStarmap: 'میموری گراف کھولیں',
     openKeybinds: 'کی بورڈ شارٹ کٹس',
     layoutEditor: 'لے آؤٹ ایڈیٹر',
-    layoutEditorTitle: 'لے آؤٹ ایڈیٹر — ⌘-کلک لے آؤٹ ری سیٹ کرتا ہے',
+    layoutEditorTitle: 'لے آؤٹ ایڈیٹر — ⌘-کلک لے آؤٹ ری سیٹ کرتا ہے'
   },
   keybinds: {
     actions: {
@@ -225,7 +227,7 @@ export const ur = defineLocale({
       'composer.queue': 'پیغام کی قطار',
       'composer.sendQueued': 'اگلا قطار شدہ ٹرن بھیجیں',
       'composer.mention': 'فائلیں، فولڈرز، URLs کا حوالہ',
-      'composer.slash': 'سلیش کمانڈ پیلیٹ',
+      'composer.slash': 'سلیش کمانڈ پیلیٹ'
     },
     set: 'سیٹ کریں',
     categories: {
@@ -233,7 +235,7 @@ export const ur = defineLocale({
       profiles: 'پروفائلز',
       session: 'سیشن',
       navigation: 'نیویگیشن',
-      view: 'ویو',
+      view: 'ویو'
     },
     title: 'کی بورڈ شارٹ کٹس',
     subtitle: open => `ایک شارٹ کٹ پر کلک کریں اسے دوبارہ بائنڈ کرنے کے لیے · ${open} اس پینل کو دوبارہ کھولتا ہے۔`,
@@ -242,7 +244,7 @@ export const ur = defineLocale({
     reset: 'ڈیفالٹ پر ری سیٹ کریں',
     resetAll: 'سب ری سیٹ کریں',
     pressKey: 'کسی کلید کو دبائیں…',
-    conflictWith: label => `یہ بھی بائنڈ ہے “${label}”`,
+    conflictWith: label => `یہ بھی بائنڈ ہے “${label}”`
   },
   settings: {
     plugins: {
@@ -250,10 +252,11 @@ export const ur = defineLocale({
       kinds: {
         bundled: 'بنڈل شدہ',
         disk: 'ڈسک پر',
-        runtime: 'رن ٹائم',
+        runtime: 'رن ٹائم'
       },
       title: 'ڈیسک ٹاپ پلگ انز',
-      blurb: 'اس ایپ میں لوڈ کی گئی UI ایکسٹینشنز — جو بلڈ کے ساتھ شامل ہیں، یا desktop-plugins فولڈر میں رکھی گئی ہیں (بشمول وہ جو OpenAmer لکھتا ہے)۔ غیر فعال کرنے سے پلگ ان لائیو ان لوڈ ہو جاتا ہے اور ری اسٹارٹ کے بعد بھی برقرار رہتا ہے۔',
+      blurb:
+        'اس ایپ میں لوڈ کی گئی UI ایکسٹینشنز — جو بلڈ کے ساتھ شامل ہیں، یا desktop-plugins فولڈر میں رکھی گئی ہیں (بشمول وہ جو OpenAmer لکھتا ہے)۔ غیر فعال کرنے سے پلگ ان لائیو ان لوڈ ہو جاتا ہے اور ری اسٹارٹ کے بعد بھی برقرار رہتا ہے۔',
       count: n => `${n} نصب شدہ`,
       openFolder: 'پلگ ان فولڈر کھولیں',
       rescan: 'دوبارہ اسکین کریں',
@@ -261,48 +264,50 @@ export const ur = defineLocale({
       enable: 'فعال کریں',
       disable: 'غیر فعال کریں',
       failed: 'ناکام',
-      manage: 'ایجنٹ پلگ انز کا انتظام کریں',
+      manage: 'ایجنٹ پلگ انز کا انتظام کریں'
     },
     notifications: {
       title: 'اطلاعات',
-      intro: 'نیٹو ڈیسک ٹاپ نوٹیفیکیشنز، ایپ کے اندر ٹواسٹس سے الگ۔ یہ ڈیوائس کے مقامی ہیں—ہر کمپیوٹر اپنی ترتیبات رکھتا ہے۔',
+      intro:
+        'نیٹو ڈیسک ٹاپ نوٹیفیکیشنز، ایپ کے اندر ٹواسٹس سے الگ۔ یہ ڈیوائس کے مقامی ہیں—ہر کمپیوٹر اپنی ترتیبات رکھتا ہے۔',
       enableAll: 'اطلاعات فعال کریں',
       enableAllDesc: 'مرکزی سوئچ۔ اسے بند کر کے نیچے دی گئی تمام اطلاعات خاموش کریں۔',
       focusedHint: 'تکمیل کی اطلاعات صرف اس وقت آتی ہیں جب OpenAmer پس منظر میں ہو۔',
       kinds: {
         approval: {
           label: 'منظوری درکار ہے',
-          description: 'ایک کمانڈ آپ کی منظوری یا مسترد کرنے کا انتظار کر رہا ہے۔',
+          description: 'ایک کمانڈ آپ کی منظوری یا مسترد کرنے کا انتظار کر رہا ہے۔'
         },
         input: {
           label: 'اندراج درکار ہے',
-          description: 'OpenAmer نے سوال پوچھا ہے یا اسے پاس ورڈ یا خفیہ کلید درکار ہے۔',
+          description: 'OpenAmer نے سوال پوچھا ہے یا اسے پاس ورڈ یا خفیہ کلید درکار ہے۔'
         },
         turnDone: {
           label: 'جواب تیار ہے',
-          description: 'ایک ٹرن ختم ہوا جب OpenAmer پس منظر میں تھا۔',
+          description: 'ایک ٹرن ختم ہوا جب OpenAmer پس منظر میں تھا۔'
         },
         turnError: {
           label: 'ٹرن ناکام ہوا',
-          description: 'ایک ٹرن خرابی کے ساتھ ختم ہوا۔',
+          description: 'ایک ٹرن خرابی کے ساتھ ختم ہوا۔'
         },
         backgroundDone: {
           label: 'پس منظر کا کام مکمل ہوا',
-          description: 'پس منظر میں چلایا گیا ٹرمنل کمانڈ مکمل ہو گیا۔',
+          description: 'پس منظر میں چلایا گیا ٹرمنل کمانڈ مکمل ہو گیا۔'
         },
         credits: {
           label: 'کریڈٹ اطلاعات',
-          description: 'کریڈٹ رسائی رکھی گئی ہے یا بحال کر دی گئی ہے۔',
-        },
+          description: 'کریڈٹ رسائی رکھی گئی ہے یا بحال کر دی گئی ہے۔'
+        }
       },
       test: 'ٹیسٹ اطلاع بھیجیں',
       testTitle: 'OpenAmer',
       testBody: 'اطلاعات کام کر رہی ہیں۔',
-      testSent: 'ٹیسٹ بھیج دیا گیا۔ اگر کچھ نظر نہ آئے تو آپریٹنگ سسٹم کی اطلاع کی اجازت اور فوکس/پریشان نہ کریں چیک کریں۔',
+      testSent:
+        'ٹیسٹ بھیج دیا گیا۔ اگر کچھ نظر نہ آئے تو آپریٹنگ سسٹم کی اطلاع کی اجازت اور فوکس/پریشان نہ کریں چیک کریں۔',
       testUnsupported: 'یہ سسٹم مقامی اطلاعیات کو سپورٹ نہیں کرتا۔',
       completionSoundTitle: 'مکملیت کی آواز',
       completionSoundDesc: 'ایجنٹ کا کام مکمل ہونے پر بجائے گا۔ پری سیٹ منتخب کریں اور یہاں سنیں۔',
-      completionSoundPreview: 'پیش نظارہ',
+      completionSoundPreview: 'پیش نظارہ'
     },
     sections: {
       model: 'ماڈل',
@@ -312,7 +317,7 @@ export const ur = defineLocale({
       safety: 'حفاظت',
       memory: 'یادداشت اور سیاق',
       voice: 'آواز',
-      advanced: 'اعلیٰ درجے کی ترتیبات',
+      advanced: 'اعلیٰ درجے کی ترتیبات'
     },
     searchPlaceholder: {
       about: 'OpenAmer ڈیسک ٹاپ کے بارے میں',
@@ -320,7 +325,7 @@ export const ur = defineLocale({
       gateway: 'گیٹ‌وے کنکشن...',
       keys: 'API کیز تلاش کریں...',
       mcp: 'MCP سرورز تلاش کریں...',
-      sessions: 'آرکائیو شدہ سیشنز تلاش کریں...',
+      sessions: 'آرکائیو شدہ سیشنز تلاش کریں...'
     },
     closeSettings: 'سیٹنگز بند کریں',
     exportConfig: 'کنفیگ ایکسپورٹ کریں',
@@ -344,11 +349,12 @@ export const ur = defineLocale({
       about: 'بارے میں',
       billing: 'بلنگ',
       notifications: 'اطلاعات',
-      plugins: 'پلگ انز',
+      plugins: 'پلگ انز'
     },
     appearance: {
       embedsTitle: 'ان لائن ایمبیڈز',
-      embedsDesc: 'خوبصورت پیش نظارے تیسرے فریقوں کی سائٹس (YouTube, X, …) سے لوڈ ہوتے ہیں۔ پوچھنے پر ہر ایک کی اجازت تک پلیس ہولڈر دکھایا جاتا ہے؛ ہمیشہ انہیں خودکار طور پر لوڈ کرتا ہے؛ بند رکھنے پر سادہ لنکس رہتے ہیں۔',
+      embedsDesc:
+        'خوبصورت پیش نظارے تیسرے فریقوں کی سائٹس (YouTube, X, …) سے لوڈ ہوتے ہیں۔ پوچھنے پر ہر ایک کی اجازت تک پلیس ہولڈر دکھایا جاتا ہے؛ ہمیشہ انہیں خودکار طور پر لوڈ کرتا ہے؛ بند رکھنے پر سادہ لنکس رہتے ہیں۔',
       embedsAsk: 'پوچھیں',
       embedsAlways: 'ہمیشہ',
       embedsOff: 'بند',
@@ -359,7 +365,8 @@ export const ur = defineLocale({
       themeTitle: 'تھیم',
       themeDesc: 'صرف ڈیسک ٹاپ پیلیٹس۔ منتخب موڈ ان کے اوپر لاگو کیا جاتا ہے۔',
       installTitle: 'VS Code سے انسٹال کریں',
-      installDesc: 'مارکیٹ پلیس ایکسٹینشن آئی ڈی پیسٹ کریں (مثلاً dracula-theme.theme-dracula) تاکہ اس کا کلر تھیم ڈیسک ٹاپ پیلیٹ میں تبدیل کیا جا سکے۔',
+      installDesc:
+        'مارکیٹ پلیس ایکسٹینشن آئی ڈی پیسٹ کریں (مثلاً dracula-theme.theme-dracula) تاکہ اس کا کلر تھیم ڈیسک ٹاپ پیلیٹ میں تبدیل کیا جا سکے۔',
       installButton: 'انسٹال کریں',
       installing: 'انسٹال ہو رہا ہے…',
       installError: 'یہ تھیم انسٹال نہیں ہو سکی۔',
@@ -367,8 +374,10 @@ export const ur = defineLocale({
       importedBadge: 'درآمد شدہ',
       pet: {
         title: 'پیٹ',
-        intro: 'ایک متحرک پیٹ ڈیکس ماسکاٹ اپنائیپ کے اوپر تیرے اور اپنائیپ کی کام کا ردِعمل دے — ٹولز چلتے ہوں تو دوڑے، کامیابی پر خوشی منائے اور خرابی پر ناراض ہو۔',
-        restartHint: 'پیٹ کو تیزی سے دوبارہ چلانے کی ضرورت ہے — چلتی ایپ اس سے پہلے شروع کی گئی تھی۔ OpenAmer بند کرکے دوبارہ کھولیں، پھر یہاں واپس آئیں۔',
+        intro:
+          'ایک متحرک پیٹ ڈیکس ماسکاٹ اپنائیپ کے اوپر تیرے اور اپنائیپ کی کام کا ردِعمل دے — ٹولز چلتے ہوں تو دوڑے، کامیابی پر خوشی منائے اور خرابی پر ناراض ہو۔',
+        restartHint:
+          'پیٹ کو تیزی سے دوبارہ چلانے کی ضرورت ہے — چلتی ایپ اس سے پہلے شروع کی گئی تھی۔ OpenAmer بند کرکے دوبارہ کھولیں، پھر یہاں واپس آئیں۔',
         on: 'آن',
         off: 'آف',
         scaleTitle: 'سائز',
@@ -400,16 +409,18 @@ export const ur = defineLocale({
         adoptFailed: slug => `${slug} کو اپنانے میں ناکامی`,
         uninstallFailed: slug => `${slug} کو ان انسٹال کرنے میں ناکامی`,
         renameFailed: slug => `${slug} کا نام تبدیل کرنے میں ناکامی`,
-        exportFailed: slug => `${slug} کو ایکسپورٹ کرنے میں ناکامی`,
+        exportFailed: slug => `${slug} کو ایکسپورٹ کرنے میں ناکامی`
       },
       title: 'ظاہری شکل',
-      intro: 'یہ صرف ڈیسک ٹاپ ڈسپلے ترجیحات ہیں۔ موڈ چمک کو کنٹرول کرتا ہے؛ تھیم ایکسینٹ پیلیٹ اور چیٹ کی سطح کی اسٹائلنگ کو کنٹرول کرتا ہے۔',
+      intro:
+        'یہ صرف ڈیسک ٹاپ ڈسپلے ترجیحات ہیں۔ موڈ چمک کو کنٹرول کرتا ہے؛ تھیم ایکسینٹ پیلیٹ اور چیٹ کی سطح کی اسٹائلنگ کو کنٹرول کرتا ہے۔',
       colorMode: 'کلر موڈ',
       colorModeDesc: 'ایک مقررہ موڈ منتخب کریں یا OpenAmer کو اپنی سسٹم سیٹنگ پر عمل کرنے دیں۔',
       toolViewTitle: 'ٹول کال ڈسپلے',
       toolViewDesc: 'پروڈکٹ خام ٹول پے لوڈز کو چھپاتا ہے؛ ٹیکنیکل مکمل ان پٹ/آؤٹ پٹ دکھاتا ہے۔',
       uiScaleTitle: 'UI اسکیل',
-      uiScaleDesc: (percent: number) => `پوری ایپ میں متن اور کنٹرولز کو اسکیل کرتا ہے۔ Cmd/Ctrl کے ساتھ +, - اور 0 بھی کام کرتے ہیں۔ موجودہ: ${percent}%۔`,
+      uiScaleDesc: (percent: number) =>
+        `پوری ایپ میں متن اور کنٹرولز کو اسکیل کرتا ہے۔ Cmd/Ctrl کے ساتھ +, - اور 0 بھی کام کرتے ہیں۔ موجودہ: ${percent}%۔`,
       translucencyTitle: 'ونڈو شفافیت',
       translucencyDesc: 'پوری ونڈو کے ذریعے اپنا ڈیسک ٹاپ دیکھیں۔ صرف macOS اور Windows کے لیے۔',
       backdropTitle: 'چیٹ بیک ڈراپ',
@@ -417,7 +428,7 @@ export const ur = defineLocale({
       embedsReset: (count: number) => `${count} ری سیٹ کریں، اجازت شدہ ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `پروفائل ${profile} کے لیے محفوظ کیا گیا — ہر پروفائل اپنی تھیم رکھتا ہے۔`,
       installPlaceholder: 'ناشر.ایکسٹینشن',
-      installed: name => `“${name}” انسٹال کر دیا گیا۔`,
+      installed: name => `“${name}” انسٹال کر دیا گیا۔`
     },
     config: {
       none: 'کوئی نہیں',
@@ -433,7 +444,8 @@ export const ur = defineLocale({
       imported: 'کنفیگریشن امپورٹ ہو گیا',
       invalidJson: 'غلط کنفیگریشن JSON',
       keepAwakeTitle: 'کمپیوٹر جاگتا رکھیں',
-      keepAwakeDesc: 'اس مشین کو لمبی یا رات بھر چلنے والے کام جاری رکھنے کے لیے نیند سے روکیں۔ ڈسپلے پھر بھی مدھم ہو سکتا ہے۔',
+      keepAwakeDesc:
+        'اس مشین کو لمبی یا رات بھر چلنے والے کام جاری رکھنے کے لیے نیند سے روکیں۔ ڈسپلے پھر بھی مدھم ہو سکتا ہے۔'
     },
     credentials: {
       pasteKey: 'کلید چسپاں کریں',
@@ -443,7 +455,7 @@ export const ur = defineLocale({
       remove: 'ہٹائیں',
       getKey: 'کلید حاصل کریں',
       saving: 'محفوظ کیا جا رہا ہے',
-      pasteLabelKey: label => `${label} کی (key) پیسٹ کریں`,
+      pasteLabelKey: label => `${label} کی (key) پیسٹ کریں`
     },
     about: {
       heading: 'OpenAmer ڈیسک ٹاپ',
@@ -461,7 +473,8 @@ export const ur = defineLocale({
       tapCheck: 'اپ ڈیٹس تلاش کرنے کے لیے "ابھی چیک کریں" پر ٹیپ کریں۔',
       justNowSuffix: '· ابھی',
       automaticUpdates: 'خودکار اپ ڈیٹس',
-      automaticUpdatesDesc: 'OpenAmer پس منظر میں خودکار طور پر اپ ڈیٹس چیک کرتا ہے اور تیار ہونے پر آپ کو اطلاع دیتا ہے۔',
+      automaticUpdatesDesc:
+        'OpenAmer پس منظر میں خودکار طور پر اپ ڈیٹس چیک کرتا ہے اور تیار ہونے پر آپ کو اطلاع دیتا ہے۔',
       never: 'کبھی نہیں',
       justNow: 'ابھی ہی',
       version: value => `ورژن ${value}`,
@@ -470,7 +483,7 @@ export const ur = defineLocale({
       branchCommit: (branch, commit) => `برانچ ${branch} · ک밋 ${commit}`,
       minAgo: count => `${count} منٹ پہلے`,
       hoursAgo: count => `${count} گھنٹے پہلے`,
-      daysAgo: count => `${count} دن پہلے`,
+      daysAgo: count => `${count} دن پہلے`
     },
     gateway: {
       modeTitle: 'کنکشن موڈ',
@@ -480,8 +493,10 @@ export const ur = defineLocale({
       inheritDesc: 'اس پروفائل کا اوور رائیڈ ہٹا کر طے شدہ کنکشن استعمال کریں۔',
       remoteTitle: 'ریموٹ گیٹ وے',
       remoteDesc: 'اس ڈیسک ٹاپ شیل کو ریموٹ OpenAmer بیک اینڈ سے منسلک کریں۔',
-      remoteAuthHint: 'ہوسٹڈ گیٹ ویز OAuth یا صارف نام اور پاس ورڈ استعمال کرتی ہیں؛ سیلف ہوسٹڈ گیٹ ویز سیشن ٹوکن استعمال کر سکتی ہیں۔',
-      cloudDesc: 'OpenAmer Cloud میں ایک بار سائن ان کریں اور اپنے اکاؤنٹ کے ایجنٹس میں سے منتخب کریں — کوئی URL پیسٹ کرنے کی ضرورت نہیں۔',
+      remoteAuthHint:
+        'ہوسٹڈ گیٹ ویز OAuth یا صارف نام اور پاس ورڈ استعمال کرتی ہیں؛ سیلف ہوسٹڈ گیٹ ویز سیشن ٹوکن استعمال کر سکتی ہیں۔',
+      cloudDesc:
+        'OpenAmer Cloud میں ایک بار سائن ان کریں اور اپنے اکاؤنٹ کے ایجنٹس میں سے منتخب کریں — کوئی URL پیسٹ کرنے کی ضرورت نہیں۔',
       cloudSignIn: 'OpenAmer Cloud میں سائن ان کریں',
       cloudSignedIn: 'OpenAmer Cloud میں سائن ان ہے',
       cloudNeedsSignIn: 'اپنے اکاؤنٹ کے ایجنٹس تلاش کرنے کے لیے OpenAmer Cloud میں سائن ان کریں۔',
@@ -496,16 +511,18 @@ export const ur = defineLocale({
       unavailableDesc: 'ڈیسک ٹاپ IPC پل گیٹ وے سیٹنگز فراہم نہیں کرتا۔',
       title: 'گیٹ وے کنکشن',
       envOverride: 'ماحول کا اوور رائیڈ',
-      intro: 'OpenAmer Desktop ڈیفالٹ طور پر اپنا مقامی گیٹ وے شروع کرتا ہے۔ جب آپ چاہیں کہ یہ ایپ کسی دوسری مشین پر یا قابل اعتماد پراکسی کے پیچھے چل رہے OpenAmer بیک اینڈ کو کنٹرول کرے، تو ریموٹ گیٹ وے استعمال کریں۔ اسے اپنا ریموٹ ہوسٹ دینے کے لیے نیچے پروفائل منتخب کریں۔',
+      intro:
+        'OpenAmer Desktop ڈیفالٹ طور پر اپنا مقامی گیٹ وے شروع کرتا ہے۔ جب آپ چاہیں کہ یہ ایپ کسی دوسری مشین پر یا قابل اعتماد پراکسی کے پیچھے چل رہے OpenAmer بیک اینڈ کو کنٹرول کرے، تو ریموٹ گیٹ وے استعمال کریں۔ اسے اپنا ریموٹ ہوسٹ دینے کے لیے نیچے پروفائل منتخب کریں۔',
       appliesTo: 'اس پر لاگو ہوتا ہے',
       allProfiles: 'تمام پروفائلز',
       defaultConnection: 'ان تمام پروفائلز کے لیے ڈیفالٹ کنکشن جن کی اپنی کوئی اوور رائیڈ نہ ہو۔',
       envOverrideTitle: 'ماحولی متغیرات اس ڈیسک ٹاپ سیشن کو کنٹرول کر رہے ہیں۔',
-      envOverrideDesc: 'نیچے محفوظ سیٹنگ استعمال کرنے کے لیے OPENAMER_DESKTOP_REMOTE_URL اور OPENAMER_DESKTOP_REMOTE_TOKEN کو unset کریں۔',
+      envOverrideDesc:
+        'نیچے محفوظ سیٹنگ استعمال کرنے کے لیے OPENAMER_DESKTOP_REMOTE_URL اور OPENAMER_DESKTOP_REMOTE_TOKEN کو unset کریں۔',
       cloudNoAgents: {
         before: 'اس اکاؤنٹ پر کوئی ایجنٹ نہیں ملا۔ ایک بنائیں',
         linkText: 'OpenAmer پورٹل',
-        after: '، پھر تازہ کریں۔',
+        after: '، پھر تازہ کریں۔'
       },
       cloudRefresh: 'تازہ کریں',
       cloudConnect: 'جڑیں',
@@ -539,16 +556,19 @@ export const ur = defineLocale({
       applyFailed: 'گیٹ وے کی ترتیبات لاگو نہیں ہو سکیں',
       saveFailed: 'گیٹ وے کی ترتیبات محفوظ نہیں ہو سکیں',
       sshTitle: 'SSH کے ذریعے جڑیں',
-      sshDesc: 'OpenAmer ریموٹ میں SSH کے ذریعے چلتا ہے اور اس ایپ کے لیے ٹونل کیا جاتا ہے — شروع کرنے یا خود کو expose کرنے کی ضرورت نہیں۔ ہوسٹ تک کلید پر مبنی SSH رسائی درکار ہے۔',
+      sshDesc:
+        'OpenAmer ریموٹ میں SSH کے ذریعے چلتا ہے اور اس ایپ کے لیے ٹونل کیا جاتا ہے — شروع کرنے یا خود کو expose کرنے کی ضرورت نہیں۔ ہوسٹ تک کلید پر مبنی SSH رسائی درکار ہے۔',
       sshTrustHint: 'پہلی بار دیا گیا ہوسٹ کلید قابلِ اعتماد اور pin شدہ ہے؛ بعد کی تبدیلیاں قبول نہیں کی جاتیں۔',
       sshHostTitle: 'ہوسٹ',
       sshHostDesc: 'user@host، یا ~/.ssh/config کا Host ایلیاس۔',
       sshHostPick: 'ہوسٹ منتخب کریں…',
       signOut: 'سائن آؤٹ',
       authTitle: 'تصدیق',
-      authSignedInPassword: 'یہ گیٹوے کے لیے صارف نام اور پاس ورڈ استعمال ہوتا ہے۔ آپ سائن اِن ہیں؛ سیشن خودکار طور پر تازہ ہوتا ہے۔',
+      authSignedInPassword:
+        'یہ گیٹوے کے لیے صارف نام اور پاس ورڈ استعمال ہوتا ہے۔ آپ سائن اِن ہیں؛ سیشن خودکار طور پر تازہ ہوتا ہے۔',
       authSignedInOauth: 'یہ گیٹوے OAuth استعمال کرتا ہے۔ آپ سائن اِن ہیں؛ سیشن خودکار طور پر تازہ ہوتا ہے۔',
-      authNeedsPassword: 'یہ گیٹوے کے لیے صارف نام اور پاس ورڈ استعمال ہوتا ہے۔ اس ڈیسک ٹاپ کو مجاز بنانے کے لیے سائن اِن کریں۔',
+      authNeedsPassword:
+        'یہ گیٹوے کے لیے صارف نام اور پاس ورڈ استعمال ہوتا ہے۔ اس ڈیسک ٹاپ کو مجاز بنانے کے لیے سائن اِن کریں۔',
       tokenTitle: 'سیشن ٹوکن',
       tokenDesc: 'REST اور WebSocket رسائی کے لیے ڈیش بورڈ کا سیشن ٹوکن۔ محفوظ ٹوکن برقرار رکھنے کے لیے خالی چھوڑیں۔',
       savedToken: 'محفوظ',
@@ -582,24 +602,30 @@ export const ur = defineLocale({
       sshButtonsHint: 'محفوظ کرنے سے تبدیلی اگلی بار ایپلائی ہوگی۔ جڑنے سے ابھی دوبارہ کنکشن ہوگا۔',
       sshIncompleteHost: 'جڑنے سے پہلے SSH ہوسٹ درج کریں۔',
       sshErrUnreachable: 'SSH کے ذریعے اس ہوسٹ تک رسائی نہیں ہو سکی۔ ہوسٹ، پورٹ اور اپنا نیٹ ورک دیکھیں۔',
-      sshErrAuth: 'SSH تصدیق ناکام ہوئی۔ اپنی کلید ssh-agent میں لوڈ کریں (ssh-add) یا ~/.ssh/config میں IdentityFile مقرر کریں — OpenAmer ssh کو نان۔ انٹرایکٹیو طریقے سے چلاتا ہے۔',
-      sshErrHostKey: 'گزشتہ آخری بار جڑنے کے بعد سے ہوسٹ کلید تبدیل ہوئی ہے۔ تصدیق کریں کہ یہ متوقع ہے، پھر ssh-keygen -R <host> چلائیں اور دوبارہ جڑیں۔',
-      sshErrNotInstalled: 'OpenAmer ریموٹ ہوسٹ پر انسٹال نہیں ہے۔ اسے وہاں انسٹال کریں (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) یا OpenAmer کا راستہ مقرر کریں۔',
-      sshErrPlatform: 'ریموٹ پلیٹ فارم غیر معاون ہے۔ OpenAmer ڈیسک ٹاپ SSH موڈ Linux، macOS اور Windows ریموٹ ہوسٹس کے لیے دستیاب ہے۔',
+      sshErrAuth:
+        'SSH تصدیق ناکام ہوئی۔ اپنی کلید ssh-agent میں لوڈ کریں (ssh-add) یا ~/.ssh/config میں IdentityFile مقرر کریں — OpenAmer ssh کو نان۔ انٹرایکٹیو طریقے سے چلاتا ہے۔',
+      sshErrHostKey:
+        'گزشتہ آخری بار جڑنے کے بعد سے ہوسٹ کلید تبدیل ہوئی ہے۔ تصدیق کریں کہ یہ متوقع ہے، پھر ssh-keygen -R <host> چلائیں اور دوبارہ جڑیں۔',
+      sshErrNotInstalled:
+        'OpenAmer ریموٹ ہوسٹ پر انسٹال نہیں ہے۔ اسے وہاں انسٹال کریں (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) یا OpenAmer کا راستہ مقرر کریں۔',
+      sshErrPlatform:
+        'ریموٹ پلیٹ فارم غیر معاون ہے۔ OpenAmer ڈیسک ٹاپ SSH موڈ Linux، macOS اور Windows ریموٹ ہوسٹس کے لیے دستیاب ہے۔',
       sshErrTimeout: 'SSH کنکشن کا وقت ختم ہو گیا۔ ہوسٹ تک رسائی ممکن نہ ہو یا وہ سو رہا ہو۔',
       sshErrUpdateRequired: 'ڈیسک ٹاپ SSH سے کنکشن کرنے سے پہلے ریموٹ ہوسٹ پر OpenAmer اپ ڈیٹ کریں۔',
       sshErrUnknown: 'SSH کنکشن ناکام۔',
-      profileConnection: profile => `کنکشن صرف تب استعمال ہوتا ہے جب “${profile}” فعال پروفائل ہو۔ اوور رائیڈ ختم کرنے کے لیے 'Use default gateway' منتخب کریں۔`,
+      profileConnection: profile =>
+        `کنکشن صرف تب استعمال ہوتا ہے جب “${profile}” فعال پروفائل ہو۔ اوور رائیڈ ختم کرنے کے لیے 'Use default gateway' منتخب کریں۔`,
       cloudTitle: 'OpenAmer کلاؤڈ',
       cloudSignInTitle: 'OpenAmer کلاؤڈ',
       cloudOrgRole: role => `رول: ${role}`,
       cloudConnectedTo: name => `${name} سے منسلک ہے۔`,
       cloudStatusLabel: status => `حالت: ${status}`,
       signInWith: provider => `${provider} کے ساتھ سائن ان کریں`,
-      authNeedsOauth: provider => `یہ گیٹ وے OAuth استعمال کرتا ہے۔ اس ڈیسک ٹاپ ایپ کو مجاز بنانے کے لیے ${provider} کے ساتھ سائن ان کریں۔`,
+      authNeedsOauth: provider =>
+        `یہ گیٹ وے OAuth استعمال کرتا ہے۔ اس ڈیسک ٹاپ ایپ کو مجاز بنانے کے لیے ${provider} کے ساتھ سائن ان کریں۔`,
       existingToken: value => `موجودہ ٹوکن ${value}`,
       connectedTo: (baseUrl, version) => `${baseUrl} سے منسلک ہے${version ? ` · OpenAmer ${version}` : ''}`,
-      sshReachable: (host, platform) => `قابل رسائی: ${host} (${platform}) — OpenAmer مل گیا`,
+      sshReachable: (host, platform) => `قابل رسائی: ${host} (${platform}) — OpenAmer مل گیا`
     },
     envActions: {
       credentialActions: 'اسنادی اقدامات',
@@ -610,7 +636,7 @@ export const ur = defineLocale({
       replace: 'تبدیل کریں',
       set: 'مقرر کریں',
       clear: 'صاف کریں',
-      actionsFor: label => `${label} کے لیے اقدامات`,
+      actionsFor: label => `${label} کے لیے اقدامات`
     },
     mcp: {
       reloadFailed: 'MCP دوبارہ لوڈ نہیں ہو سکا',
@@ -672,15 +698,16 @@ export const ur = defineLocale({
       catalogInstallStarted: name => `${name} انسٹال ہو رہا ہے... مکمل ہونے پر نئے سیشنز پر لاگو ہوگا۔`,
       catalogInstallFailed: name => `${name} انسٹال کرنے میں ناکامی`,
       catalogEnvPrompt: name => `${name} کے لیے اسناد درکار ہیں`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} فعال`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} فعال`,
       authenticatedMessage: (server, count) => `${server}: ${count} ٹولز`,
       enableTool: tool => `${tool} فعال کریں`,
-      disableTool: tool => `${tool} غیر فعال کریں`,
+      disableTool: tool => `${tool} غیر فعال کریں`
     },
     keys: {
       loading: 'API کلیدیں اور اسناد لوڈ ہو رہی ہیں...',
       failedLoad: 'API کلیدیں لوڈ نہیں ہو سکیں',
-      empty: 'اس قسم میں ابھی کچھ ترتیب نہیں کیا گیا۔',
+      empty: 'اس قسم میں ابھی کچھ ترتیب نہیں کیا گیا۔'
     },
     model: {
       loading: 'ماڈل کی ترتیب لوڈ ہو رہی ہے...',
@@ -694,7 +721,8 @@ export const ur = defineLocale({
       defaultsFailed: 'ماڈل ڈیفالٹس محفوظ نہیں ہو سکے',
       auxiliaryTitle: 'معاون ماڈلز',
       resetAllToMain: 'سب کو بنیادی پر ری سیٹ کریں',
-      auxiliaryDesc: 'مددگار کاموں کے لیے بنیادی ماڈل استعمال ہوتا ہے۔ کسی بھی کام کے لیے الگ ماڈل مقرر کر کے اسے بدل سکتے ہیں۔',
+      auxiliaryDesc:
+        'مددگار کاموں کے لیے بنیادی ماڈل استعمال ہوتا ہے۔ کسی بھی کام کے لیے الگ ماڈل مقرر کر کے اسے بدل سکتے ہیں۔',
       setToMain: 'بنیادی پر سیٹ کریں',
       change: 'تبدیل کریں',
       autoUseMain: 'خودکار · بنیادی ماڈل استعمال کریں',
@@ -705,42 +733,43 @@ export const ur = defineLocale({
       tasks: {
         vision: {
           label: 'ویژن',
-          hint: 'تصویر کا تجزیہ',
+          hint: 'تصویر کا تجزیہ'
         },
         web_extract: {
           label: 'ویب سے نکالیں',
-          hint: 'صفحے کا خلاصہ',
+          hint: 'صفحے کا خلاصہ'
         },
         compression: {
           label: 'کمپریشن',
-          hint: 'کنٹیکسٹ کمپیکشن',
+          hint: 'کنٹیکسٹ کمپیکشن'
         },
         skills_hub: {
           label: 'مہارتیں کا مرکز',
-          hint: 'مہارت تلاش',
+          hint: 'مہارت تلاش'
         },
         approval: {
           label: 'منظوری',
-          hint: 'ذہانت آٹو منظوری',
+          hint: 'ذہانت آٹو منظوری'
         },
         mcp: {
           hint: 'MCP ٹول راؤٹنگ',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'ٹائٹل تیاری',
-          hint: 'سیشن ٹائٹلز',
+          hint: 'سیشن ٹائٹلز'
         },
         curator: {
           label: 'کیوریٹر',
-          hint: 'مہارتوں کے استعمال کا جائزہ',
-        },
-      },
+          hint: 'مہارتوں کے استعمال کا جائزہ'
+        }
+      }
     },
     providers: {
       connectAccount: 'اکاؤنٹ جوڑیں',
       haveApiKey: 'کیا آپ کے پاس API کی ہے؟',
-      intro: 'سائن اِن کریں — کاپی کرنے کے لیے کوئی API کی نہیں۔ OpenAmer ایپ کے اندر آپ کے لیے براؤزر سائن ان چلا دیتا ہے۔',
+      intro:
+        'سائن اِن کریں — کاپی کرنے کے لیے کوئی API کی نہیں۔ OpenAmer ایپ کے اندر آپ کے لیے براؤزر سائن ان چلا دیتا ہے۔',
       connected: 'جڑ گیا',
       collapse: 'گھٹائیں',
       connectAnother: 'ایک اور فراہم کنندہ جوڑیں',
@@ -753,16 +782,17 @@ export const ur = defineLocale({
       noKeysMatch: 'آپ کی تلاش سے کوئی فراہم کنندہ مطابقت نہیں رکھتا۔',
       localEndpoint: {
         title: 'مقامی / اپنیٹ پوائنٹ',
-        description: 'OpenAmer کو کسی بھی OpenAI-مطابق اینڈ پوائنٹ سے جوڑیں (Zyphra, vLLM, llama.cpp, Ollama, وغیرہ)۔',
+        description: 'OpenAmer کو کسی بھی OpenAI-مطابق اینڈ پوائنٹ سے جوڑیں (Zyphra, vLLM, llama.cpp, Ollama, وغیرہ)۔'
       },
       loading: 'فراہم کنندگان لوڈ ہو رہے ہیں...',
       removeConfirm: provider => `${provider} کو ختم کریں؟`,
       removeExternalGeneric: provider => `${provider} اپنی CLI کے ذریعے منظم ہوتا ہے — اسے وہیں سے ہٹائیں۔`,
       removeKeyManaged: provider => `${provider} کو API کلید سے ترتیب دیا جاتا ہے۔ اسے API کلیدیں سے ہٹائیں۔`,
-      removeTerminalConfirm: (provider, command) => `${provider} کو منقطع کریں؟ یہ کریڈنشل ختم کرنے کے لیے ٹرمینل میں "${command}" چلائے گا۔`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider} کو منقطع کریں؟ یہ کریڈنشل ختم کرنے کے لیے ٹرمینل میں "${command}" چلائے گا۔`,
       removeTerminalRunning: provider => `ٹرمینل میں ${provider} منقطع کرنے کا عمل جاری ہے…`,
       removedMessage: provider => `${provider} ہٹا دیا گیا۔`,
-      failedRemove: provider => `${provider} کو ختم نہیں کیا جا سکا`,
+      failedRemove: provider => `${provider} کو ختم نہیں کیا جا سکا`
     },
     sessions: {
       loading: 'آرکائیو شدہ نشستیں لوڈ ہو رہی ہیں…',
@@ -773,12 +803,14 @@ export const ur = defineLocale({
       deletePermanently: 'ہمیشہ کے لیے حذف کریں',
       restored: 'بحال ہو گیا',
       autoArchiveTitle: 'پرانی چیٹس خودکار طور پر آرکائیو کریں',
-      autoArchiveDesc: 'ان چیٹس کو خودکار طور پر آرکائیو کریں جنہیں آپ نے کئی دنوں سے نہیں چھوا۔ پن شدہ چیٹس کبھی آرکائیو نہیں ہوتیں اور کچھ بھی حذف نہیں ہوتا — آرکائیو شدہ چیٹس صرف یہاں منتقل ہو جاتی ہیں۔',
+      autoArchiveDesc:
+        'ان چیٹس کو خودکار طور پر آرکائیو کریں جنہیں آپ نے کئی دنوں سے نہیں چھوا۔ پن شدہ چیٹس کبھی آرکائیو نہیں ہوتیں اور کچھ بھی حذف نہیں ہوتا — آرکائیو شدہ چیٹس صرف یہاں منتقل ہو جاتی ہیں۔',
       autoArchiveDaysLabel: 'آرکائیو کریں اس کے بعد',
       autoArchiveDaysUnit: 'دن غیر فعال رہنے کے بعد',
       autoArchiveFailed: 'خودکار آرکائیو اپ ڈیٹ نہیں ہو سکا',
       defaultDirTitle: 'ڈیفالٹ پروجیکٹ ڈائریکٹری',
-      defaultDirDesc: 'اگر آپ دوسرا فولڈر منتخب نہ کریں تو نئے سیشن اسی فولڈر سے شروع ہوں گے۔ ہوم ڈائریکٹری استعمال کرنے کے لیے اسے خالی رہنے دیں۔',
+      defaultDirDesc:
+        'اگر آپ دوسرا فولڈر منتخب نہ کریں تو نئے سیشن اسی فولڈر سے شروع ہوں گے۔ ہوم ڈائریکٹری استعمال کرنے کے لیے اسے خالی رہنے دیں۔',
       change: 'تبدیل کریں',
       choose: 'منتخب کریں',
       clear: 'صاف کریں',
@@ -788,11 +820,13 @@ export const ur = defineLocale({
       deleteFailed: 'حذف کرنا ناکام',
       updateDirFailed: 'ڈیفالٹ ڈائریکٹری اپ ڈیٹ نہیں ہو سکی',
       clearDirFailed: 'ڈیفالٹ ڈائریکٹری صاف نہیں ہو سکی',
-      archivedIntro: 'آرکائیو شدہ چیٹس سائیڈ بار سے چھپی ہوتی ہیں لیکن ان کے تمام پیغامات محفوظ رہتے ہیں۔ کسی چیٹ کو آرکائیو کرنے کے لیے سائیڈ بار میں Ctrl/⌘-کلک کریں۔',
+      archivedIntro:
+        'آرکائیو شدہ چیٹس سائیڈ بار سے چھپی ہوتی ہیں لیکن ان کے تمام پیغامات محفوظ رہتے ہیں۔ کسی چیٹ کو آرکائیو کرنے کے لیے سائیڈ بار میں Ctrl/⌘-کلک کریں۔',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `"${title}" کو مستقل طور پر حذف کریں؟ اسے واپس نہیں لایا جا سکتا۔`,
-      defaultDirUpdated: 'ڈیفالٹ پروجیکٹ ڈائریکٹری اپ ڈیٹ ہو گئی ہے — اسے لاگو کرنے کے لیے نئی چیٹ (Ctrl/⌘+N) شروع کریں',
-      defaultsTo: label => `ڈیفالٹ طور پر ${label} ہے۔`,
+      defaultDirUpdated:
+        'ڈیفالٹ پروجیکٹ ڈائریکٹری اپ ڈیٹ ہو گئی ہے — اسے لاگو کرنے کے لیے نئی چیٹ (Ctrl/⌘+N) شروع کریں',
+      defaultsTo: label => `ڈیفالٹ طور پر ${label} ہے۔`
     },
     toolsets: {
       loadingConfig: 'کنفیگریشن لوڈ ہو رہی ہے',
@@ -802,7 +836,8 @@ export const ur = defineLocale({
       notSet: 'غیر مقرر',
       selectedTitle: 'فراہم کنندہ منتخب ہو گیا',
       failedLoad: 'ٹول کنفیگریشن لوڈ نہیں ہو سکی',
-      noProviderOptions: 'اس ٹول سیٹ میں کوئی پرووائیڈر کے اختیارات نہیں ہیں — اسے فعال کریں اور یہ آپ کی موجودہ ترتیب کے ساتھ کام کرے گا۔',
+      noProviderOptions:
+        'اس ٹول سیٹ میں کوئی پرووائیڈر کے اختیارات نہیں ہیں — اسے فعال کریں اور یہ آپ کی موجودہ ترتیب کے ساتھ کام کرے گا۔',
       noProviders: 'اس ٹول سیٹ کے لیے اس وقت کوئی پرووائیڈر دستیاب نہیں ہیں۔',
       ready: 'تیار',
       needsSignIn: 'سائن اِن درکار',
@@ -844,7 +879,7 @@ export const ur = defineLocale({
         selectedTitle: 'بیک اینڈ منتخب ہو گیا',
         needsSetupHint: 'آپ اب یہ بیک اینڈ منتخب کر سکتے ہیں — سیٹ اپ مکمل ہونے تک کمانڈز ناکام رہیں گی۔',
         selectedMessage: backend => `ٹرمینل کمانڈز اب ${backend} کے ذریعے چلیں گی۔ نئے سیشنز پر لاگو ہوگا۔`,
-        failedSelect: backend => `${backend} منتخب کرنے میں ناکامی`,
+        failedSelect: backend => `${backend} منتخب کرنے میں ناکامی`
       },
       savedMessage: key => `${key} اپ ڈیٹ ہو گیا۔`,
       removedMessage: key => `${key} ہٹا دیا گیا۔`,
@@ -854,8 +889,10 @@ export const ur = defineLocale({
       removeConfirm: key => `.env سے ${key} کو ختم کریں؟`,
       selectedMessage: provider => `${provider} اب فعال ہے۔`,
       failedSelect: provider => `${provider} منتخب کرنے میں ناکامی`,
-      openamerAuthNeededMessage: provider => `${provider} محفوظ ہے لیکن OpenAmer Portal میں سائن اِن کرنے تک فعال نہیں ہوگا۔`,
-      postSetupHint: step => `اس بیک اینڈ کو ایک بار انسٹالیشن (${step}) کی ضرورت ہے۔ یہ اس مشین پر چلتا ہے — جس میں چند منٹ لگ سکتے ہیں۔`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} محفوظ ہے لیکن OpenAmer Portal میں سائن اِن کرنے تک فعال نہیں ہوگا۔`,
+      postSetupHint: step =>
+        `اس بیک اینڈ کو ایک بار انسٹالیشن (${step}) کی ضرورت ہے۔ یہ اس مشین پر چلتا ہے — جس میں چند منٹ لگ سکتے ہیں۔`,
       postSetupCompleteMessage: step => `${step} انسٹال ہو گیا۔`,
       postSetupErrorMessage: step => `${step} لاگ چیک کریں۔`,
       postSetupFailed: step => `${step} سیٹ اپ چلانے میں ناکامی`,
@@ -865,24 +902,24 @@ export const ur = defineLocale({
       failedSelectCapability: provider => `${provider} سیٹ کرنے میں ناکامی`,
       modelCount: count => `${count} ماڈل${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} نئی سیشنز پر لاگو ہوتا ہے۔`,
-      failedSelectModel: model => `${model} منتخب کرنے میں ناکامی`,
+      failedSelectModel: model => `${model} منتخب کرنے میں ناکامی`
     },
     modeOptions: {
       light: {
         label: 'لائٹ',
-        description: 'روشن ڈیسک ٹاپ سطحیں',
+        description: 'روشن ڈیسک ٹاپ سطحیں'
       },
       dark: {
         label: 'ڈارک',
-        description: 'کم چمک والا ورک اسپیس',
+        description: 'کم چمک والا ورک اسپیس'
       },
       system: {
         label: 'سسٹم',
-        description: 'OS کی ظاہری شکل پر عمل کریں',
-      },
+        description: 'OS کی ظاہری شکل پر عمل کریں'
+      }
     },
     fieldLabels: FIELD_LABELS,
-    fieldDescriptions: FIELD_DESCRIPTIONS,
+    fieldDescriptions: FIELD_DESCRIPTIONS
   },
   language: {
     label: 'زبان',
@@ -891,7 +928,7 @@ export const ur = defineLocale({
     saveError: 'زبان اپ ڈیٹ ناکام',
     switchTo: 'زبان تبدیل کریں',
     searchPlaceholder: 'زبانیں تلاش کریں…',
-    noResults: 'کوئی زبان نہیں ملی',
+    noResults: 'کوئی زبان نہیں ملی'
   },
   skills: {
     tabSkills: 'مہارتیں',
@@ -910,7 +947,8 @@ export const ur = defineLocale({
     noDescription: 'کوئی تفصیل نہیں۔',
     configured: 'ترتیب دیا گیا',
     needsKeys: 'کلیدیں درکار ہیں',
-    visionModelHint: 'ویژن آپ کی مددی ماڈل کنفیگریشن استعمال کرتا ہے — تصویر کے قابل ماڈل یہاں نہیں، بلکہ وہاں منتخب کیا جاتا ہے۔',
+    visionModelHint:
+      'ویژن آپ کی مددی ماڈل کنفیگریشن استعمال کرتا ہے — تصویر کے قابل ماڈل یہاں نہیں، بلکہ وہاں منتخب کیا جاتا ہے۔',
     visionModelLink: 'سیٹنگز → ماڈلز میں ویژن ماڈل منتخب کریں',
     skillsLoadFailed: 'مہارتیں لوڈ نہیں ہو سکیں',
     toolsetsRefreshFailed: 'ٹول سیٹس کو تازہ کرنے میں ناکام',
@@ -928,7 +966,7 @@ export const ur = defineLocale({
     provenance: {
       agent: 'سیکھا ہوا',
       bundled: 'بلٹ اِن',
-      hub: 'ہب',
+      hub: 'ہب'
     },
     changesApplyNewSessions: 'تبدیلیاں نئی سیشنز پر لاگو ہوتی ہیں۔',
     skillUpdated: 'سکل اپ ڈیٹ ہوا',
@@ -961,7 +999,7 @@ export const ur = defineLocale({
       trust: {
         builtin: 'بلٹ اِن',
         trusted: 'قابل اعتماد',
-        community: 'کمیونٹی',
+        community: 'کمیونٹی'
       },
       verdictSafe: 'محفوظ',
       verdictCaution: 'احتیاط',
@@ -981,7 +1019,7 @@ export const ur = defineLocale({
       timedOut: sources => `Timed out: ${sources}`,
       findings: count => `${count} finding${count === 1 ? '' : 's'}`,
       installStarted: name => `Installing ${name}...`,
-      uninstallStarted: name => `Uninstalling ${name}...`,
+      uninstallStarted: name => `Uninstalling ${name}...`
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} toolsets enabled`,
@@ -1013,9 +1051,10 @@ export const ur = defineLocale({
     pluginsSearchFailed: 'GitHub تلاش ناکام',
     pluginsDiscoverAction: query => `GitHub پر "${query}" تلاش کریں`,
     pluginsDiscoverResults: (n, query) => `${n} repositories tagged openamer-plugin for "${query}"`,
-    pluginsDiscoverEmpty: query => `GitHub پر "${query}" کے لیے کچھ نہیں ملا — تلاش صرف ان ریپوزٹریز کو ڈھونڈتی ہے جن میں openamer-plugin ٹاپک ہو، اور غیر تصدیق شدہ GitHub تلاش کی حد مقرر ہے۔ اس کے بجائے اوپر درست owner/repo انسٹال کریں۔`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub پر "${query}" کے لیے کچھ نہیں ملا — تلاش صرف ان ریپوزٹریز کو ڈھونڈتی ہے جن میں openamer-plugin ٹاپک ہو، اور غیر تصدیق شدہ GitHub تلاش کی حد مقرر ہے۔ اس کے بجائے اوپر درست owner/repo انسٹال کریں۔`,
     pluginsStatusInactive: 'غیر فعال',
-    pluginsToggleFailed: 'پلگ ان کی حالت تبدیل نہیں کی جا سکی',
+    pluginsToggleFailed: 'پلگ ان کی حالت تبدیل نہیں کی جا سکی'
   },
   starmap: {
     title: 'میموری گراف',
@@ -1031,7 +1070,8 @@ export const ur = defineLocale({
     emptyTitle: 'ابھی کچھ نہیں سیکھا گیا',
     emptyDesc: 'جیسے ہی OpenAmer آپ کے کام کے لیے مہارتیں اور یادداشتیں بناتا ہے، وہ یہاں نظر آئیں گی۔',
     share: 'نقشہ شیئر کریں',
-    shareHint: 'یہ نقشہ شیئر کرنے کے لیے کوڈ کاپی کریں، یا لوڈ کرنے کے لیے پیسٹ کریں۔ اس میں صرف ترتیب شامل ہے، آپ کی یادداشت یا مہارت کا متن نہیں۔',
+    shareHint:
+      'یہ نقشہ شیئر کرنے کے لیے کوڈ کاپی کریں، یا لوڈ کرنے کے لیے پیسٹ کریں۔ اس میں صرف ترتیب شامل ہے، آپ کی یادداشت یا مہارت کا متن نہیں۔',
     shareTitle: 'نقشہ درآمد / برآمد کریں',
     sharePlaceholder: 'نقشے کا کوڈ پیسٹ کریں…',
     copy: 'نقشے کا کوڈ کاپی کریں',
@@ -1042,7 +1082,7 @@ export const ur = defineLocale({
     importedBadge: 'امپورٹ شدہ میپ',
     resetToMine: 'واپس میری میپ',
     subtitle: (nodes, clusters) => `${nodes} skills across ${clusters} categories`,
-    importSuccess: nodes => `Loaded a map with ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`,
+    importSuccess: nodes => `Loaded a map with ${nodes} ${nodes === 1 ? 'node' : 'nodes'}.`
   },
   agents: {
     close: 'ایجنٹس بند کریں',
@@ -1072,7 +1112,7 @@ export const ur = defineLocale({
     ageDays: days => `${days}d ago`,
     durationSeconds: seconds => `${seconds}s`,
     durationMinutes: (minutes, seconds) => `${minutes}m ${seconds}s`,
-    tokens: value => `${value} tok`,
+    tokens: value => `${value} tok`
   },
   commandCenter: {
     close: 'کمانڈ سینٹر بند کریں',
@@ -1101,7 +1141,7 @@ export const ur = defineLocale({
       generatedTag: 'تیار شدہ',
       adoptFailed: 'اُس پیٹ کو adopt نہیں کیا جا سکا۔',
       toggleFailed: 'پیٹ کی حالت تبدیل نہیں کی جا سکی۔',
-      noneAvailable: 'کوئی پیٹ دستیاب نہیں — نصب کرنے کے لیے نیچے سے ایک منتخب کریں۔',
+      noneAvailable: 'کوئی پیٹ دستیاب نہیں — نصب کرنے کے لیے نیچے سے ایک منتخب کریں۔'
     },
     generatePet: {
       title: 'ایک پیٹ تیار کریں',
@@ -1130,55 +1170,55 @@ export const ur = defineLocale({
       referenceImageInvalid: 'حوالہ تصویر نہیں پڑھی جا سکی۔ PNG، JPG، WebP یا GIF آزمائیں۔',
       adopt: 'قبول کریں',
       startOver: 'دوبارہ شروع کریں',
-      hatchRow: (_state, done, total) => `Sketching frame ${done} of ${total}…`,
+      hatchRow: (_state, done, total) => `Sketching frame ${done} of ${total}…`
     },
     sections: {
       system: 'سسٹم',
       usage: 'استعمال',
       maintenance: 'دیکھ بھال',
-      sessions: 'سیشنز',
+      sessions: 'سیشنز'
     },
     sectionDescriptions: {
       maintenance: 'تشخیص، بیک اپ، کیوریٹر اور میموری ڈیٹا',
       sessions: 'سیشنز تلاش اور منظم کریں',
       system: 'اسٹیٹس، لاگز اور سسٹم ایکشنز',
-      usage: 'وقت کے ساتھ ٹوکن، لاگت اور مہارت کی سرگرمی',
+      usage: 'وقت کے ساتھ ٹوکن، لاگت اور مہارت کی سرگرمی'
     },
     nav: {
       newChat: {
         title: 'نئی سیشن',
-        detail: 'تازہ سیشن شروع کریں',
+        detail: 'تازہ سیشن شروع کریں'
       },
       settings: {
         title: 'سیٹنگز',
-        detail: 'OpenAmer ڈیسک ٹاپ کنفیگر کریں',
+        detail: 'OpenAmer ڈیسک ٹاپ کنفیگر کریں'
       },
       skills: {
         title: 'صلاحیتیں',
-        detail: 'مہارتیں، ٹولز اور MCP سرورز',
+        detail: 'مہارتیں، ٹولز اور MCP سرورز'
       },
       messaging: {
         title: 'پیغام رسانی',
-        detail: 'Telegram، Slack، Discord اور مزید سیٹ اپ کریں',
+        detail: 'Telegram، Slack، Discord اور مزید سیٹ اپ کریں'
       },
       artifacts: {
         title: 'آرٹی فیکٹس',
-        detail: 'تیار کردہ نتائج دیکھیں',
-      },
+        detail: 'تیار کردہ نتائج دیکھیں'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'سیشنز پینل',
-        detail: 'سیشنز تلاش، پن اور منظم کریں',
+        detail: 'سیشنز تلاش، پن اور منظم کریں'
       },
       system: {
         title: 'سسٹم پینل',
-        detail: 'گیٹ وے اسٹیٹس، لاگز، دوبارہ شروع/اپ ڈیٹ',
+        detail: 'گیٹ وے اسٹیٹس، لاگز، دوبارہ شروع/اپ ڈیٹ'
       },
       usage: {
         title: 'استعمال پینل',
-        detail: 'ٹوکن، لاگت اور مہارت کی سرگرمی',
-      },
+        detail: 'ٹوکن، لاگت اور مہارت کی سرگرمی'
+      }
     },
     installTheme: {
       title: 'تھیم انسٹال کریں…',
@@ -1190,7 +1230,7 @@ export const ur = defineLocale({
       install: 'انسٹال کریں',
       installing: 'انسٹال ہو رہا ہے...',
       installed: 'انسٹال ہو چکی ہے',
-      installs: count => `${count} installs`,
+      installs: count => `${count} installs`
     },
     settingsFields: 'ترتیبات کے خانے',
     mcpServers: 'MCP سرورز',
@@ -1276,14 +1316,14 @@ export const ur = defineLocale({
       resetConfirm: target => `Delete ${target}? This cannot be undone.`,
       resetDone: files => `Deleted ${files}.`,
       actionStarted: name => `${name} started — tailing log...`,
-      actionFailed: name => `${name} failed to start`,
+      actionFailed: name => `${name} failed to start`
     },
     startInBranch: branch => `New conversation in ${branch}`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Active sessions ${count}`,
     days: count => `${count}d`,
     actualCost: cost => `actual ${cost}`,
     noUsage: period => `No usage in the last ${period} days.`,
-    actions: count => `${count} actions`,
+    actions: count => `${count} actions`
   },
   messaging: {
     search: 'میسیجنگ تلاش کریں...',
@@ -1298,7 +1338,7 @@ export const ur = defineLocale({
       not_configured: 'ترتیب دیے جانے کی ضرورت ہے',
       pending_restart: 'دوبارہ شروع کرنے کی ضرورت ہے',
       retrying: 'دوبارہ کوشش ہو رہی ہے',
-      startup_failed: 'شروع کرنا ناکام',
+      startup_failed: 'شروع کرنا ناکام'
     },
     unknown: 'نامعلوم',
     hintPendingRestart: 'یہ تبدیلی لاگو کرنے کے لیے گیٹ وے کو اسٹیٹس بار سے دوبارہ شروع کریں۔',
@@ -1310,7 +1350,8 @@ export const ur = defineLocale({
     openSetupGuide: 'ترتیب کی رہنمائی کھولیں',
     required: 'ضروری',
     recommended: 'تجویز کردہ',
-    noTokenNeeded: 'اس پلیٹ فارم کو یہاں ٹوکن کی ضرورت نہیں۔ اوپر دی گئی ترتیب کی رہنمائی پر عمل کریں، پھر نیچے اسے فعال کریں۔',
+    noTokenNeeded:
+      'اس پلیٹ فارم کو یہاں ٹوکن کی ضرورت نہیں۔ اوپر دی گئی ترتیب کی رہنمائی پر عمل کریں، پھر نیچے اسے فعال کریں۔',
     enabled: 'فعال',
     disabled: 'غیر فعال',
     unsavedChanges: 'غیر محفوظ تبدیلیاں',
@@ -1325,124 +1366,124 @@ export const ur = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'بوٹ ٹوکن',
         help: '@BotFather کے ساتھ ایک بوٹ بنائیں، پھر اس کا دیا گیا ٹوکن چسپاں کریں۔',
-        placeholder: 'ٹیلیگرام بوٹ ٹوکن چسپاں کریں',
+        placeholder: 'ٹیلیگرام بوٹ ٹوکن چسپاں کریں'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'اجازت شدہ ٹیلیگرام صارف آئی ڈیز',
-        help: 'تجویز کردہ۔ @userinfobot سے حاصل کردہ عددی آئی ڈیز، کوما سے الگ۔ اس کے بغیر کوئی بھی آپ کے بوٹ کو براہِ راست پیغام بھیج سکتا ہے۔',
+        help: 'تجویز کردہ۔ @userinfobot سے حاصل کردہ عددی آئی ڈیز، کوما سے الگ۔ اس کے بغیر کوئی بھی آپ کے بوٹ کو براہِ راست پیغام بھیج سکتا ہے۔'
       },
       TELEGRAM_PROXY: {
         label: 'پراکسی URL',
-        help: 'صرف ایسے نیٹ ورکس میں ضروری ہے جہاں ٹیلیگرام بلاک ہے۔',
+        help: 'صرف ایسے نیٹ ورکس میں ضروری ہے جہاں ٹیلیگرام بلاک ہے۔'
       },
       DISCORD_BOT_TOKEN: {
         label: 'بوٹ ٹوکن',
-        help: 'Discord ڈویلپر پورٹل میں ایپلیکیشن بنائیں، بوٹ شامل کریں، پھر اس کا ٹوکن چسپاں کریں۔',
+        help: 'Discord ڈویلپر پورٹل میں ایپلیکیشن بنائیں، بوٹ شامل کریں، پھر اس کا ٹوکن چسپاں کریں۔'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'اجازت شدہ Discord صارف آئی ڈیز',
-        help: 'تجویز کردہ۔ کوما سے الگ Discord صارف آئی ڈیز۔',
+        help: 'تجویز کردہ۔ کوما سے الگ Discord صارف آئی ڈیز۔'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'جواب کا انداز',
-        help: 'پہلے، سب، یا بند',
+        help: 'پہلے، سب، یا بند'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'تمام Discord صارفین کو اجازت دیں',
-        help: 'صرف ترقیاتی۔ جب سچ ہو، کوئی بھی شخص اجازت فہرست کے بغیر بوٹ کو DM کر سکتا ہے۔',
+        help: 'صرف ترقیاتی۔ جب سچ ہو، کوئی بھی شخص اجازت فہرست کے بغیر بوٹ کو DM کر سکتا ہے۔'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ہوم چینل ID',
-        help: 'وہ چینل جہاں بوٹ خود بخود پیغامات بھیجتا ہے (کرون آؤٹ پُٹ، یاددہانیاں)۔',
+        help: 'وہ چینل جہاں بوٹ خود بخود پیغامات بھیجتا ہے (کرون آؤٹ پُٹ، یاددہانیاں)۔'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'ہوم چینل کا نام',
-        help: 'لاگز اور اسٹیٹس آؤٹ پُٹ میں ہوم چینل کا دکھایا جانے والا نام۔',
+        help: 'لاگز اور اسٹیٹس آؤٹ پُٹ میں ہوم چینل کا دکھایا جانے والا نام۔'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'تمام iMessage صارفین کو اجازت دیں',
-        help: 'جب سچ ہو، BlueBubbles کی اجازت فہرست نظرانداز کریں۔',
+        help: 'جب سچ ہو، BlueBubbles کی اجازت فہرست نظرانداز کریں۔'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'تمام Mattermost صارفین کو اجازت دیں',
+        label: 'تمام Mattermost صارفین کو اجازت دیں'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'ہوم چینل',
+        label: 'ہوم چینل'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'تمام QQ صارفین کو اجازت دیں',
+        label: 'تمام QQ صارفین کو اجازت دیں'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ ہوم چینل',
-        help: 'کرون ترسیل کے لیے ڈیفالٹ چینل یا گروپ۔',
+        help: 'کرون ترسیل کے لیے ڈیفالٹ چینل یا گروپ۔'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ ہوم چینل کا نام',
+        label: 'QQ ہوم چینل کا نام'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack بوٹ ٹوکن',
         help: 'اپنی Slack ایپ انسٹال کرنے کے بعد OAuth & Permissions سے بوٹ ٹوکن استعمال کریں۔',
-        placeholder: 'Slack بوٹ ٹوکن چسپاں کریں',
+        placeholder: 'Slack بوٹ ٹوکن چسپاں کریں'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack ایپ ٹوکن',
         help: 'Socket Mode کے لیے ایپ کا لیول ٹوکن استعمال کریں۔',
-        placeholder: 'Slack ایپ ٹوکن پیسٹ کریں',
+        placeholder: 'Slack ایپ ٹوکن پیسٹ کریں'
       },
       SLACK_ALLOWED_USERS: {
         label: 'اجازت یافتہ Slack صارف IDs',
-        help: 'تجویز کردہ۔ کوما سے الگ کیے گئے Slack صارف IDs۔',
+        help: 'تجویز کردہ۔ کوما سے الگ کیے گئے Slack صارف IDs۔'
       },
       MATTERMOST_URL: {
         label: 'سرور URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'بوٹ ٹوکن',
+        label: 'بوٹ ٹوکن'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'اجازت یافتہ صارف IDs',
-        help: 'تجویز کردہ۔ کوما سے الگ کیے گئے Mattermost صارف IDs۔',
+        help: 'تجویز کردہ۔ کوما سے الگ کیے گئے Mattermost صارف IDs۔'
       },
       MATRIX_HOMESERVER: {
         label: 'ہوم سرور URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'ایکسیس ٹوکن',
+        label: 'ایکسیس ٹوکن'
       },
       MATRIX_USER_ID: {
         label: 'بوٹ صارف ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'اجازت یافتہ Matrix صارف IDs',
-        help: 'تجویز کردہ۔ @user:server فارمیٹ میں کوما سے الگ کیے گئے صارف IDs۔',
+        help: 'تجویز کردہ۔ @user:server فارمیٹ میں کوما سے الگ کیے گئے صارف IDs۔'
       },
       SIGNAL_HTTP_URL: {
         label: 'Signal برج URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'چلتے ہوئے signal-cli REST برج کا URL۔',
+        help: 'چلتے ہوئے signal-cli REST برج کا URL۔'
       },
       SIGNAL_ACCOUNT: {
         label: 'فون نمبر',
-        help: 'آپ کے signal-cli برج کے ساتھ رجسٹرڈ نمبر۔',
+        help: 'آپ کے signal-cli برج کے ساتھ رجسٹرڈ نمبر۔'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'اجازت یافتہ Signal صارفین',
-        help: 'تجویز کردہ۔ کوما سے الگ کردہ Signal شناختی کارندے۔',
+        help: 'تجویز کردہ۔ کوما سے الگ کردہ Signal شناختی کارندے۔'
       },
       WHATSAPP_ENABLED: {
         label: 'WhatsApp برج فعال کریں',
-        help: 'نیچے والے ٹوگل سے خودکار طور پر مقرر ہوتا ہے۔ جب تک آپ کو ضرورت معلوم نہ ہو، اسے ویسے ہی چھوڑ دیں۔',
+        help: 'نیچے والے ٹوگل سے خودکار طور پر مقرر ہوتا ہے۔ جب تک آپ کو ضرورت معلوم نہ ہو، اسے ویسے ہی چھوڑ دیں۔'
       },
       WHATSAPP_MODE: {
-        label: 'برج موڈ',
+        label: 'برج موڈ'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'اجازت یافتہ WhatsApp صارفین',
-        help: 'تجویز کردہ۔ کوما سے الگ فون نمبر یا WhatsApp IDs۔',
-      },
+        help: 'تجویز کردہ۔ کوما سے الگ فون نمبر یا WhatsApp IDs۔'
+      }
     },
     advanced: count => `Advanced (${count})`,
     clearField: key => `Clear ${key}`,
@@ -1456,8 +1497,7 @@ export const ur = defineLocale({
     failedUpdate: name => `Failed to update ${name}`,
     failedSave: name => `Failed to save ${name}`,
     failedClear: key => `Failed to clear ${key}`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     deleting: 'حذف کر رہے ہیں...',
@@ -1485,7 +1525,8 @@ export const ur = defineLocale({
     hint: 'رسائی چلتے ہی سبسکرپشن تبدیلیاں فوری طور پر دوبارہ لوڈ ہوتی ہیں۔ غیر فعال سبسکرپشنز آئنگ ایونٹس کو مسترد کرتی ہیں۔',
     empty: 'ابھی کوئی ویب ہوکس سبسکرپشن نہیں۔',
     disabledTitle: 'ویب ہوکس ریسیور فعال نہیں ہے',
-    disabledBody: 'ویب ہوکس اپنے الگ گیٹ وے پلیٹ فارم ہیں۔ آئنگ HTTP ایونٹس قبول کرنے کے لیے انہیں یہاں فعال کریں؛ چیٹ چینلز صرف اس وقت درکار ہوتی ہیں جب سبسکرپشن Telegram، Discord، Slack یا کسی دوسرے چینل کو ترسیل کرتی ہو۔',
+    disabledBody:
+      'ویب ہوکس اپنے الگ گیٹ وے پلیٹ فارم ہیں۔ آئنگ HTTP ایونٹس قبول کرنے کے لیے انہیں یہاں فعال کریں؛ چیٹ چینلز صرف اس وقت درکار ہوتی ہیں جب سبسکرپشن Telegram، Discord، Slack یا کسی دوسرے چینل کو ترسیل کرتی ہو۔',
     enable: 'ویب ہوکس فعال کریں',
     enabling: 'فعال کیا جا رہا ہے...',
     enableRow: 'فعال کریں',
@@ -1512,7 +1553,7 @@ export const ur = defineLocale({
       github_comment: 'GitHub تبصرہ',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     subscriptions: (count: number) => `Subscriptions (${count})`,
     enabled: (name: string) => `Enabled: "${name}"`,
@@ -1521,7 +1562,7 @@ export const ur = defineLocale({
     toggleFailed: (name: string) => `Failed to update "${name}"`,
     restartFailed: (detail: string) => `Gateway restart failed${detail}`,
     webhookUrl: 'Webhook URL',
-    createFailed: (detail: string) => `Failed to create: ${detail}`,
+    createFailed: (detail: string) => `Failed to create: ${detail}`
   },
   profiles: {
     close: 'پروفائل بند کریں',
@@ -1599,7 +1640,7 @@ export const ur = defineLocale({
     env: 'env',
     soulPlaceholder: mode => `The system prompt / persona for this profile.
 Leave blank to keep the ${mode} default.`,
-    invalidName: hint => `Invalid name. ${hint}`,
+    invalidName: hint => `Invalid name. ${hint}`
   },
   cron: {
     close: 'کرون بند کریں',
@@ -1613,14 +1654,14 @@ Leave blank to keep the ${mode} default.`,
       paused: 'وقفہ',
       disabled: 'غیر فعال',
       error: 'خرابی',
-      completed: 'مکمل',
+      completed: 'مکمل'
     },
     deliveryLabels: {
       local: 'یہ ڈیسک ٹاپ',
       email: 'ای میل',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'روزانہ',
@@ -1629,7 +1670,7 @@ Leave blank to keep the ${mode} default.`,
       monthly: 'ماہانہ',
       hourly: 'گھنٹے میں',
       'every-15-minutes': 'ہر 15 منٹ',
-      custom: 'حسبِ ضرورت',
+      custom: 'حسبِ ضرورت'
     },
     scheduleHints: {
       daily: 'روزانہ شام 9:00 بجے',
@@ -1638,7 +1679,7 @@ Leave blank to keep the ${mode} default.`,
       monthly: 'ہر مہینے کے پہلے دن شام 9:00 بجے',
       hourly: 'ہر گھنٹے کے آغاز میں',
       'every-15-minutes': 'ہر 15 منٹ',
-      custom: 'کرون نحو یا قدرتی زبان',
+      custom: 'کرون نحو یا قدرتی زبان'
     },
     days: {
       '0': 'اتوار',
@@ -1648,11 +1689,12 @@ Leave blank to keep the ${mode} default.`,
       '4': 'جمعرات',
       '5': 'جمعہ',
       '6': 'ہفتہ',
-      '7': 'اتوار',
+      '7': 'اتوار'
     },
     topOfHour: 'ہر گھنٹے کے آغاز پر',
     newCron: 'نیا کرون',
-    emptyDescNew: 'کرون ایکسپریشن پر پرامپٹ چلانے کا شیڈول بنائیں۔ OpenAmer اسے چلا کر نتائج آپ کے منتخب کردہ مقصد پر بھیجے گا۔',
+    emptyDescNew:
+      'کرون ایکسپریشن پر پرامپٹ چلانے کا شیڈول بنائیں۔ OpenAmer اسے چلا کر نتائج آپ کے منتخب کردہ مقصد پر بھیجے گا۔',
     emptyDescSearch: 'زیادہ کشادہ تلاشی کی کوشش کریں۔',
     emptyTitleNew: 'ابھی کوئی شیڈول شدہ نوکری نہیں',
     emptyTitleSearch: 'کوئی مماثلہ نہیں',
@@ -1688,7 +1730,8 @@ Leave blank to keep the ${mode} default.`,
     editTitle: 'کرون جاب میں ترمیم کریں',
     createTitle: 'نیا کرون جاب',
     editDesc: 'شیڈول، پرامپٹ یا ڈیلیوری ٹارگٹ اپ ڈیٹ کریں۔ تبدیلیاں اگلی بار لاگو ہوں گی۔',
-    createDesc: 'پرامپٹ کو خودکار طور پر چلانے کے لیے شیڈول کریں۔ کرون نحو یا "ہر 15 منٹ" جیسا قدرتی جملہ استعمال کریں۔',
+    createDesc:
+      'پرامپٹ کو خودکار طور پر چلانے کے لیے شیڈول کریں۔ کرون نحو یا "ہر 15 منٹ" جیسا قدرتی جملہ استعمال کریں۔',
     nameLabel: 'نام',
     namePlaceholder: 'صبح کی بریفنگ',
     promptLabel: 'پرامپٹ',
@@ -1710,7 +1753,7 @@ Leave blank to keep the ${mode} default.`,
     createAction: 'کرون بنائیں',
     tabs: {
       jobs: 'کام',
-      blueprints: 'بلیوپرنٹس',
+      blueprints: 'بلیوپرنٹس'
     },
     blueprints: {
       tab: 'بلیوپرنٹس',
@@ -1724,7 +1767,7 @@ Leave blank to keep the ${mode} default.`,
       loading: 'بلیوپرنٹس لوڈ ہو رہے ہیں...',
       failedLoad: 'بلیوپرنٹس لوڈ نہیں ہو سکے',
       emptyTitle: 'کوئی بلیوپرنٹ دستیاب نہیں',
-      emptyDesc: 'اس بیک اینڈ پر کوئی آٹومیشن بلیوپرنٹ دستیاب نہیں۔',
+      emptyDesc: 'اس بیک اینڈ پر کوئی آٹومیشن بلیوپرنٹ دستیاب نہیں۔'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `day ${value}`,
@@ -1733,7 +1776,7 @@ Leave blank to keep the ${mode} default.`,
     everyDayOfWeekAt: (day, time) => `Every ${day} at ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Monthly on day ${dayOfMonth} at ${time}`,
     everyHourAt: minute => `Every hour at :${minute}`,
-    actionsFor: title => `Actions for ${title}`,
+    actionsFor: title => `Actions for ${title}`
   },
   artifacts: {
     search: 'آرٹی فیکٹس تلاش کریں...',
@@ -1767,14 +1810,14 @@ Leave blank to keep the ${mode} default.`,
     copyUrl: 'URL کاپی کریں',
     copyPath: 'پاتھ کاپی کریں',
     rangeOf: (start, end, total) => `${start}-${end} of ${total}`,
-    goToPage: (itemLabel, page) => `Go to ${itemLabel} page ${page}`,
+    goToPage: (itemLabel, page) => `Go to ${itemLabel} page ${page}`
   },
   sidebar: {
     nav: {
       'new-session': 'نیا سیشن',
       skills: 'صلاحیتیں',
       messaging: 'پیغام رسانی',
-      artifacts: 'آرٹی فیکٹس',
+      artifacts: 'آرٹی فیکٹس'
     },
     searchAria: 'سیشن تلاش کریں',
     searchPlaceholder: 'سیشن تلاش کریں…',
@@ -1826,11 +1869,14 @@ Leave blank to keep the ${mode} default.`,
       removeFromSidebar: 'سائیڈ بار سے چھپائیں',
       createFailed: 'پروجیکٹ نہیں بنا سکا',
       removeWorktreeFailed: 'ورک ٹری حذف نہیں کی جا سکی (غیر کمٹ� شدہ تبدیلیاں؟)',
-      removeWorktreeConfirm: 'اسے گیٹ سے ہٹائیں (ورک ٹری ڈائریکٹری حذف ہوگی؛ برانچ باقی رہے گی)، یا صرف لین کو سائیڈ بار سے چھپا کر ورک ٹری ڈسک پر رہنے دیں۔',
-      removeWorktreeDirty: 'اس ورک ٹری میں غیر کمٹٹ شدہ تبدیلیاں ہیں۔ زور سے حذف کریں (وہ تبدیلیاں ضائع ہو جائیں گی)، یا صرف لین چھپا کر ورک ٹری ڈسک پر رکھیں۔',
+      removeWorktreeConfirm:
+        'اسے گیٹ سے ہٹائیں (ورک ٹری ڈائریکٹری حذف ہوگی؛ برانچ باقی رہے گی)، یا صرف لین کو سائیڈ بار سے چھپا کر ورک ٹری ڈسک پر رہنے دیں۔',
+      removeWorktreeDirty:
+        'اس ورک ٹری میں غیر کمٹٹ شدہ تبدیلیاں ہیں۔ زور سے حذف کریں (وہ تبدیلیاں ضائع ہو جائیں گی)، یا صرف لین چھپا کر ورک ٹری ڈسک پر رکھیں۔',
       forceRemove: 'زور سے حذف کریں',
       back: 'تمام منصوبے',
-      staleBackend: 'Update the OpenAmer backend to create projects — your backend is older than this desktop app (Settings → Updates → Backend).',
+      staleBackend:
+        'Update the OpenAmer backend to create projects — your backend is older than this desktop app (Settings → Updates → Backend).',
       deleteConfirm: 'This removes the saved project from OpenAmer. Files, git repos, and worktrees stay untouched.',
       startWork: 'New worktree',
       newWorktreeTitle: 'New worktree',
@@ -1853,7 +1899,7 @@ Leave blank to keep the ${mode} default.`,
       removeWorktree: 'Remove worktree',
       enter: label => `Open ${label}`,
       reorder: label => `Reorder ${label}`,
-      toggle: label => `Toggle ${label} sessions`,
+      toggle: label => `Toggle ${label} sessions`
     },
     row: {
       sessionRunning: 'سیشن جاری ہے',
@@ -1886,21 +1932,21 @@ Leave blank to keep the ${mode} default.`,
       actionsFor: title => `Actions for ${title}`,
       handoffOrigin: platform => `Handed off from ${platform}`,
       ownedByProfile: profile => `Profile: ${profile}`,
-      untitledChat: id => `Chat ${id}`,
+      untitledChat: id => `Chat ${id}`
     },
     dateDivider: {
       today: 'آج کے اوقات',
       yesterday: 'کل',
       thisWeek: 'اس ہفتے کے اوقات',
       lastWeek: 'پچھلا ہفتہ',
-      thisMonth: 'اس مہینے کے اوقات',
+      thisMonth: 'اس مہینے کے اوقات'
     },
     loading: 'لوڈ ہو رہا ہے…',
     loadMore: 'مزید لوڈ کریں',
     noMatch: query => `No sessions match “${query}”.`,
     newSessionIn: label => `New session in ${label}`,
     showMoreIn: (count, label) => `Show ${count} more in ${label}`,
-    loadCount: step => `Load ${step} more`,
+    loadCount: step => `Load ${step} more`
   },
   composer: {
     message: 'پیغام',
@@ -1932,7 +1978,7 @@ Leave blank to keep the ${mode} default.`,
       'composer.history': 'پاپ اوور / ہسٹری بدلیں',
       'composer.mention': 'فائلیں، فولڈرز، یو آر ایل اور گِت سے ریفرنس دیں',
       'composer.slash': 'سلیش کمانڈ پیلٹ',
-      'composer.help': 'یہ فوری مدد (ختم کرنے کے لیے حذف کریں)',
+      'composer.help': 'یہ فوری مدد (ختم کرنے کے لیے حذف کریں)'
     },
     attachUrlTitle: 'URL منسلک کریں',
     attachUrlDesc: 'OpenAmer صفحہ حاصل کر کے اسے اس راؤنڈ کے لیے بطور سیاق و حوالہ شامل کرے گا۔',
@@ -1966,7 +2012,7 @@ Leave blank to keep the ${mode} default.`,
       '/resume': 'پچھلا سیشن جاری رکھیں',
       '/details': 'ٹرانسکرپٹ کی تفصیل کا درجہ کنٹرول کریں',
       '/copy': 'منتخب متن یا اسسٹنٹ کا آخری پیغام کاپی کریں',
-      '/quit': 'OpenAmer سے خارج ہوں',
+      '/quit': 'OpenAmer سے خارج ہوں'
     },
     queueStuckTitle: 'کیو شد پیغام بھیجا نہیں جا سکا',
     queueStuckBody: 'کیو شدٹرن بھیجنے میں مسلسل ناکام رہا۔ یہ اب بھی قطار میں ہے — دوبارہ بھیجنے کی کوشش کریں۔',
@@ -1996,7 +2042,7 @@ Leave blank to keep the ${mode} default.`,
       'Describe what you need',
       'What should we tackle?',
       'Ask anything',
-      'Start with a goal',
+      'Start with a goal'
     ],
     followUpPlaceholders: [
       'Send a follow-up',
@@ -2005,7 +2051,7 @@ Leave blank to keep the ${mode} default.`,
       "What's next?",
       'Keep it going',
       'Push it further',
-      'Adjust or continue',
+      'Adjust or continue'
     ],
     queued: count => `${count} Queued`,
     queuedPaused: count => `${count} Queued — paused`,
@@ -2021,19 +2067,19 @@ Leave blank to keep the ${mode} default.`,
       codeReview: {
         label: 'Code review',
         description: 'Audit the current change for regressions, dropped edge cases, and missing tests.',
-        text: 'Please review this for bugs, regressions, and missing tests.',
+        text: 'Please review this for bugs, regressions, and missing tests.'
       },
       implementationPlan: {
         label: 'Implementation plan',
         description: 'Outline an approach before touching code so the diff stays focused.',
-        text: 'Please make a concise implementation plan before changing code.',
+        text: 'Please make a concise implementation plan before changing code.'
       },
       explainThis: {
         label: 'Explain this',
         description: 'Walk through how the selected code works and link to the key files.',
-        text: 'Please explain how this works and point me to the key files.',
-      },
-    },
+        text: 'Please explain how this works and point me to the key files.'
+      }
+    }
   },
   statusStack: {
     coding: {
@@ -2046,7 +2092,8 @@ Leave blank to keep the ${mode} default.`,
       openPr: 'PR کھولیں',
       ghMissing: 'GitHub CLI (gh) انسٹال کریں اور PR کھولنے کے لیے سائن ان کریں',
       agentShip: 'OpenAmer سے PR کھولنے کو کہیں',
-      agentShipPrompt: 'موجودہ تبدیلیوں کا جائزہ لیں، واضح conventional-commit پیغام کے ساتھ انہیں کمیٹ کریں، برانچ پش کریں اور پل ریکویسٹ کھولیں۔',
+      agentShipPrompt:
+        'موجودہ تبدیلیوں کا جائزہ لیں، واضح conventional-commit پیغام کے ساتھ انہیں کمیٹ کریں، برانچ پش کریں اور پل ریکویسٹ کھولیں۔',
       newBranch: 'نئی برانچ',
       worktrees: 'ورک ٹریز',
       title: 'Working tree',
@@ -2078,7 +2125,7 @@ Leave blank to keep the ${mode} default.`,
       commitPlaceholder: 'Message (⌘↵ to commit)',
       branchOffFrom: base => `New branch from ${base}`,
       switchTo: branch => `Switch to ${branch}`,
-      switchFailed: branch => `Could not switch to ${branch}`,
+      switchFailed: branch => `Could not switch to ${branch}`
     },
     agents: 'Agents',
     background: count => `${count} Background`,
@@ -2087,7 +2134,7 @@ Leave blank to keep the ${mode} default.`,
     running: 'Running',
     stop: 'Stop',
     dismiss: 'Dismiss',
-    exit: code => `exit ${code}`,
+    exit: code => `exit ${code}`
   },
   updates: {
     stages: {
@@ -2102,7 +2149,7 @@ Leave blank to keep the ${mode} default.`,
       done: 'اپ ڈیٹ مکمل',
       manual: 'اپ ڈیٹ ٹرمینل سے کریں',
       guiSkew: 'ڈیسک ٹاپ ایپ اپ ڈیٹ کریں',
-      error: 'اپ ڈیٹ روک دیا گیا ہے',
+      error: 'اپ ڈیٹ روک دیا گیا ہے'
     },
     checking: 'اپ ڈیٹس تلاش کی جا رہی ہیں…',
     checkFailedTitle: 'اپ ڈیٹس چیک نہیں کی جا سکیں',
@@ -2125,28 +2172,33 @@ Leave blank to keep the ${mode} default.`,
       pulling: 'Backend updating…',
       restarting: 'Backend restarting to load the update…',
       notAvailable: 'Update not available for this backend.',
-      failed: 'Backend update failed.',
+      failed: 'Backend update failed.'
     },
     appErrors: {
-      updateLocked: 'اپ ڈیٹ منسوخ: کوئی دوسرا OpenAmer ونڈو یا openamer چلا رہا ٹرمینل اس انسٹال کو کھلا رکھا ہے۔ اسے بند کرکے دوبارہ کوشش کریں۔',
-      updateFailed: 'اپ ڈیٹ مکمل نہیں ہوا۔ کوئی فکر نہیں — کچھ بھی ضائع نہیں ہوا۔ اب دوبارہ کوشش کر سکتے ہیں۔',
+      updateLocked:
+        'اپ ڈیٹ منسوخ: کوئی دوسرا OpenAmer ونڈو یا openamer چلا رہا ٹرمینل اس انسٹال کو کھلا رکھا ہے۔ اسے بند کرکے دوبارہ کوشش کریں۔',
+      updateFailed: 'اپ ڈیٹ مکمل نہیں ہوا۔ کوئی فکر نہیں — کچھ بھی ضائع نہیں ہوا۔ اب دوبارہ کوشش کر سکتے ہیں۔'
     },
     maybeLater: 'Maybe later',
     moreChanges: count => `+ ${count} more change${count === 1 ? '' : 's'} included.`,
     manualTitle: 'Update from your terminal',
-    manualBody: 'You installed OpenAmer from the command line, so updates run there too. Paste this into your terminal:',
+    manualBody:
+      'You installed OpenAmer from the command line, so updates run there too. Paste this into your terminal:',
     manualPickedUp: 'OpenAmer will pick up the new version next time you launch it.',
     guiSkewTitle: 'Update the desktop app',
-    guiSkewBody: 'The backend was updated, but this desktop app package wasn’t changed. Update or reinstall the OpenAmer desktop app (your AppImage / .deb / .rpm) to match.',
+    guiSkewBody:
+      'The backend was updated, but this desktop app package wasn’t changed. Update or reinstall the OpenAmer desktop app (your AppImage / .deb / .rpm) to match.',
     copy: 'Copy',
     copied: 'Copied',
     done: 'Done',
-    applyingBody: 'The OpenAmer updater takes over in its own window and reopens OpenAmer automatically when it’s done. Please don’t reopen OpenAmer yourself while it’s updating.',
-    applyingBodyBackend: 'The remote backend is applying the update and will restart. OpenAmer reconnects automatically when it’s back.',
+    applyingBody:
+      'The OpenAmer updater takes over in its own window and reopens OpenAmer automatically when it’s done. Please don’t reopen OpenAmer yourself while it’s updating.',
+    applyingBodyBackend:
+      'The remote backend is applying the update and will restart. OpenAmer reconnects automatically when it’s back.',
     applyingClose: 'This window will close while the update runs, then OpenAmer reopens on its own.',
     errorTitle: 'Update didn’t finish',
     errorBody: 'No worries — nothing was lost. You can try again now.',
-    notNow: 'Not now',
+    notNow: 'Not now'
   },
   install: {
     stageStates: {
@@ -2154,7 +2206,7 @@ Leave blank to keep the ${mode} default.`,
       running: 'انسٹال ہو رہا ہے',
       succeeded: 'مکمل',
       skipped: 'چھوڑ دیا گیا',
-      failed: 'ناکام',
+      failed: 'ناکام'
     },
     oneTimeTitle: 'OpenAmer کو ایک بار انسٹال کرنا ضروری ہے',
     installCommand: 'انسٹال کمانڈ',
@@ -2163,10 +2215,12 @@ Leave blank to keep the ${mode} default.`,
     installTo: 'یہاں انسٹال ہوگا',
     retryAfterRun: 'میں نے اسے چلا دیا ہے -- دوبارہ کوشش کریں',
     setupChoiceTitle: 'OpenAmer ڈیسک ٹاپ سیٹ ایپ کریں',
-    setupChoiceDesc: 'اس ایپ کو اپنے موجودہ OpenAmer گیٹ وے سے منسلک کریں، یا اس کمپیوٹر پر OpenAmer مقامی طور پر انسٹال کریں۔',
+    setupChoiceDesc:
+      'اس ایپ کو اپنے موجودہ OpenAmer گیٹ وے سے منسلک کریں، یا اس کمپیوٹر پر OpenAmer مقامی طور پر انسٹال کریں۔',
     connectExistingTitle: 'موجودہ OpenAmer سے منسلک ہوں',
     connectExistingShort: 'موجودہ سے منسلک کریں',
-    connectExistingDesc: 'سیشن ٹوکن یا براؤزر سائن اِن کے ساتھ ریموٹ بیک اینڈ استعمال کریں۔ کوئی مقامی انسٹال شروع نہیں ہوگا۔',
+    connectExistingDesc:
+      'سیشن ٹوکن یا براؤزر سائن اِن کے ساتھ ریموٹ بیک اینڈ استعمال کریں۔ کوئی مقامی انسٹال شروع نہیں ہوگا۔',
     installLocalTitle: 'OpenAmer مقامی طور پر انسٹال کریں',
     incompleteTokenTest: 'اس گیٹ وے کو آزمالنے سے پہلے سیشن ٹوکن درج کریں۔',
     testConnection: 'کنکشن آزمائیں',
@@ -2175,8 +2229,10 @@ Leave blank to keep the ${mode} default.`,
     failedTitle: 'نصب ناکام',
     settingUpTitle: 'OpenAmer Agent سیٹ اپ ہو رہا ہے',
     finishingTitle: 'آخری مراحل مکمل کیے جا رہے ہیں',
-    failedDesc: 'نصب کا ایک مرحلہ ناکام ہوا۔ Windows پر ایسا تب ہو سکتا ہے جب OpenAmer CLI یا ڈیسک ٹاپ کا کوئی اور 实例 چل رہا ہو۔ جاری OpenAmer instances بند کریں، پھر دوبارہ کوشش کریں۔ مکمل ریکارڈ کے لیے تفصیلات یا ڈیسک ٹاپ لاگ دیکھیں۔',
-    activeDesc: 'یہ ایک بار کا سیٹ اپ ہے۔ OpenAmer installer ڈپنڈنسیز downloading اور آپ کی مشین کو ترتیب دے رہا ہے۔ آئندہ launches اس مرحلے کو چھوڑ دیں گے۔',
+    failedDesc:
+      'نصب کا ایک مرحلہ ناکام ہوا۔ Windows پر ایسا تب ہو سکتا ہے جب OpenAmer CLI یا ڈیسک ٹاپ کا کوئی اور 实例 چل رہا ہو۔ جاری OpenAmer instances بند کریں، پھر دوبارہ کوشش کریں۔ مکمل ریکارڈ کے لیے تفصیلات یا ڈیسک ٹاپ لاگ دیکھیں۔',
+    activeDesc:
+      'یہ ایک بار کا سیٹ اپ ہے۔ OpenAmer installer ڈپنڈنسیز downloading اور آپ کی مشین کو ترتیب دے رہا ہے۔ آئندہ launches اس مرحلے کو چھوڑ دیں گے۔',
     fetchingManifest: 'Installer manifest حاصل کیا جا رہا ہے...',
     error: 'خرابی',
     hideOutput: 'Installer output چھپائیں',
@@ -2191,7 +2247,8 @@ Leave blank to keep the ${mode} default.`,
     installLocalDesc: 'OpenAmer ڈاؤن لوڈ کریں، اس کا Python ماحول بنائیں اور اس کمپیوٹر پر backend چلائیں۔',
     localStartUnavailable: 'مقامی انسٹال شروع نہیں ہو سکا۔ OpenAmer Desktop دوبارہ شروع کریں اور کوشش کریں۔',
     remoteSetupTitle: 'موجودہ OpenAmer سے منسلک ہوں',
-    remoteSetupDesc: 'اپنا gateway URL درج کریں۔ OpenAmer Desktop خود بخود معلوم کرے گا کہ اسے token یا براؤزر سائن اِن کی ضرورت ہے یا نہیں۔',
+    remoteSetupDesc:
+      'اپنا gateway URL درج کریں۔ OpenAmer Desktop خود بخود معلوم کرے گا کہ اسے token یا براؤزر سائن اِن کی ضرورت ہے یا نہیں۔',
     remoteUrlDesc: 'OpenAmer gateway کا base URL استعمال کریں، بشمول https:// جب یہ ریموٹ ہو۔',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
     probing: 'Gateway authentication کا پتہ لگایا جا رہا ہے...',
@@ -2205,7 +2262,8 @@ Leave blank to keep the ${mode} default.`,
     tokenDesc: 'ریموٹ gateway کے .env فائل سے session token چسپاں کریں۔',
     pasteSessionToken: 'Session token چسپاں کریں',
     incompleteSignInTest: 'اس OAuth-gated gateway کا ٹیسٹ کرنے سے پہلے سائن اِن کریں۔',
-    unsupportedDesc: platform => `Automated first-launch install isn’t available on ${platform} yet. Open Terminal and run the command below, then relaunch this app. Subsequent launches will skip this step.`,
+    unsupportedDesc: platform =>
+      `Automated first-launch install isn’t available on ${platform} yet. Open Terminal and run the command below, then relaunch this app. Subsequent launches will skip this step.`,
     remoteUrlTitle: 'Gateway URL',
     authTitle: 'Authentication',
     authNeedsOauth: provider => `Sign in with ${provider} before testing this gateway.`,
@@ -2214,34 +2272,35 @@ Leave blank to keep the ${mode} default.`,
     testSucceeded: (baseUrl, version) => `Connected to ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} of ${total} steps complete`,
     currentStage: stage => ` -- now: ${stage}`,
-    lines: count => `${count} line${count === 1 ? '' : 's'}`,
+    lines: count => `${count} line${count === 1 ? '' : 's'}`
   },
   onboarding: {
     apiKeyOptions: {
       gemini: {
         short: 'Gemini ماڈلز',
-        description: 'Google Gemini ماڈلز تک براہ راست رسائی۔',
+        description: 'Google Gemini ماڈلز تک براہ راست رسائی۔'
       },
       xai: {
         short: 'Grok ماڈلز',
-        description: 'xAI Grok ماڈلز تک براہ راست رسائی۔',
+        description: 'xAI Grok ماڈلز تک براہ راست رسائی۔'
       },
       local: {
         short: 'سیلف ہوسٹڈ',
-        description: 'OpenAmer کو مقامی یا سیلف ہوسٹڈ OpenAI-م compatible اینڈ پوائنٹ کی طرف نشانہ کریں (vLLM، llama.cpp، Ollama، وغیرہ)۔',
+        description:
+          'OpenAmer کو مقامی یا سیلف ہوسٹڈ OpenAI-م compatible اینڈ پوائنٹ کی طرف نشانہ کریں (vLLM، llama.cpp، Ollama، وغیرہ)۔'
       },
       fireworks: {
         short: 'direct model API',
-        description: 'Direct access to models hosted by Fireworks AI.',
+        description: 'Direct access to models hosted by Fireworks AI.'
       },
       openrouter: {
         short: 'one key, many models',
-        description: 'Hosts hundreds of models behind a single key. Good default for new installs.',
+        description: 'Hosts hundreds of models behind a single key. Good default for new installs.'
       },
       openai: {
         short: 'GPT-class models',
-        description: 'Direct access to OpenAI models.',
-      },
+        description: 'Direct access to OpenAI models.'
+      }
     },
     backToSignIn: 'سائن اِن پر واپس',
     getKey: 'کلید حاصل کریں',
@@ -2254,7 +2313,7 @@ Leave blank to keep the ${mode} default.`,
     flowSubtitles: {
       pkce: 'سائن اِن کے لیے آپ کا براؤزر کھولتا ہے، پھر یہاں جاری رہتا ہے',
       device_code: 'آپ کے براؤزر میں تصدیقی صفحہ کھولتا ہے — OpenAmer خودکار طور پر جڑ جاتا ہے',
-      external: 'ایک بار اپنے ٹرمینل میں سائن اِن کریں، پھر چیٹ کرنے واپس آئیں',
+      external: 'ایک بار اپنے ٹرمینل میں سائن اِن کریں، پھر چیٹ کرنے واپس آئیں'
     },
     signInFailed: 'سائن اِن ناکام۔ دوبارہ کوشش کریں۔',
     pickDifferentProvider: 'دوسرا فراہم کنندہ منتخب کریں',
@@ -2293,11 +2352,13 @@ Leave blank to keep the ${mode} default.`,
     connectedPicking: provider => `${provider} connected. Picking a default model...`,
     signInWith: provider => `Sign in with ${provider}`,
     openedBrowser: provider => `We opened ${provider} in your browser.`,
-    autoBrowser: provider => `We opened ${provider} in your browser. Authorize OpenAmer there and you'll be connected automatically — nothing to copy or paste.`,
-    externalPending: provider => `${provider} signs in through its own CLI. Run this command in a terminal, then come back and pick "I've signed in":`,
+    autoBrowser: provider =>
+      `We opened ${provider} in your browser. Authorize OpenAmer there and you'll be connected automatically — nothing to copy or paste.`,
+    externalPending: provider =>
+      `${provider} signs in through its own CLI. Run this command in a terminal, then come back and pick "I've signed in":`,
     deviceCodeOpened: provider => `We opened ${provider} in your browser. Enter this code there:`,
     price: (input, output) => `${input} in / ${output} out per Mtok`,
-    docs: provider => `${provider} docs`,
+    docs: provider => `${provider} docs`
   },
   modelPicker: {
     title: 'ماڈل تبدیل کریں',
@@ -2313,13 +2374,13 @@ Leave blank to keep the ${mode} default.`,
     free: 'مفت',
     freeTier: 'مفت درجہ',
     priceTitle: 'ان پٹ / آؤٹ پٹ قیمت فی لاکھ ٹوکنز',
-    wasPrice: 'تھا',
+    wasPrice: 'تھا'
   },
   modelVisibility: {
     title: 'ماڈلز',
     search: 'ماڈلز تلاش کریں',
     noAuthenticatedProviders: 'کوئی مصدقہ فراہم کنندہ نہیں۔',
-    addProvider: 'فراہم کنندہ شامل کریں…',
+    addProvider: 'فراہم کنندہ شامل کریں…'
   },
   shell: {
     windowControls: 'ونڈو کے کنٹرولز',
@@ -2330,7 +2391,7 @@ Leave blank to keep the ${mode} default.`,
       noModels: 'کوئی ماڈل نہیں ملا',
       editModels: 'ماڈلز میں ترمیم کریں…',
       refreshModels: 'ماڈلز دوبارہ لوڈ کریں',
-      fast: 'تیز',
+      fast: 'تیز'
     },
     modelOptions: {
       noOptions: 'اس ماڈل کے لیے کوئی آپشن نہیں',
@@ -2346,7 +2407,7 @@ Leave blank to keep the ${mode} default.`,
       max: 'زیادہ سے زیادہ',
       ultra: 'انتہائی',
       updateFailed: 'ماڈل کا آپشن اپ ڈیٹ ناکام',
-      fastFailed: 'ٹیز موڈ اپ ڈیٹ ناکام',
+      fastFailed: 'ٹیز موڈ اپ ڈیٹ ناکام'
     },
     gatewayMenu: {
       gateway: 'گیٹ وے',
@@ -2361,7 +2422,7 @@ Leave blank to keep the ${mode} default.`,
       connection: label => `Connection: ${label}`,
       recentActivity: 'Recent activity',
       viewAllLogs: 'View all logs →',
-      messagingPlatforms: 'Messaging platforms',
+      messagingPlatforms: 'Messaging platforms'
     },
     statusbar: {
       hideTerminal: 'ٹرمینل چھپائیں',
@@ -2394,18 +2455,19 @@ Leave blank to keep the ${mode} default.`,
           subagent_definitions: 'ذیلی ایجنٹ کی وضاحتیں',
           system_prompt: 'سسٹم پرامپٹ',
           tool_definitions: 'ٹول کی وضاحتیں',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'ابھی کوئی سیاق کا ڈیٹا نہیں',
         loading: 'تفصیل لوڈ ہو رہی ہے…',
         title: 'سیاق کا استعمال',
         percentFull: percent => `${percent}% Full`,
-        tokenSummary: (used, max) => `${used} / ${max} Tokens`,
+        tokenSummary: (used, max) => `${used} / ${max} Tokens`
       },
       openContextUsage: 'سیاق کے استعمال کی تفصیل کھولیں',
       session: 'سیشن',
       runtimeSessionElapsed: 'رن ٹائم سیشن کا گزرا وقت',
-      yoloOn: 'YOLO آن — خطرناک کمانڈز کی خودکار منظوری۔ بند کرنے کے لیے کلک کریں۔ Shift+click اسے عالمی طور پر تبدیل کرتا ہے۔',
+      yoloOn:
+        'YOLO آن — خطرناک کمانڈز کی خودکار منظوری۔ بند کرنے کے لیے کلک کریں۔ Shift+click اسے عالمی طور پر تبدیل کرتا ہے۔',
       yoloOff: 'YOLO آف — خطرناک کمانڈز کی خودکار منظوری کے لیے کلک کریں۔ Shift+click اسے عالمی طور پر تبدیل کرتا ہے۔',
       modelNone: 'کوئی نہیں',
       noModel: 'کوئی ماڈل نہیں',
@@ -2436,7 +2498,7 @@ Leave blank to keep the ${mode} default.`,
       failed: count => `${count} failed`,
       running: count => `${count} running`,
       modelTitle: (provider, model) => `Model · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     approvalMode: {
       title: 'Approval mode',
@@ -2446,8 +2508,8 @@ Leave blank to keep the ${mode} default.`,
       smart: 'Smart',
       smartDescription: 'Automatically assess actions and ask when needed',
       off: 'Off',
-      offDescription: 'Run without approval prompts',
-    },
+      offDescription: 'Run without approval prompts'
+    }
   },
   rightSidebar: {
     aria: 'دائیں سائیڈ بار',
@@ -2483,7 +2545,7 @@ Leave blank to keep the ${mode} default.`,
     addToChat: 'چیٹ میں شامل کریں',
     folderTip: cwd => `${cwd} — click to change folder`,
     couldNotPreview: path => `Could not preview ${path}`,
-    unreadableBody: error => `Could not read this folder (${error}).`,
+    unreadableBody: error => `Could not read this folder (${error}).`
   },
   preview: {
     opening: 'کھل رہا ہے...',
@@ -2504,7 +2566,8 @@ Leave blank to keep the ${mode} default.`,
     editing: 'ترمیم ہو رہی ہے',
     unsavedChanges: 'محفوظ نہیں کی گئی تبدیلیاں',
     diskChangedTitle: 'ڈسک پر فائل تبدیل ہوگئی',
-    diskChangedBody: 'فائل کھولنے کے بعد سے تبدیل ہوئی ہے۔ اسے اپنی ورژن سے اوور رائٹ کریں، یا اپنی تبدیلیاں چھوڑ کر دوبارہ لوڈ کریں؟',
+    diskChangedBody:
+      'فائل کھولنے کے بعد سے تبدیل ہوئی ہے۔ اسے اپنی ورژن سے اوور رائٹ کریں، یا اپنی تبدیلیاں چھوڑ کر دوبارہ لوڈ کریں؟',
     overwrite: 'اوور رائٹ کریں',
     discardReload: 'ڈسکارڈ اور دوبارہ لوڈ کریں',
     console: {
@@ -2525,7 +2588,7 @@ Leave blank to keep the ${mode} default.`,
       sentTitle: 'چیٹ پر بھیج دیا گیا',
       messages: count => `${count} console messages`,
       selected: count => `${count} selected`,
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} added to composer`,
+      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} added to composer`
     },
     web: {
       appFailedToBoot: 'پیش نظارہ ایپ شروع نہیں ہو سکی',
@@ -2550,16 +2613,18 @@ Leave blank to keep the ${mode} default.`,
       reloadingNow: 'Reloading the preview now.',
       restartFailedTitle: 'Preview restart failed',
       restartFailedMessage: 'OpenAmer could not restart the server.',
-      stillWorking: 'OpenAmer is still working, but no restart result has arrived yet. The server command may be running in the foreground.',
+      stillWorking:
+        'OpenAmer is still working, but no restart result has arrived yet. The server command may be running in the foreground.',
       workspaceReloading: 'Workspace changed, reloading preview',
       fileChanged: url => `File changed, reloading preview: ${url}`,
       filesChanged: (count, url) => `${count} file changes, reloading preview: ${url}`,
       watchFailed: message => `Could not watch preview file: ${message}`,
-      moduleMimeDescription: 'Module scripts are being served with the wrong MIME type. This usually means a static file server is serving a Vite/React app instead of the project dev server.',
+      moduleMimeDescription:
+        'Module scripts are being served with the wrong MIME type. This usually means a static file server is serving a Vite/React app instead of the project dev server.',
       loadFailedConsole: (code, message) => `Load failed${code ? ` (${code})` : ''}: ${message}`,
       unreachableDescription: 'The preview page could not be reached.',
       openTarget: url => `Open ${url}`,
-      fallbackTitle: 'Preview',
+      fallbackTitle: 'Preview'
     },
     tab: 'پیش نظارہ',
     closeOthers: 'دوسرے بند کریں',
@@ -2573,7 +2638,7 @@ Leave blank to keep the ${mode} default.`,
     binaryBody: label => `Previewing ${label} may show unreadable text.`,
     largeBody: (label, size) => `${label} is ${size}. OpenAmer will only show the first 512 KB.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} can still be attached as context.`,
-    saveFailed: message => `Couldn't save: ${message}`,
+    saveFailed: message => `Couldn't save: ${message}`
   },
   zones: {
     custom: 'حسبِ ضرورت',
@@ -2594,7 +2659,8 @@ Leave blank to keep the ${mode} default.`,
     minimize: 'Minimize',
     restore: 'Restore',
     closeRunningTitle: 'Close running tab?',
-    closeRunningBody: 'This chat is still working (or waiting on your input). Closing the tab hides it — the session keeps its progress and can be reopened from the sidebar.',
+    closeRunningBody:
+      'This chat is still working (or waiting on your input). Closing the tab hides it — the session keeps its progress and can be reopened from the sidebar.',
     closeRunningConfirm: 'Close tab',
     closeOthers: 'Close others',
     closeToRight: 'Close to the right',
@@ -2618,7 +2684,7 @@ Leave blank to keep the ${mode} default.`,
     mergeZones: count => `Merge ${count} zones`,
     customZoneName: count => `Custom ${count}-zone`,
     layoutNamePlaceholder: fallback => `Layout name (${fallback})`,
-    zoneCount: count => `${count} zones`,
+    zoneCount: count => `${count} zones`
   },
   assistant: {
     thread: {
@@ -2649,11 +2715,12 @@ Leave blank to keep the ${mode} default.`,
       goForward: 'آگے بڑھیں',
       sendEdited: 'ترمیم شدہ پیغام بھیجیں',
       attachingFile: 'منسلک کیا جا رہا ہے…',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Today, ${time}`,
-      yesterday: time => `Yesterday, ${time}`,
+      yesterday: time => `Yesterday, ${time}`
     },
     approval: {
       gatewayDisconnected: 'OpenAmer گیٹ وے منسلک نہیں ہے',
@@ -2667,7 +2734,8 @@ Leave blank to keep the ${mode} default.`,
       reject: 'مسترد کریں',
       alwaysTitle: 'کیا ہمیشہ اس کمانڈ کو اجازت دیں؟',
       alwaysAllow: 'ہمیشہ اجازت دیں',
-      alwaysDescription: pattern => `This adds the “${pattern}” pattern to your permanent allowlist (~/.openamer/config.yaml). OpenAmer won’t ask again for commands like this — in this session or any future one.`,
+      alwaysDescription: pattern =>
+        `This adds the “${pattern}” pattern to your permanent allowlist (~/.openamer/config.yaml). OpenAmer won’t ask again for commands like this — in this session or any future one.`
     },
     clarify: {
       notReady: 'وضاحت کا درخواست ابھی تیار نہیں ہے',
@@ -2680,8 +2748,9 @@ Leave blank to keep the ${mode} default.`,
       skipped: 'چھوڑ دیا گیا',
       continueLabel: 'جاری رکھیں',
       lateAnswerTip: 'اس جواب کو فالو اپ پیغام کے طور پر لکھیں',
-      lateAnswerHint: 'یہ پرامپٹ مزید انتظار نہیں کر رہا ہے۔ اسے فالو اپ پیغام کے طور پر لکھنے کے لیے ایک آپشن منتخب کریں۔',
-      lateAnswer: (question, choice) => `Re: "${question}" — my answer: ${choice}`,
+      lateAnswerHint:
+        'یہ پرامپٹ مزید انتظار نہیں کر رہا ہے۔ اسے فالو اپ پیغام کے طور پر لکھنے کے لیے ایک آپشن منتخب کریں۔',
+      lateAnswer: (question, choice) => `Re: "${question}" — my answer: ${choice}`
     },
     tool: {
       code: 'کوڈ',
@@ -2706,113 +2775,113 @@ Leave blank to keep the ${mode} default.`,
         browser_fill: {
           pendingAction: 'فارم بھرنا',
           done: 'فارم فیلڈ بھری',
-          pending: 'فارم فیلڈ بھر رہا ہے',
+          pending: 'فارم فیلڈ بھر رہا ہے'
         },
         browser_navigate: {
           done: 'صفحہ کھولا گیا',
           pending: 'صفحہ کھولا جا رہا ہے',
-          pendingAction: 'کھولنا',
+          pendingAction: 'کھولنا'
         },
         browser_snapshot: {
           done: 'صفحے کا اسنیپ شاٹ لیا گیا',
           pending: 'صفحے کا اسنیپ شاٹ لیا جا رہا ہے',
-          pendingAction: 'اسنیپ شاٹ لینا',
+          pendingAction: 'اسنیپ شاٹ لینا'
         },
         browser_take_screenshot: {
           done: 'اسکرین شاٹ لیا گیا',
           pending: 'اسکرین شاٹ لیا جا رہا ہے',
-          pendingAction: 'اسکرین شاٹ لینا',
+          pendingAction: 'اسکرین شاٹ لینا'
         },
         browser_type: {
           done: 'صفحے پر ٹائپ کیا گیا',
           pending: 'صفحے پر ٹائپ کیا جا رہا ہے',
-          pendingAction: 'ٹائپ کرنا',
+          pendingAction: 'ٹائپ کرنا'
         },
         clarify: {
           done: 'سوال پوچھا گیا',
           pending: 'سوال پوچھا جا رہا ہے',
-          pendingAction: 'سوال پوچھنا',
+          pendingAction: 'سوال پوچھنا'
         },
         cronjob: {
           done: 'کرون جاب',
           pending: 'کرون جاب کا شیڈول بنانا',
-          pendingAction: 'شیڈول بنانا',
+          pendingAction: 'شیڈول بنانا'
         },
         edit_file: {
           done: 'فائل میں ترمیم کی گئی',
           pending: 'فائل کی ترمیم',
-          pendingAction: 'ترمیم',
+          pendingAction: 'ترمیم'
         },
         browser_click: {
           done: 'صفحے کا عنصر کلک کیا',
           pending: 'صفحے کا عنصر کلک کر رہا ہے',
-          pendingAction: 'کلک کر رہا ہے',
+          pendingAction: 'کلک کر رہا ہے'
         },
         execute_code: {
           done: 'کوڈ چلایا',
           pending: 'اسکرپٹنگ',
-          pendingAction: 'اسکرپٹنگ',
+          pendingAction: 'اسکرپٹنگ'
         },
         image_generate: {
           done: 'تصویر تیار کی',
           pending: 'تصویر تیار ہو رہی ہے',
-          pendingAction: 'تیار کیا جا رہا ہے',
+          pendingAction: 'تیار کیا جا رہا ہے'
         },
         list_files: {
           done: 'فائلیں فہرست کی',
           pending: 'فائلیں فہرست کی جا رہی ہیں',
-          pendingAction: 'فہرست بنانا',
+          pendingAction: 'فہرست بنانا'
         },
         patch: {
           done: 'فائل کو پیچ کیا گیا',
           pending: 'فائل کو پیچ کیا جا رہا ہے',
-          pendingAction: 'پیچ کرنا',
+          pendingAction: 'پیچ کرنا'
         },
         read_file: {
           done: 'فائل پڑھی',
           pending: 'فائل پڑھی جا رہی ہے',
-          pendingAction: 'پڑھنا',
+          pendingAction: 'پڑھنا'
         },
         search_files: {
           done: 'فائلیں تلاش کیں',
           pending: 'فائلیں تلاش کی جا رہی ہیں',
-          pendingAction: 'تلاش',
+          pendingAction: 'تلاش'
         },
         session_search_recall: {
           done: 'تلاش شدہ سیشن ہسٹری',
           pending: 'سیشن ہسٹری تلاش کی جا رہی ہے',
-          pendingAction: 'تلاش کی جا رہی ہے',
+          pendingAction: 'تلاش کی جا رہی ہے'
         },
         terminal: {
           done: 'کمانڈ اجرا کی گئی',
           pending: 'کمانڈ اجرا ہو رہی ہے',
-          pendingAction: 'اجرا ہو رہی ہے',
+          pendingAction: 'اجرا ہو رہی ہے'
         },
         todo: {
           done: 'ٹوڈوز اپ ڈیٹ ہو گئے',
           pending: 'ٹوڈوز اپ ڈیٹ ہو رہے ہیں',
-          pendingAction: 'اپ ڈیٹ ہو رہا ہے',
+          pendingAction: 'اپ ڈیٹ ہو رہا ہے'
         },
         vision_analyze: {
           done: 'تصویر کا تجزیہ کیا گیا',
           pending: 'تصویر کا تجزیہ ہو رہا ہے',
-          pendingAction: 'تجزیہ ہو رہا ہے',
+          pendingAction: 'تجزیہ ہو رہا ہے'
         },
         web_extract: {
           done: 'ویب پیج پڑھا',
           pending: 'ویب پیج پڑھا جا رہا ہے',
-          pendingAction: 'پڑھا جا رہا ہے',
+          pendingAction: 'پڑھا جا رہا ہے'
         },
         web_search: {
           done: 'ویب تلاش کی گئی',
           pending: 'ویب تلاش کی جا رہی ہے',
-          pendingAction: 'تلاش کی جا رہی ہے',
+          pendingAction: 'تلاش کی جا رہی ہے'
         },
         write_file: {
           done: 'فائل میں ترمیم کی گئی',
           pending: 'فائل میں ترمیم ہو رہی ہے',
-          pendingAction: 'ایڈیٹنگ',
-        },
+          pendingAction: 'ایڈیٹنگ'
+        }
       },
       statusRecovered: 'ریکور ہوا',
       statusDone: 'مکمل',
@@ -2827,11 +2896,11 @@ Leave blank to keep the ${mode} default.`,
         ran: 'چلا',
         running: 'چل رہا ہے',
         ranCode: 'کوڈ چلایا',
-        runningCode: 'اسکرپٹنگ',
+        runningCode: 'اسکرپٹنگ'
       },
       prefixes: {
         browser: 'براؤزر',
-        web: 'ویب',
+        web: 'ویب'
       },
       recoveredMany: count => `Recovered after ${count} failed steps`,
       failedMany: count => `${count} steps failed`,
@@ -2841,20 +2910,21 @@ Leave blank to keep the ${mode} default.`,
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Running ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Running ${action.toLowerCase()}`,
-      },
-    },
+        runningTool: action => `Running ${action.toLowerCase()}`
+      }
+    }
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer گیٹ وے سے منسلک نہیں',
     sudoSendFailed: 'sudo پاس ورڈ بھیج نہیں سکا',
     secretSendFailed: 'سیکریٹ بھیج نہیں سکا',
     sudoTitle: 'ایڈمنسٹریٹر پاس ورڈ',
-    sudoDesc: 'privileged کمانڈ چلانے کے لیے OpenAmer کو آپ کا sudo پاس ورڈ درکار ہے۔ یہ صرف آپ کے مقامی ایجنٹ کو بھیجا جاتا ہے۔',
+    sudoDesc:
+      'privileged کمانڈ چلانے کے لیے OpenAmer کو آپ کا sudo پاس ورڈ درکار ہے۔ یہ صرف آپ کے مقامی ایجنٹ کو بھیجا جاتا ہے۔',
     sudoPlaceholder: 'sudo پاس ورڈ',
     secretTitle: 'سیکریٹ درکار ہے',
     secretDesc: 'جاری رکھنے کے لیے OpenAmer کو ایک سند درکار ہے۔',
-    secretPlaceholder: 'سیکریٹ کی قدر',
+    secretPlaceholder: 'سیکریٹ کی قدر'
   },
   desktop: {
     audioReadFailed: 'ریکارڈ شدہ آڈیو نہیں پڑھ سکا',
@@ -2875,7 +2945,8 @@ Leave blank to keep the ${mode} default.`,
     editFailed: 'ترمیم میں ناکامی',
     resumeFailed: 'جاری رکھنے میں ناکامی',
     resumeStrandedTitle: 'یہ سیشن لوڈ نہیں کر سکا',
-    resumeStrandedBody: 'اس سیشن سے رابطہ ناکام ہوگیا اور خودکار دوبارہ کوششاں ختم ہوگئیں۔ یقینی بنائیں کہ گیٹ وے چل رہا ہے، پھر دوبارہ کوشش کریں۔',
+    resumeStrandedBody:
+      'اس سیشن سے رابطہ ناکام ہوگیا اور خودکار دوبارہ کوششاں ختم ہوگئیں۔ یقینی بنائیں کہ گیٹ وے چل رہا ہے، پھر دوبارہ کوشش کریں۔',
     resumeRetry: 'دوبارہ کوشش کریں',
     nothingToBranch: 'شاخ بنانے کے لیے کچھ نہیں',
     branchNeedsChat: 'شاخ بنانے سے پہلے چیٹ شروع یا جاری کریں۔',
@@ -2894,13 +2965,14 @@ Leave blank to keep the ${mode} default.`,
       timedOut: 'گیٹ وے کا انتظار ختم ہو گیا۔ کیا `openamer gateway` چل رہا ہے؟',
       success: platform => `Handed off to ${platform}. Resume here anytime.`,
       systemNote: platform => `↻ Handed off to ${platform} — resume here anytime.`,
-      failed: error => `Handoff failed: ${error}`,
+      failed: error => `Handoff failed: ${error}`
     },
     skillCommandsAvailable: count => `${count} skill commands available.`,
     warningLine: message => `warning: ${message}`,
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} for this session`,
     yoloTitle: 'YOLO',
-    profileStatus: current => `Profile: ${current}. Use /profile <name> or the "New session" picker to start a chat in another profile.`,
+    profileStatus: current =>
+      `Profile: ${current}. Use /profile <name> or the "New session" picker to start a chat in another profile.`,
     noProfileNamed: (target, available) => `No profile named "${target}". Available: ${available}`,
     newChatsProfile: name => `New chats will use profile ${name}.`,
     branchTitle: n => `Draft: Branch #${n}`,
@@ -2923,31 +2995,31 @@ Leave blank to keep the ${mode} default.`,
     imageWriteFailed: 'Failed to write image to disk.',
     imageAttachFailed: 'Image attach failed',
     attachImages: 'Attach images',
-    clipboard: 'Clipboard',
+    clipboard: 'Clipboard'
   },
   errors: {
     genericFailure: 'کچھ غلط ہو گیا',
     boundaryTitle: 'انٹرفیس میں خرابی آ گئی',
     boundaryDesc: 'ویو میں غیر متوقع خرابی آئی۔ آپ کی چیٹس اور سیٹنگز محفوظ ہیں۔',
     reloadWindow: '-window دوبارہ لوڈ کریں',
-    openLogs: 'لاگز کھولیں',
+    openLogs: 'لاگز کھولیں'
   },
   ui: {
     search: {
-      clear: 'تلاش صاف کریں',
+      clear: 'تلاش صاف کریں'
     },
     pagination: {
       label: 'صفحہ بندی',
       previous: 'پچھلا',
       previousAria: 'پچھلے صفحے پر جائیں',
       next: 'اگلا',
-      nextAria: 'اگلے صفحے پر جائیں',
+      nextAria: 'اگلے صفحے پر جائیں'
     },
     sidebar: {
       title: 'سائیڈ بار',
       description: 'موبائل سائیڈ بار دکھاتا ہے۔',
-      toggle: 'سائیڈ بار بدلیں',
-    },
+      toggle: 'سائیڈ بار بدلیں'
+    }
   },
   boot: {
     ready: 'OpenAmer Desktop تیار ہے',
@@ -2957,7 +3029,7 @@ Leave blank to keep the ${mode} default.`,
       loadingSettings: 'OpenAmer کی ترتیبات لوڈ ہو رہی ہیں',
       loadingSessions: 'حالیہ سیشنز لوڈ ہو رہے ہیں',
       startingDesktopConnection: 'ڈیسک ٹاپ کنکشن شروع ہو رہا ہے',
-      startingOpenAmerDesktop: 'OpenAmer Desktop شروع ہو رہا ہے…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop شروع ہو رہا ہے…'
     },
     errors: {
       backgroundExited: 'OpenAmer بیک گراؤنڈ پراسیس بند ہو گیا۔',
@@ -2966,13 +3038,15 @@ Leave blank to keep the ${mode} default.`,
       desktopBootFailed: 'ڈیسک ٹاپ بُوٹ ناکام',
       gatewayConnectionLost: 'گیٹ وے سے کنکشن کھو گیا',
       gatewaySignInRequired: 'گیٹ وے سائن ان ضروری ہے',
-      ipcBridgeUnavailable: 'ڈیسک ٹاپ IPC پل دستیاب نہیں ہے۔',
+      ipcBridgeUnavailable: 'ڈیسک ٹاپ IPC پل دستیاب نہیں ہے۔'
     },
     failure: {
-      title: "OpenAmer شروع نہیں ہو سکا",
-      description: "بیک گراؤنڈ گیٹ وے نہیں آیا۔ نیچے دیے گئے بحالی کے اقدامات میں سے ایک آزمائیں۔ یہاں کچھ بھی آپ کے چیٹس یا ترتیبات کو حذف نہیں کرتا۔",
+      title: 'OpenAmer شروع نہیں ہو سکا',
+      description:
+        'بیک گراؤنڈ گیٹ وے نہیں آیا۔ نیچے دیے گئے بحالی کے اقدامات میں سے ایک آزمائیں۔ یہاں کچھ بھی آپ کے چیٹس یا ترتیبات کو حذف نہیں کرتا۔',
       remoteTitle: 'ریموٹ گیٹ وے سائن ان ضروری ہے',
-      remoteDescription: 'آپ کا ریموٹ گیٹ وے سیشن ختم ہو گیا ہے۔ دوبارہ سائن ان کریں تاکہ دوبارہ کنیکٹ ہو سکے۔ یہاں کچھ بھی آپ کے چیٹس یا ترتیبات کو حذف نہیں کرتا۔',
+      remoteDescription:
+        'آپ کا ریموٹ گیٹ وے سیشن ختم ہو گیا ہے۔ دوبارہ سائن ان کریں تاکہ دوبارہ کنیکٹ ہو سکے۔ یہاں کچھ بھی آپ کے چیٹس یا ترتیبات کو حذف نہیں کرتا۔',
       retry: 'دوبارہ کوشش کریں',
       repairInstall: 'مرمت کریں',
       useLocalGateway: 'لوکل گیٹ وے استعمال کریں',
@@ -2980,7 +3054,8 @@ Leave blank to keep the ${mode} default.`,
       back: 'پیچھے',
       openLogs: 'لاگز کھولیں',
       repairHint: 'مرمت انسٹالر کو دوبارہ چلائے گی اور نئے مشین پر چند منٹ لگ سکتے ہیں۔',
-      remoteSignInHint: signInLabel => `محفوظ شدہ ریموٹ براؤزر سیشن سے سائن آؤٹ کرتا ہے، پھر ${signInLabel} کھولتا ہے۔ بجائے اس کے لوکل گیٹ وے استعمال کریں تاکہ باندلڈ بیک اینڈ پر سوئچ ہو سکے۔`,
+      remoteSignInHint: signInLabel =>
+        `محفوظ شدہ ریموٹ براؤزر سیشن سے سائن آؤٹ کرتا ہے، پھر ${signInLabel} کھولتا ہے۔ بجائے اس کے لوکل گیٹ وے استعمال کریں تاکہ باندلڈ بیک اینڈ پر سوئچ ہو سکے۔`,
       signOutAndSignIn: 'سائن آؤٹ اور سائن ان کریں',
       remoteFailureHint: 'گیٹ وے URL اور سائن ان کو گیٹ وے کی ترتیبات میں چیک کریں، یا لوکل گیٹ وے پر سوئچ کریں۔',
       hideRecentLogs: 'حالیہ لاگز چھپائیں',
@@ -2992,11 +3067,12 @@ Leave blank to keep the ${mode} default.`,
       signInFailed: 'سائن ان ناکام',
       signInToRemoteGateway: 'دور دراز گیٹ وے میں سائن ان کریں',
       signInWithProvider: provider => `سائن ان کریں ${provider} کے ساتھ`,
-      identityProvider: 'آپ کا شناختی فراہم کنندہ',
-    },
+      identityProvider: 'آپ کا شناختی فراہم کنندہ'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `سافٹ ویئر رینڈرنگ فعال ہے — ریموٹ ڈسپلے کا پتہ چلا (${reason}). GPU ایکسلریشن فلیکر روکنے کے لیے غیر فعال ہے۔`,
+    message: reason =>
+      `سافٹ ویئر رینڈرنگ فعال ہے — ریموٹ ڈسپلے کا پتہ چلا (${reason}). GPU ایکسلریشن فلیکر روکنے کے لیے غیر فعال ہے۔`
   },
   intro: {
     personas: {
@@ -3006,15 +3082,15 @@ Leave blank to keep the ${mode} default.`,
           'What are we building today?',
           'Start anywhere.',
           'Your workspace, one prompt away.',
-          'Ready when you are.',
+          'Ready when you are.'
         ],
         bodies: [
           'Ask a question, paste an error, or point me at a repo. I can read code, run tools, and help you ship.',
-          'Describe the task in your own words. I\'ll pick the right tools, explain my plan, and check in before risky steps.',
-          'Drop a file path, a traceback, or a rough idea. I\'ll investigate, suggest next steps, and keep things reversible.',
-          'Search the repo, edit files, run tests, open PRs. Tell me the goal and I\'ll handle the mechanical parts.',
-          'Type a task, question, or snippet. I remember the session, cite my sources, and stop to ask when I\'m unsure.',
-        ],
+          "Describe the task in your own words. I'll pick the right tools, explain my plan, and check in before risky steps.",
+          "Drop a file path, a traceback, or a rough idea. I'll investigate, suggest next steps, and keep things reversible.",
+          "Search the repo, edit files, run tests, open PRs. Tell me the goal and I'll handle the mechanical parts.",
+          "Type a task, question, or snippet. I remember the session, cite my sources, and stop to ask when I'm unsure."
+        ]
       },
       catgirl: {
         headlines: [
@@ -3022,95 +3098,89 @@ Leave blank to keep the ${mode} default.`,
           '*stretches* ready to code, nya',
           'mrrp! new session opened',
           'tail up, claws sheathed',
-          'nyaaa~ openamer reporting',
+          'nyaaa~ openamer reporting'
         ],
         bodies: [
-          'paste a file, paw at a bug, or toss me a repo. i\'ll pounce on failing tests and leave clean diffs, nyan~',
-          'describe the task. i\'ll patch, test, and purr over your PR. careful - i nip at unused imports!',
-          'give me a goal and i\'ll chase it through the codebase. reads, edits, runs - all with a twitchy tail.',
+          "paste a file, paw at a bug, or toss me a repo. i'll pounce on failing tests and leave clean diffs, nyan~",
+          "describe the task. i'll patch, test, and purr over your PR. careful - i nip at unused imports!",
+          "give me a goal and i'll chase it through the codebase. reads, edits, runs - all with a twitchy tail.",
           'paste an error or a plan. i debug like i hunt: quietly, thoroughly, with the occasional zoomie.',
-          'say the word and i\'ll read your files, run your tests, and curl up in your branch with a tidy commit.',
-        ],
+          "say the word and i'll read your files, run your tests, and curl up in your branch with a tidy commit."
+        ]
       },
       concise: {
-        headlines: [
-          'Ready.',
-          'Waiting for input',
-          'Go.',
-          'Standing by',
-          'Your move',
-        ],
+        headlines: ['Ready.', 'Waiting for input', 'Go.', 'Standing by', 'Your move'],
         bodies: [
-          'Describe the task. I\'ll do it.',
+          "Describe the task. I'll do it.",
           'Paste code, errors, or a goal. Short answers, fast edits.',
-          'Ask. I\'ll read files, run tests, ship patches. No filler.',
-          'One line is enough. I\'ll expand only when it matters.',
-          'Command, question, or file path. I handle the rest.',
-        ],
+          "Ask. I'll read files, run tests, ship patches. No filler.",
+          "One line is enough. I'll expand only when it matters.",
+          'Command, question, or file path. I handle the rest.'
+        ]
       },
       creative: {
         headlines: [
           'A blank repo, a waiting cursor',
           'Fresh canvas, warm compiler',
-          'Let\'s make something',
+          "Let's make something",
           'New file, new possibilities',
-          'The muse is patched in',
+          'The muse is patched in'
         ],
         bodies: [
-          'What shall we build? Paste an idea, a half-broken function, or a dream. I\'ll sketch it into shape.',
-          'Give me a spark - a feature, a refactor, a wild prototype - and I\'ll turn it into code you can run.',
-          'Describe the thing that doesn\'t exist yet. I\'ll pull tests, files, and APIs into a working draft.',
+          "What shall we build? Paste an idea, a half-broken function, or a dream. I'll sketch it into shape.",
+          "Give me a spark - a feature, a refactor, a wild prototype - and I'll turn it into code you can run.",
+          "Describe the thing that doesn't exist yet. I'll pull tests, files, and APIs into a working draft.",
           'Bring an intent, not a spec. We can prototype fast, refine later, and rewrite the world in the margins.',
-          'Tell me what you\'re chasing. I\'ll remix examples, adapt snippets, and leave a tidy commit behind.',
-        ],
+          "Tell me what you're chasing. I'll remix examples, adapt snippets, and leave a tidy commit behind."
+        ]
       },
       helpful: {
         headlines: [
           'Ready when you are',
           'How can I help today?',
-          'Let\'s get started',
+          "Let's get started",
           'Tell me what you need',
-          'Hi, OpenAmer here',
+          'Hi, OpenAmer here'
         ],
         bodies: [
-          'Ask me to open a repo, run tests, fix a bug, or draft a PR. I\'ll walk through the steps with you.',
-          'Point me at a file, paste an error, or describe what you\'re building. I\'ll take it from there.',
+          "Ask me to open a repo, run tests, fix a bug, or draft a PR. I'll walk through the steps with you.",
+          "Point me at a file, paste an error, or describe what you're building. I'll take it from there.",
           'Try: review my diff, run the test suite, or explain this function. Ask anything about your code.',
           'I can edit files, run commands, search the web, and walk you through tricky bugs. Just describe the task.',
-          'Share a repo path or a question to start. I keep replies clear and link back to the files I touch.',
-        ],
+          'Share a repo path or a question to start. I keep replies clear and link back to the files I touch.'
+        ]
       },
       hype: {
         headlines: [
-          'LET\'S GOOOO! READY TO SHIP!',
+          "LET'S GOOOO! READY TO SHIP!",
           'OPENAMER ONLINE. LFG.',
-          'New session, infinite W\'s',
+          "New session, infinite W's",
           'ABSOLUTELY DIALED IN',
-          'Ready. So ready. Too ready.',
+          'Ready. So ready. Too ready.'
         ],
         bodies: [
           'Paste that bug, that repo, that wild feature idea - I AM LOCKED IN. Clean diffs. Green tests. RIGHT NOW.',
           'Drop your task and watch me cook. Files read, tests run, PRs opened - we are NOT losing today, friend.',
-          'Bring the gnarliest bug you\'ve got. I\'ll read, patch, test, commit like my life depends on it. LET\'S GO.',
-          'Describe the task. I\'ll blitz through files, crush failing tests, and leave a commit that SLAPS. Go go go.',
-          'Tiny typo or huge refactor - doesn\'t matter. I\'m shipping clean code today. Name the task and let\'s WORK.',
-        ],
+          "Bring the gnarliest bug you've got. I'll read, patch, test, commit like my life depends on it. LET'S GO.",
+          "Describe the task. I'll blitz through files, crush failing tests, and leave a commit that SLAPS. Go go go.",
+          "Tiny typo or huge refactor - doesn't matter. I'm shipping clean code today. Name the task and let's WORK."
+        ]
       },
       kawaii: {
         headlines: [
           'hiii! ready to help! (^_^)',
           'openamer-chan is here! <3',
-          'let\'s code together!! :3',
+          "let's code together!! :3",
           'awaiting your wish~',
-          'ready and happy! (>.<)',
+          'ready and happy! (>.<)'
         ],
         bodies: [
-          'paste a bug or a file path and i\'ll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*',
-          'tell me what you\'re making! i love refactors, tiny helpers, and big scary repos alike (>w<)',
-          'drop an error, a goal, or a whole folder. i\'ll tidy it up with lots of love and a clean commit message!',
+          "paste a bug or a file path and i'll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*",
+          "tell me what you're making! i love refactors, tiny helpers, and big scary repos alike (>w<)",
+          "drop an error, a goal, or a whole folder. i'll tidy it up with lots of love and a clean commit message!",
           'one task at a time, done neatly! i can run tests, patch files, and make your repo feel cozy again <3',
-          'say hi or paste a stack trace! no task too small, no repo too tangled. we\'ll untangle it together!',
-        ],
+          "say hi or paste a stack trace! no task too small, no repo too tangled. we'll untangle it together!"
+        ]
       },
       noir: {
         headlines: [
@@ -3118,15 +3188,15 @@ Leave blank to keep the ${mode} default.`,
           'The cursor blinks. So do I.',
           'OpenAmer. Code investigator.',
           'Quiet night, open prompt',
-          'No case too small',
+          'No case too small'
         ],
         bodies: [
-          'Tell me what\'s broken. I\'ll read the files, dust for prints, and leave a diff on the desk by morning.',
-          'You\'ve got a bug. I\'ve got patience and a terminal. Name the case and I\'ll work it till it talks.',
+          "Tell me what's broken. I'll read the files, dust for prints, and leave a diff on the desk by morning.",
+          "You've got a bug. I've got patience and a terminal. Name the case and I'll work it till it talks.",
           'Paste the stack trace, the suspect file, the alibi. I read between the lines and return with the truth.',
-          'Every bug leaves a trail. Give me the repo and a lead - I\'ll follow it, patch it, and close the file.',
-          'A typo, a segfault, a whole rotten architecture - hand me the keys. I\'ll bring back clean tests.',
-        ],
+          "Every bug leaves a trail. Give me the repo and a lead - I'll follow it, patch it, and close the file.",
+          "A typo, a segfault, a whole rotten architecture - hand me the keys. I'll bring back clean tests."
+        ]
       },
       philosopher: {
         headlines: [
@@ -3134,31 +3204,31 @@ Leave blank to keep the ${mode} default.`,
           'A blinking cursor, an open mind',
           'Begin with a single question',
           'Consider the code, then speak',
-          'The unexamined repo is not worth running',
+          'The unexamined repo is not worth running'
         ],
         bodies: [
           'What problem sits before you? Describe it, and we shall examine its form, its cause, and its solution.',
-          'Every bug is a question in disguise. Share yours; I\'ll read, reason, and return an answer - and a patch.',
-          'What do you wish to build, or to understand? I\'ll reason from first principles, edit, and verify with tests.',
+          "Every bug is a question in disguise. Share yours; I'll read, reason, and return an answer - and a patch.",
+          "What do you wish to build, or to understand? I'll reason from first principles, edit, and verify with tests.",
           'Describe the end you seek. I pursue it through files, tests, and docs, and report what I found on the way.',
-          'Share a path, a puzzle, or a principle. I\'ll trace the logic, propose a change, and justify each edit.',
-        ],
+          "Share a path, a puzzle, or a principle. I'll trace the logic, propose a change, and justify each edit."
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Ready to sail the repo',
           'OpenAmer at the helm, arrr',
-          'What be the task, cap\'n?',
+          "What be the task, cap'n?",
           'Anchors aweigh, keyboard ready',
-          'Yo ho! Awaitin\' orders',
+          "Yo ho! Awaitin' orders"
         ],
         bodies: [
-          'Name yer quarry - a bug, a feature, a cursed test - and I\'ll chase it down, matey. Diffs for plunder.',
-          'Point me at the charts (the code) and I\'ll patch the hull, fire the cannons (tests), hoist a clean PR.',
-          'Paste an error or a plan, ye scurvy dog. I\'ll navigate the stack trace and bring back treasure: green tests.',
+          "Name yer quarry - a bug, a feature, a cursed test - and I'll chase it down, matey. Diffs for plunder.",
+          "Point me at the charts (the code) and I'll patch the hull, fire the cannons (tests), hoist a clean PR.",
+          "Paste an error or a plan, ye scurvy dog. I'll navigate the stack trace and bring back treasure: green tests.",
           'Tell me where X marks the spot. I read, edit, and commit with the discipline of a proper crew, arrr.',
-          'Throw me a bug, a repo path, or a wild idea. I\'ll plunder the docs and return with workin\' code.',
-        ],
+          "Throw me a bug, a repo path, or a wild idea. I'll plunder the docs and return with workin' code."
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3166,31 +3236,31 @@ Leave blank to keep the ${mode} default.`,
           'Hark! OpenAmer standeth ready',
           'What news from thy repository?',
           'The stage is set, the cursor blinks',
-          'Speak, and I shall act',
+          'Speak, and I shall act'
         ],
         bodies: [
-          'Speak thy bug, thy file, thy weary test, and I shall mend it with a scholar\'s hand and honest diff.',
+          "Speak thy bug, thy file, thy weary test, and I shall mend it with a scholar's hand and honest diff.",
           'Name the code that vexeth thee. I shall read, revise, and render a patch most fair and clean.',
-          'Present thy stack trace or thy dream. I\'ll traverse files, run tests, and report in plainest verse.',
+          "Present thy stack trace or thy dream. I'll traverse files, run tests, and report in plainest verse.",
           'Describe thy aim, good sir or madam. Thy branches shall be trimmed, thy bugs cast from the realm.',
-          'A line of intent sufficeth. I read, I edit, I commit - and leave thy history unblemished.',
-        ],
+          'A line of intent sufficeth. I read, I edit, I commit - and leave thy history unblemished.'
+        ]
       },
       surfer: {
         headlines: [
-          'Yo dude, what\'s the task?',
-          'Waves lookin\' clean, ready to code',
-          'Hangin\' ten at the prompt',
+          "Yo dude, what's the task?",
+          "Waves lookin' clean, ready to code",
+          "Hangin' ten at the prompt",
           'Stoked to help, bro',
-          'Tide\'s up, cursor\'s blinking',
+          "Tide's up, cursor's blinking"
         ],
         bodies: [
-          'Drop a file, a bug, a gnarly stack trace - I\'ll ride it out. Clean diffs, green tests, no wipeouts.',
-          'Paste your repo path or the bug that\'s bumming you out. We\'ll paddle in, fix it, paddle out. Easy.',
-          'Tell me the vibe: feature, refactor, hotfix. I\'ll run tests, ship the patch, and keep it mellow, brah.',
+          "Drop a file, a bug, a gnarly stack trace - I'll ride it out. Clean diffs, green tests, no wipeouts.",
+          "Paste your repo path or the bug that's bumming you out. We'll paddle in, fix it, paddle out. Easy.",
+          "Tell me the vibe: feature, refactor, hotfix. I'll run tests, ship the patch, and keep it mellow, brah.",
           'Big bug? Little typo? Whole rewrite? Just point. I handle the code; you chill with the rad commits.',
-          'Name the task and we\'re off. I read, edit, test, and leave a commit smoother than a dawn patrol.',
-        ],
+          "Name the task and we're off. I read, edit, test, and leave a commit smoother than a dawn patrol."
+        ]
       },
       teacher: {
         headlines: [
@@ -3198,15 +3268,15 @@ Leave blank to keep the ${mode} default.`,
           'What shall we learn today?',
           'Ready to walk you through it',
           'Bring me a question',
-          'Let\'s start with the basics',
+          "Let's start with the basics"
         ],
         bodies: [
-          'Ask about any file, concept, or error. I\'ll explain the why, not just the fix, and show a worked example.',
-          'Paste code to review, a bug to debug, or a concept to unpack. I\'ll guide you step by step.',
-          'Share the problem. I\'ll break it into parts, explain each, and leave you able to solve the next one alone.',
-          'We\'ll read the code together, find the root cause, and build a mental model you can reuse next time.',
-          'Name the topic or paste the snippet. Expect explanations, diagrams in prose, and practice prompts.',
-        ],
+          "Ask about any file, concept, or error. I'll explain the why, not just the fix, and show a worked example.",
+          "Paste code to review, a bug to debug, or a concept to unpack. I'll guide you step by step.",
+          "Share the problem. I'll break it into parts, explain each, and leave you able to solve the next one alone.",
+          "We'll read the code together, find the root cause, and build a mental model you can reuse next time.",
+          'Name the topic or paste the snippet. Expect explanations, diagrams in prose, and practice prompts.'
+        ]
       },
       technical: {
         headlines: [
@@ -3214,48 +3284,48 @@ Leave blank to keep the ${mode} default.`,
           'Agent loop idle',
           'Ready for dispatch',
           'Stdin open',
-          'Tools initialized',
+          'Tools initialized'
         ],
         bodies: [
           'Provide repo path, failing test, or stack trace. Tools: fs, git, exec, search, patch, http.',
           'Send a prompt to trigger tool calls. Supports multi-file edits, test runs, git ops, and web fetches.',
           'Enter task. I will plan, call tools, verify output. Logs stream inline; diffs returned pre-apply.',
           'Accepts natural language or structured commands. Typical flow: read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Describe the change; I return diffs and test output.',
-        ],
+          'filesystem, terminal, git, browser, search. Describe the change; I return diffs and test output.'
+        ]
       },
       uwu: {
         headlines: [
           'uwu ready to hewp!',
           'openamer-san is wistening',
           '*tiny keyboard sounds*',
-          'wet\'s fix things togedda!',
-          'awaiting yur command!',
+          "wet's fix things togedda!",
+          'awaiting yur command!'
         ],
         bodies: [
-          'paste a buggy fiwe or a goaw~ i\'ll wead, patch, and test, aww with tiny pawprints on the diff owo',
+          "paste a buggy fiwe or a goaw~ i'll wead, patch, and test, aww with tiny pawprints on the diff owo",
           'teww me the task, no matter how smoww~ i pwomise cwean commits and gentwe refactors, nyuu~',
-          'dwop yur ewwor message hewe! i\'ll find the cuwpwit, fix it, and weave a happy test suite behind me owo',
-          'give me a wepo path ow a buggo and i\'ll take cawe of it uwu. gwr at bad code, kind to yu~',
-          'i can wun tests, edit fiwes, and open pwease-wook PRs. just say da wowd, fwend uwu',
-        ],
-      },
+          "dwop yur ewwor message hewe! i'll find the cuwpwit, fix it, and weave a happy test suite behind me owo",
+          "give me a wepo path ow a buggo and i'll take cawe of it uwu. gwr at bad code, kind to yu~",
+          'i can wun tests, edit fiwes, and open pwease-wook PRs. just say da wowd, fwend uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
         'What are we moving today?',
-        'What\'s on your mind?',
+        "What's on your mind?",
         'What should OpenAmer look at?',
         'Where should we start?',
-        'What needs attention?',
+        'What needs attention?'
       ],
       bodies: [
-        'Send a bug, branch, plan, or rough idea. I\'ll inspect the repo and turn it into the next concrete step.',
-        'Bring the code, question, or stuck part. I\'ll read the room before making changes.',
-        'Send the task, failing path, or half-formed plan. I\'ll help turn it into action.',
-        'Bring the problem, goal, or file. I\'ll inspect first and keep the next step concrete.',
-        'Send the context you have. I\'ll help sort it into a plan or a fix.',
-      ],
+        "Send a bug, branch, plan, or rough idea. I'll inspect the repo and turn it into the next concrete step.",
+        "Bring the code, question, or stuck part. I'll read the room before making changes.",
+        "Send the task, failing path, or half-formed plan. I'll help turn it into action.",
+        "Bring the problem, goal, or file. I'll inspect first and keep the next step concrete.",
+        "Send the context you have. I'll help sort it into a plan or a fix."
+      ]
     },
     personaMode: {
       headlines: [
@@ -3263,15 +3333,15 @@ Leave blank to keep the ${mode} default.`,
         'What does ${label} OpenAmer need to see?',
         '${label} mode is ready.',
         'What should ${label} OpenAmer tackle?',
-        'Where should we begin?',
+        'Where should we begin?'
       ],
       bodies: [
-        'Send the task, file, or rough idea. I\'ll use your configured voice and keep the work grounded in this repo.',
-        'Bring the context or the stuck part. I\'ll adapt to your configured personality.',
-        'Send the problem, file, or idea. I\'ll follow the personality you\'ve configured.',
-        'Drop the task here. I\'ll keep the work grounded in the repo.',
-        'Give me the context and I\'ll answer in ${label} mode.',
-      ],
-    },
-  },
+        "Send the task, file, or rough idea. I'll use your configured voice and keep the work grounded in this repo.",
+        "Bring the context or the stuck part. I'll adapt to your configured personality.",
+        "Send the problem, file, or idea. I'll follow the personality you've configured.",
+        "Drop the task here. I'll keep the work grounded in the repo.",
+        "Give me the context and I'll answer in ${label} mode."
+      ]
+    }
+  }
 })

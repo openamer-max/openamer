@@ -16,7 +16,8 @@ export const gu = defineLocale({
       defaultsFailed: 'મોડેલના ડિફોલ્ટ સાચવવામાં નિષ્ફળતા',
       auxiliaryTitle: 'સહાયક મોડેલો',
       resetAllToMain: 'બધાને મુખ્ય મોડેલ પર રીસેટ કરો',
-      auxiliaryDesc: 'સહાયક કાર્યો ડિફોલ્ટ રીતે મુખ્ય મોડેલ પર ચાલે છે. ઓવરરાઇડ કરવા માટે કોઈપણ કાર્યને વિશેષ મોડેલ ફાળવો.',
+      auxiliaryDesc:
+        'સહાયક કાર્યો ડિફોલ્ટ રીતે મુખ્ય મોડેલ પર ચાલે છે. ઓવરરાઇડ કરવા માટે કોઈપણ કાર્યને વિશેષ મોડેલ ફાળવો.',
       setToMain: 'મુખ્ય મોડેલ પર સેટ કરો',
       change: 'બદલો',
       autoUseMain: 'ઓટો · મુખ્ય મોડેલ વાપરો',
@@ -27,45 +28,46 @@ export const gu = defineLocale({
       tasks: {
         vision: {
           label: 'વિઝન',
-          hint: 'ચિત્ર વિશ્લેષણ',
+          hint: 'ચિત્ર વિશ્લેષણ'
         },
         web_extract: {
           label: 'વેબ એક્સટ્રેક્ટ',
-          hint: 'પેજ સારાંશ',
+          hint: 'પેજ સારાંશ'
         },
         compression: {
           label: 'કમ્પ્રેશન',
-          hint: 'કન્ટેક્સ્ટ કમ્પેક્શન',
+          hint: 'કન્ટેક્સ્ટ કમ્પેક્શન'
         },
         skills_hub: {
           label: 'સ્કિલ્સ હબ',
-          hint: 'સ્કિલ શોધ',
+          hint: 'સ્કિલ શોધ'
         },
         approval: {
           label: 'મંજૂરી',
-          hint: 'સ્માર્ટ ઓટો-એપ્રૂવ',
+          hint: 'સ્માર્ટ ઓટો-એપ્રૂવ'
         },
         mcp: {
           hint: 'MCP ટૂલ રૂટિંગ',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'ટાઇટલ જનરેશન',
-          hint: 'સેશન ટાઇટલ',
+          hint: 'સેશન ટાઇટલ'
         },
         curator: {
           label: 'ક્યુરેટર',
-          hint: 'સ્કિલ-વપરાશ સમીક્ષા',
-        },
+          hint: 'સ્કિલ-વપરાશ સમીક્ષા'
+        }
       },
       loading: 'મોડલ કન્ફિગરેશન લોડ થઈ રહ્યું છે...',
       appliesDesc: 'નવા સેશન્સ પર લાગુ પડે છે. સક્રિય ચેટને હોટ-સ્વેપ કરવા કમ્પોઝરમાં મોડલ પિકર વાપરો.',
-      provider: 'પ્રદાતા',
+      provider: 'પ્રદાતા'
     },
     providers: {
       connectAccount: 'એકાઉન્ટ કનેક્ટ કરો',
       haveApiKey: 'વિકલ્પે API કી છે?',
-      intro: 'સબ્સક્રિપ્શનથી સાઇન ઇન કરો — કોપી કરવા માટે API કી જરૂર નથી. OpenAmer તમારા માટે બ્રાઉઝર સાઇન-ઇન ચલાવશે, જ આ એપ અંદર.',
+      intro:
+        'સબ્સક્રિપ્શનથી સાઇન ઇન કરો — કોપી કરવા માટે API કી જરૂર નથી. OpenAmer તમારા માટે બ્રાઉઝર સાઇન-ઇન ચલાવશે, જ આ એપ અંદર.',
       connected: 'કનેક્ટ થયું',
       collapse: 'સંકુચિત કરો',
       connectAnother: 'બીજો પ્રવાદક કનેક્ટ કરો',
@@ -78,16 +80,18 @@ export const gu = defineLocale({
       noKeysMatch: 'તમારી શોધ સાથે કોઈ પ્રદાતા મેળ ખાતા નથી.',
       localEndpoint: {
         title: 'સ્થાનિક / કસ્ટમ એન્ડપોઇન્ટ',
-        description: 'OpenAmer ને કોઈપણ OpenAI-સુસંગત એન્ડપોઇન્ટ પર નિર્દેશિત કરો (Zyphra, vLLM, llama.cpp, Ollama વગેરે).',
+        description:
+          'OpenAmer ને કોઈપણ OpenAI-સુસંગત એન્ડપોઇન્ટ પર નિર્દેશિત કરો (Zyphra, vLLM, llama.cpp, Ollama વગેરે).'
       },
       loading: 'પ્રદાતાઓ લોડ થઈ રહ્યા છે...',
       removeConfirm: provider => `${provider} દૂર કરવું છે?`,
       removeExternalGeneric: provider => `${provider}નું સંચાલન તેના પોતાના CLI દ્વારા થાય છે — તેને ત્યાંથી દૂર કરો.`,
       removeKeyManaged: provider => `${provider} API કી વડે ગોઠવેલું છે. તેને API કીમાંથી દૂર કરો.`,
-      removeTerminalConfirm: (provider, command) => `${provider}નું જોડાણ તોડવું છે? ઓળખપત્ર સાફ કરવા માટે આ ટર્મિનલમાં "${command}" ચલાવશે.`,
+      removeTerminalConfirm: (provider, command) =>
+        `${provider}નું જોડાણ તોડવું છે? ઓળખપત્ર સાફ કરવા માટે આ ટર્મિનલમાં "${command}" ચલાવશે.`,
       removeTerminalRunning: provider => `ટર્મિનલમાં ${provider}નું જોડાણ તોડવાની પ્રક્રિયા ચાલી રહી છે…`,
       removedMessage: provider => `${provider} દૂર કર્યું.`,
-      failedRemove: provider => `${provider} દૂર કરી શકાયું નહીં`,
+      failedRemove: provider => `${provider} દૂર કરી શકાયું નહીં`
     },
     closeSettings: 'સેટિંગ્સ બંધ',
     exportConfig: 'કન્ફિગરેશન એક્સપોર્ટ',
@@ -111,17 +115,18 @@ export const gu = defineLocale({
       billing: 'બિલિંગ',
       notifications: 'નોટિફિકેશન',
       plugins: 'પ્લગિન્સ',
-      mcp: 'MCP',
+      mcp: 'MCP'
     },
     plugins: {
       empty: 'હજી સુધી ડેસ્કટોપ પ્લગિન્સ ઇન્સ્ટોલ થયેલા નથી.',
       kinds: {
         bundled: 'બંધિત',
         disk: 'ડિસ્ક પર',
-        runtime: 'રન્ટાઇમ',
+        runtime: 'રન્ટાઇમ'
       },
       title: 'ડેસ્કટોપ પ્લગિન્સ',
-      blurb: 'આપણા એપમાં લોડ કરેલ UI એક્સ્ટેન્શન્સ — બિલ્ડ સાથે બંડલ કરેલા અથવા desktop-plugins ફોલ્ડરમાં ડ્રોપ કરેલા (ઓપનએમર દ્વારા લખાયેલા સામાન્ય પ્લગિન્સ સહિત). ડિસેબલ કરવાથી પ્લગિન લાઇવમાં અનલોડ થાય છે અને રિસ્ટાર્ટ પછી પણ ટકી રહે છે.',
+      blurb:
+        'આપણા એપમાં લોડ કરેલ UI એક્સ્ટેન્શન્સ — બિલ્ડ સાથે બંડલ કરેલા અથવા desktop-plugins ફોલ્ડરમાં ડ્રોપ કરેલા (ઓપનએમર દ્વારા લખાયેલા સામાન્ય પ્લગિન્સ સહિત). ડિસેબલ કરવાથી પ્લગિન લાઇવમાં અનલોડ થાય છે અને રિસ્ટાર્ટ પછી પણ ટકી રહે છે.',
       openFolder: 'ઓપન પ્લગિન્સ ફોલ્ડર',
       rescan: 'રિસ્કેન',
       reveal: 'ફાઇલ મેનેજરમાં દેખાવો',
@@ -129,39 +134,40 @@ export const gu = defineLocale({
       disable: 'ડિસેબલ',
       failed: 'અસફળ',
       count: n => `${n} ઇન્સ્ટોલ કરેલું`,
-      manage: 'એજન્ટ પ્લગઇન્સ મેનેજ કરો',
+      manage: 'એજન્ટ પ્લગઇન્સ મેનેજ કરો'
     },
     notifications: {
       title: 'સૂચનાઓ',
-      intro: 'નેટિવ ડેસ્કટોપ નોટિફિકેશન્સ, ઇન-એપ ટોસ્ટ્સથી અલગ. આ ઉપકરણ-સ્થાનિક છે — દરેક કમ્પ્યુટર પોતાની સેટિંગ્સ રાખે છે.',
+      intro:
+        'નેટિવ ડેસ્કટોપ નોટિફિકેશન્સ, ઇન-એપ ટોસ્ટ્સથી અલગ. આ ઉપકરણ-સ્થાનિક છે — દરેક કમ્પ્યુટર પોતાની સેટિંગ્સ રાખે છે.',
       enableAll: 'નોટિફિકેશન્સ સક્રિય કરો',
       enableAllDesc: 'માસ્ટર સ્વિચ. નીચેની દરેક નોટિફિકેશનને શાંત કરવા આ બંધ કરો.',
       focusedHint: 'કમ્પ્લીટેશન એલર્ટ્સ ફક્ત OpenAmer બેકગ્રાઉન્ડ હોય ત્યારે ફાયર થાય છે.',
       kinds: {
         approval: {
           label: 'સમીક્ષા જરૂરી છે.',
-          description: 'એક કમાન્ડ તમને તેને સ્વીકારવા અથવા રજી કરવા માટે રાહ જોઈ રહ્યો છે.',
+          description: 'એક કમાન્ડ તમને તેને સ્વીકારવા અથવા રજી કરવા માટે રાહ જોઈ રહ્યો છે.'
         },
         input: {
           label: 'ઇનપુટ જરૂરી છે.',
-          description: 'OpenAmerએ એક પ્રશ્ન પૂછ્યો છે અથવા તેને પાસવોર્ડ અથવા સેક્રેટની જરૂર છે.',
+          description: 'OpenAmerએ એક પ્રશ્ન પૂછ્યો છે અથવા તેને પાસવોર્ડ અથવા સેક્રેટની જરૂર છે.'
         },
         turnDone: {
           label: 'પ્રતિસાદ તૈયાર છે.',
-          description: 'એક ટર્ન બેકગ્રાઉન્ડ હોય ત્યારે પૂર્ણ થયો.',
+          description: 'એક ટર્ન બેકગ્રાઉન્ડ હોય ત્યારે પૂર્ણ થયો.'
         },
         turnError: {
           label: 'ટર્ન નિષ્ફળ થયો.',
-          description: 'એક ટર્ન ભૂલ સાથે પૂર્ણ થયો.',
+          description: 'એક ટર્ન ભૂલ સાથે પૂર્ણ થયો.'
         },
         backgroundDone: {
           label: 'બેકગ્રાઉન્ડ ટાસ્ક પૂર્ણ થયો.',
-          description: 'બેકગ્રાઉન્ડ કરેલો ટર્મિનલ કમાન્ડ પૂર્ણ થયો.',
+          description: 'બેકગ્રાઉન્ડ કરેલો ટર્મિનલ કમાન્ડ પૂર્ણ થયો.'
         },
         credits: {
           label: 'ક્રેડિટ એલર્ટ્સ',
-          description: 'ક્રેડિટ ઍક્સેસ થોભાવેલી અથવા પુનઃસ્થાપિત છે.',
-        },
+          description: 'ક્રેડિટ ઍક્સેસ થોભાવેલી અથવા પુનઃસ્થાપિત છે.'
+        }
       },
       test: 'પરીક્ષણ સૂચના મોકલો',
       testTitle: 'OpenAmer',
@@ -170,7 +176,7 @@ export const gu = defineLocale({
       testUnsupported: 'આ સિસ્ટમ નેટિવ સૂચનાઓને સપોર્ટ કરતી નથી.',
       completionSoundTitle: 'પૂર્ણતા ધ્વનિ',
       completionSoundDesc: 'એજન્ટ ટર્ન પૂર્ણ થાય ત્યારે વાગે છે. પ્રીસેટ પસંદ કરો અને તેનું અહીં પૂર્વાવલોકન કરો.',
-      completionSoundPreview: 'પૂર્વાવલોકન',
+      completionSoundPreview: 'પૂર્વાવલોકન'
     },
     searchPlaceholder: {
       keys: 'API કીઝ શોધો...',
@@ -178,25 +184,26 @@ export const gu = defineLocale({
       sessions: 'આર્કાઇવ કરેલ સેશનો શોધો...',
       about: 'OpenAmer Desktop વિશે',
       config: 'સેટિંગ્સ શોધો...',
-      gateway: 'ગેટવે કનેક્શન...',
+      gateway: 'ગેટવે કનેક્શન...'
     },
     modeOptions: {
       light: {
         label: 'પ્રકાશ',
-        description: 'ચમકતી ડેસ્ક્ટોપ સપાટીઓ',
+        description: 'ચમકતી ડેસ્ક્ટોપ સપાટીઓ'
       },
       dark: {
         label: 'આંધારી',
-        description: 'નીચો ચમકતા વર્કસ્પેસ',
+        description: 'નીચો ચમકતા વર્કસ્પેસ'
       },
       system: {
         label: 'સિસ્ટમ',
-        description: 'OS દેખાવ અનુસરો',
-      },
+        description: 'OS દેખાવ અનુસરો'
+      }
     },
     appearance: {
       title: 'આપરેશન',
-      intro: 'આ એ ડેસ્ક્ટોપ માટે જમાવટ પસંદગીઓ છે. મોડે ચમકતા નિયંત્રિત થાય છે; થીમ એક્સેન્ટ પેલેટ અને ચેટ સર્ફેસ સ્ટાઇલિંગ નિયંત્રિત કરે છે.',
+      intro:
+        'આ એ ડેસ્ક્ટોપ માટે જમાવટ પસંદગીઓ છે. મોડે ચમકતા નિયંત્રિત થાય છે; થીમ એક્સેન્ટ પેલેટ અને ચેટ સર્ફેસ સ્ટાઇલિંગ નિયંત્રિત કરે છે.',
       colorMode: 'રંગ મોડ',
       colorModeDesc: 'એક નિશ્ચિત મોડો પસંદ કરો અથવા OpenAmer ને તમારા સિસ્ટમ સેટિંગ અનુસરો.',
       toolViewTitle: 'ટૂલ કોલ ડિસ્પ્લે',
@@ -206,8 +213,10 @@ export const gu = defineLocale({
       translucencyDesc: 'પૂરા વિન્ડોમાં તમારો ડેસ્ક્ટોપ જોઈો. macOS અને Windows માત્ર.',
       backdropTitle: 'ચેટ બેકડ્રપ',
       pet: {
-        intro: 'ઓપનએમર કેમેરા પર ફ્લોટ થતો એક એનિમેટેડ પેટડેક માસ્કોટ છે જે એપ પર ફ્લોટ થાય છે અને ઓપનએમર શું કરી રહ્યો છે તેને પ્રતિસાદ આપે છે — ટૂલ્સ ચલાવતી વખતે દોડે છે, સફળતા પર ઉજવાય છે, ભૂલ પર ગુસ્સે રહે છે.',
-        restartHint: 'પેટ્સને ઝડપી રિસ્ટાર્ટની જરૂર છે — આ એપ પહેલેથી ચલાવાઈ હતી, આ ફીચર જોડવામાં પહેલાં શરૂ થયું હતું. ઓપનએમર બંધ કરો અને ફરીથી ખોલો, પછી અહીં પાછો આવો.',
+        intro:
+          'ઓપનએમર કેમેરા પર ફ્લોટ થતો એક એનિમેટેડ પેટડેક માસ્કોટ છે જે એપ પર ફ્લોટ થાય છે અને ઓપનએમર શું કરી રહ્યો છે તેને પ્રતિસાદ આપે છે — ટૂલ્સ ચલાવતી વખતે દોડે છે, સફળતા પર ઉજવાય છે, ભૂલ પર ગુસ્સે રહે છે.',
+        restartHint:
+          'પેટ્સને ઝડપી રિસ્ટાર્ટની જરૂર છે — આ એપ પહેલેથી ચલાવાઈ હતી, આ ફીચર જોડવામાં પહેલાં શરૂ થયું હતું. ઓપનએમર બંધ કરો અને ફરીથી ખોલો, પછી અહીં પાછો આવો.',
         on: 'ઓન',
         off: 'ઓફ',
         scaleTitle: 'સાઇઝ',
@@ -230,7 +239,8 @@ export const gu = defineLocale({
         turnOffFailed: 'પેટને બંધ કરવાનું શક્ય નથી.',
         title: 'પેટ',
         noMatch: query => `કોઈ પણ પેટ "${query}" સાથે મેચ થતા નથી.`,
-        countCapped: (cap, total) => `દર્શાવવામાં આવી રહ્યું છે ${cap} માંથી ${total} — તેને સંકુચિત કરવા માટે ટાઇપ કરો.`,
+        countCapped: (cap, total) =>
+          `દર્શાવવામાં આવી રહ્યું છે ${cap} માંથી ${total} — તેને સંકુચિત કરવા માટે ટાઇપ કરો.`,
         count: n => `${n} પાલતુ પ્રાણી${n === 1 ? '' : 's'}.`,
         uninstall: name => `${name} અનઇન્સ્ટોલ કરો`,
         delete: name => `${name} ડિલીટ કરો`,
@@ -240,11 +250,12 @@ export const gu = defineLocale({
         adoptFailed: slug => `${slug} ને અપનાવી શકાયું નથી`,
         uninstallFailed: slug => `${slug} અનઇન્સ્ટોલ કરી શકાયું નથી`,
         renameFailed: slug => `${slug} નું નામ બદલી શકાયું નથી`,
-        exportFailed: slug => `${slug} એક્સપોર્ટ કરી શકાયું નથી`,
+        exportFailed: slug => `${slug} એક્સપોર્ટ કરી શકાયું નથી`
       },
       backdropDesc: 'વાતચીતની પાછળની ઝાંખી પ્રતિમાની છબી.',
       embedsTitle: 'ઇનલાઇન એમ્બેડ્સ',
-      embedsDesc: 'શ્રીમંત પૂર્વાવલોકનો તૃતીય-પક્ષની સાઇટ્સ (YouTube, X, …) પરથી લોડ થાય છે. પૂછો દરેકને મંજૂરી આપો ત્યાં સુધી પ્લેસહોલ્ડર બતાવે છે; હંમેશા તેમને આપમેળે લોડ કરે છે; બંધ સાદી લિંક્સ રાખે છે.',
+      embedsDesc:
+        'શ્રીમંત પૂર્વાવલોકનો તૃતીય-પક્ષની સાઇટ્સ (YouTube, X, …) પરથી લોડ થાય છે. પૂછો દરેકને મંજૂરી આપો ત્યાં સુધી પ્લેસહોલ્ડર બતાવે છે; હંમેશા તેમને આપમેળે લોડ કરે છે; બંધ સાદી લિંક્સ રાખે છે.',
       embedsAsk: 'પૂછો',
       embedsAlways: 'હંમેશા',
       embedsOff: 'બંધ',
@@ -255,17 +266,19 @@ export const gu = defineLocale({
       themeTitle: 'થીમ',
       themeDesc: 'ફક્ત ડેસ્કટોપ પેલેટ. પસંદ કરેલ મોડ ઉપર લાગુ થાય છે.',
       installTitle: 'VS Code માંથી ઇન્સ્ટોલ કરો',
-      installDesc: 'માર્કેટપ્લેસ એક્સટેન્શન ID પેસ્ટ કરો (દા.ત. dracula-theme.theme-dracula) જેથી તેની રંગ થીમને ડેસ્કટોપ પેલેટમાં રૂપાંતરિત કરી શકાય.',
+      installDesc:
+        'માર્કેટપ્લેસ એક્સટેન્શન ID પેસ્ટ કરો (દા.ત. dracula-theme.theme-dracula) જેથી તેની રંગ થીમને ડેસ્કટોપ પેલેટમાં રૂપાંતરિત કરી શકાય.',
       installButton: 'ઇન્સ્ટોલ કરો',
       installing: 'ઇન્સ્ટોલ થઈ રહ્યું છે…',
       installError: 'તે થીમ ઇન્સ્ટોલ કરી શકાઈ નહીં.',
-      uiScaleDesc: (percent: number) => `સમગ્ર એપમાં ટેક્સ્ટ અને કંટ્રોલ્સને સ્કેલ કરે છે. Cmd/Ctrl સાથે +, - અને 0 પણ કામ કરે છે. વર્તમાન: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `સમગ્ર એપમાં ટેક્સ્ટ અને કંટ્રોલ્સને સ્કેલ કરે છે. Cmd/Ctrl સાથે +, - અને 0 પણ કામ કરે છે. વર્તમાન: ${percent}%.`,
       embedsReset: (count: number) => `${count} માટે મંજૂર ${count === 1 ? 'service' : 'services'} રીસેટ કરો`,
       themeProfileNote: profile => `${profile} પ્રોફાઇલ માટે સેવ કરેલ — દરેક પ્રોફાઇલ તેની પોતાની થીમ રાખે છે.`,
       installPlaceholder: 'પ્રકાશક.એક્સ્ટેન્શન',
       installed: name => `“${name}” ઇન્સ્ટોલ કર્યું.`,
       removeTheme: 'થીમ દૂર કરો',
-      importedBadge: 'ઇમ્પોર્ટ કરેલ',
+      importedBadge: 'ઇમ્પોર્ટ કરેલ'
     },
     about: {
       heading: 'OpenAmer ડેસ્કટોપ',
@@ -292,7 +305,7 @@ export const gu = defineLocale({
       branchCommit: (branch, commit) => `બ્રાન્ચ ${branch} · કમિટ ${commit}`,
       minAgo: count => `${count} મિનિટ પહેલાં`,
       hoursAgo: count => `${count} કલાક પહેલાં`,
-      daysAgo: count => `${count} દિવસ પહેલાં`,
+      daysAgo: count => `${count} દિવસ પહેલાં`
     },
     config: {
       none: 'કોઈ નથી',
@@ -308,7 +321,7 @@ export const gu = defineLocale({
       imported: 'કન્ફિગરેશન ઇમ્પોર્ટ',
       invalidJson: 'અવધારિત કન્ફિગરેશન JSON',
       keepAwakeTitle: 'કમ્પ્યુટર જાગો',
-      keepAwakeDesc: 'આ મશીનને ઊંઘવાથી રોકો. ડિસ્પ્લે હજુ પણ ધમકી શકે છે.',
+      keepAwakeDesc: 'આ મશીનને ઊંઘવાથી રોકો. ડિસ્પ્લે હજુ પણ ધમકી શકે છે.'
     },
     credentials: {
       pasteKey: 'પેસ્ટ કી',
@@ -318,15 +331,19 @@ export const gu = defineLocale({
       remove: 'રિમૂવ',
       getKey: 'એક કી મેળવો.',
       pasteLabelKey: label => `${label} કી પેસ્ટ કરો`,
-      saving: 'સેવ થઈ રહ્યું છે',
+      saving: 'સેવ થઈ રહ્યું છે'
     },
     gateway: {
       sshIncompleteHost: 'કનેક્ટ કરતા પહેલાં SSH હોસ્ટ દાખલ કરો.',
       sshErrUnreachable: 'SSH દ્વારા તે હોસ્ટ સુધી પહોંચી શકાયું નહીં. હોસ્ટ, પોર્ટ અને તમારું નેટવર્ક તપાસો.',
-      sshErrAuth: 'SSH પ્રમાણીકરણ નિષ્ફળ થયું. તમારી કીને ssh-agent (ssh-add) માં લોડ કરો અથવા ~/.ssh/config માં IdentityFile સેટ કરો — OpenAmer ssh બિન-ઇન્ટરેક્ટિવ રીતે ચલાવે છે.',
-      sshErrHostKey: 'તમે છેલ્લે કનેક્ટ થયા ત્યારથી હોસ્ટ કી બદલાઈ ગઈ છે. ચકાસો કે આ અપેક્ષિત છે, પછી ssh-keygen -R <host> ચલાવો અને ફરી કનેક્ટ કરો.',
-      sshErrNotInstalled: 'રિમોટ હોસ્ટ પર OpenAmer ઇન્સ્ટોલ કરેલું નથી. ત્યાં તેને ઇન્સ્ટોલ કરો (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) અથવા OpenAmer પાથ સેટ કરો.',
-      sshErrPlatform: 'અસમર્થિત રિમોટ પ્લેટફોર્મ. OpenAmer Desktop SSH મોડ Linux, macOS અને Windows રિમોટ હોસ્ટ્સને સપોર્ટ કરે છે.',
+      sshErrAuth:
+        'SSH પ્રમાણીકરણ નિષ્ફળ થયું. તમારી કીને ssh-agent (ssh-add) માં લોડ કરો અથવા ~/.ssh/config માં IdentityFile સેટ કરો — OpenAmer ssh બિન-ઇન્ટરેક્ટિવ રીતે ચલાવે છે.',
+      sshErrHostKey:
+        'તમે છેલ્લે કનેક્ટ થયા ત્યારથી હોસ્ટ કી બદલાઈ ગઈ છે. ચકાસો કે આ અપેક્ષિત છે, પછી ssh-keygen -R <host> ચલાવો અને ફરી કનેક્ટ કરો.',
+      sshErrNotInstalled:
+        'રિમોટ હોસ્ટ પર OpenAmer ઇન્સ્ટોલ કરેલું નથી. ત્યાં તેને ઇન્સ્ટોલ કરો (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) અથવા OpenAmer પાથ સેટ કરો.',
+      sshErrPlatform:
+        'અસમર્થિત રિમોટ પ્લેટફોર્મ. OpenAmer Desktop SSH મોડ Linux, macOS અને Windows રિમોટ હોસ્ટ્સને સપોર્ટ કરે છે.',
       sshErrTimeout: 'SSH કનેક્શન સમયસીમા વીતી ગઈ. હોસ્ટ પહોંચમાં ન હોઈ શકે અથવા સ્લીપ મોડમાં હોઈ શકે.',
       sshErrUpdateRequired: 'Desktop SSH સાથે કનેક્ટ કરતા પહેલાં રિમોટ હોસ્ટ પર OpenAmer અપડેટ કરો.',
       sshErrUnknown: 'SSH કનેક્શન નિષ્ફળ થયું.',
@@ -337,7 +354,7 @@ export const gu = defineLocale({
       cloudNoAgents: {
         before: 'આ એકાઉન્ટમાં કોઈ એજન્ટ મળ્યા નથી. એક બનાવવા માટે',
         linkText: 'OpenAmer પોર્ટલમાં',
-        after: ', પછી રિફ્રેશ કરો.',
+        after: ', પછી રિફ્રેશ કરો.'
       },
       cloudRefresh: 'રિફ્રેશ કરો',
       cloudConnect: 'કનેક્ટ કરો',
@@ -391,8 +408,10 @@ export const gu = defineLocale({
       applyFailed: 'ગેટવે સેટિંગ્સ લાગુ કરી શકાયાં નહીં',
       saveFailed: 'ગેટવે સેટિંગ્સ સાચવી શકાયાં નહીં',
       sshTitle: 'SSH દ્વારા કનેક્ટ કરો',
-      sshDesc: 'OpenAmer રિમોટ પર SSH દ્વારા લોન્ચ થાય છે અને આ એપમાં ટનલ થાય છે — તમારે કંઈ શરૂ કરવાનું કે જાહેર કરવાનું નથી. હોસ્ટ પર કાર્યક્ષમ કી-આધારિત SSH ઍક્સેસ જરૂરી છે.',
-      sshTrustHint: 'પ્રથમ રજૂ થયેલી હોસ્ટ કી પર ભરોસો કરીને તેને પિન કરવામાં આવે છે; પછીના ફેરફારો નિષ્ફળ થઈને અટકાવાય છે.',
+      sshDesc:
+        'OpenAmer રિમોટ પર SSH દ્વારા લોન્ચ થાય છે અને આ એપમાં ટનલ થાય છે — તમારે કંઈ શરૂ કરવાનું કે જાહેર કરવાનું નથી. હોસ્ટ પર કાર્યક્ષમ કી-આધારિત SSH ઍક્સેસ જરૂરી છે.',
+      sshTrustHint:
+        'પ્રથમ રજૂ થયેલી હોસ્ટ કી પર ભરોસો કરીને તેને પિન કરવામાં આવે છે; પછીના ફેરફારો નિષ્ફળ થઈને અટકાવાય છે.',
       sshHostTitle: 'હોસ્ટ',
       sshHostDesc: 'user@host, અથવા ~/.ssh/config માંથી હોસ્ટ ઍલિયાસ.',
       sshHostPick: 'હોસ્ટ પસંદ કરો…',
@@ -417,23 +436,28 @@ export const gu = defineLocale({
       unavailableDesc: 'ડેસ્કટોપ IPC બ્રિજ ગેટવે સેટિંગ્સ પ્રદર્શિત કરતું નથી.',
       title: 'ગેટવે કનેક્શન',
       envOverride: 'env ઓવરરાઇડ',
-      intro: 'OpenAmer ડેસ્કટોપ ડિફોલ્ટ રીતે તેનું પોતાનું લોકલ ગેટવે શરૂ કરે છે. જ્યારે તમે ઈચ્છો કે આ એપ અન્ય મશીન પર અથવા વિશ્વાસપાત્ર પ્રોક્સી પાછળ પહેલેથી ચાલતા OpenAmer બેકએન્ડને કંટ્રોલ કરે, ત્યારે રિમોટ ગેટવેનો ઉપયોગ કરો. તેને પોતાનું રિમોટ હોસ્ટ આપવા માટે નીચેથી પ્રોફાઇલ પસંદ કરો.',
+      intro:
+        'OpenAmer ડેસ્કટોપ ડિફોલ્ટ રીતે તેનું પોતાનું લોકલ ગેટવે શરૂ કરે છે. જ્યારે તમે ઈચ્છો કે આ એપ અન્ય મશીન પર અથવા વિશ્વાસપાત્ર પ્રોક્સી પાછળ પહેલેથી ચાલતા OpenAmer બેકએન્ડને કંટ્રોલ કરે, ત્યારે રિમોટ ગેટવેનો ઉપયોગ કરો. તેને પોતાનું રિમોટ હોસ્ટ આપવા માટે નીચેથી પ્રોફાઇલ પસંદ કરો.',
       appliesTo: 'લાગુ પડે છે',
       allProfiles: 'તમામ પ્રોફાઇલ્સ',
       defaultConnection: 'દરેક પ્રોફાઇલ માટે ડિફોલ્ટ કનેક્શન જેનું પોતાનું કોઈ ઓવરરાઇડ નથી.',
-      profileConnection: profile => `કનેક્શનનો ઉપયોગ ફક્ત ત્યારે જ થાય છે જ્યારે “${profile}” સક્રિય પ્રોફાઇલ હોય. તેનું ઓવરરાઇડ દૂર કરવા માટે 'ડિફોલ્ટ ગેટવેનો ઉપયોગ કરો' પસંદ કરો.`,
+      profileConnection: profile =>
+        `કનેક્શનનો ઉપયોગ ફક્ત ત્યારે જ થાય છે જ્યારે “${profile}” સક્રિય પ્રોફાઇલ હોય. તેનું ઓવરરાઇડ દૂર કરવા માટે 'ડિફોલ્ટ ગેટવેનો ઉપયોગ કરો' પસંદ કરો.`,
       envOverrideTitle: 'એન્વાયરમેન્ટ વેરિએબલ્સ આ ડેસ્કટોપ સેશનને કંટ્રોલ કરી રહ્યા છે.',
-      envOverrideDesc: 'નીચેના સેવ કરેલા સેટિંગનો ઉપયોગ કરવા માટે OPENAMER_DESKTOP_REMOTE_URL અને OPENAMER_DESKTOP_REMOTE_TOKEN અનસેટ કરો.',
+      envOverrideDesc:
+        'નીચેના સેવ કરેલા સેટિંગનો ઉપયોગ કરવા માટે OPENAMER_DESKTOP_REMOTE_URL અને OPENAMER_DESKTOP_REMOTE_TOKEN અનસેટ કરો.',
       modeTitle: 'કનેક્શન મોડ',
       localTitle: 'લોકલ ગેટવે',
       localDesc: 'localhost પર પ્રાઇવેટ OpenAmer બેકએન્ડ શરૂ કરો. આ ડિફોલ્ટ છે અને ઓફલાઇન કામ કરે છે.',
       inheritTitle: 'ડિફોલ્ટ ગેટવેનો ઉપયોગ કરો',
-      inheritDesc: "આ પ્રોફાઇલનું ઓવરરાઇડ દૂર કરો અને ડિફોલ્ટ કનેક્શનનો ઉપયોગ કરો.",
+      inheritDesc: 'આ પ્રોફાઇલનું ઓવરરાઇડ દૂર કરો અને ડિફોલ્ટ કનેક્શનનો ઉપયોગ કરો.',
       remoteTitle: 'રિમોટ ગેટવે',
       remoteDesc: 'આ ડેસ્કટોપ શેલને દૂરસ્થ OpenAmer બૅકએન્ડ સાથે જોડો.',
-      remoteAuthHint: 'હોસ્ટ કરેલા ગેટવે OAuth અથવા વપરાશકર્તાનામ અને પાસવર્ડ વાપરે છે; સ્વ-હોસ્ટ કરેલા ગેટવે સત્ર ટોકન વાપરી શકે છે.',
+      remoteAuthHint:
+        'હોસ્ટ કરેલા ગેટવે OAuth અથવા વપરાશકર્તાનામ અને પાસવર્ડ વાપરે છે; સ્વ-હોસ્ટ કરેલા ગેટવે સત્ર ટોકન વાપરી શકે છે.',
       cloudTitle: 'OpenAmer ક્લાઉડ',
-      cloudDesc: 'OpenAmer ક્લાઉડમાં એક વાર સાઇન ઇન કરો અને તમારા ખાતાના એજન્ટોમાંથી પસંદ કરો — કોઈ URL પેસ્ટ કરવાની જરૂર નથી.',
+      cloudDesc:
+        'OpenAmer ક્લાઉડમાં એક વાર સાઇન ઇન કરો અને તમારા ખાતાના એજન્ટોમાંથી પસંદ કરો — કોઈ URL પેસ્ટ કરવાની જરૂર નથી.',
       cloudSignInTitle: 'OpenAmer ક્લાઉડ',
       cloudSignIn: 'OpenAmer ક્લાઉડમાં સાઇન ઇન કરો',
       cloudSignedIn: 'OpenAmer ક્લાઉડમાં સાઇન ઇન કર્યું છે',
@@ -447,12 +471,12 @@ export const gu = defineLocale({
       authNeedsOauth: provider => `આ ગેટવે OAuth વાપરે છે. આ ડેસ્કટોપ ઍપને અધિકૃત કરવા ${provider} વડે સાઇન ઇન કરો.`,
       existingToken: value => `હાલનું ટોકન ${value}`,
       connectedTo: (baseUrl, version) => `${baseUrl}${version ? ` · OpenAmer ${version}` : ''} સાથે જોડાયું`,
-      sshReachable: (host, platform) => `સંપર્ક કરી શકાય છે: ${host} (${platform}) — OpenAmer મળ્યું`,
+      sshReachable: (host, platform) => `સંપર્ક કરી શકાય છે: ${host} (${platform}) — OpenAmer મળ્યું`
     },
     keys: {
       loading: 'API કી અને ક્રેડેન્શિયલ્સ લોડ થઈ રહ્યાં છે...',
       failedLoad: 'API કી લોડ થવામાં નિષ્ફળ',
-      empty: 'આ કેટેગરીમાં હજી કંઈ કોન્ફિગર કરેલું નથી.',
+      empty: 'આ કેટેગરીમાં હજી કંઈ કોન્ફિગર કરેલું નથી.'
     },
     mcp: {
       loading: 'MCP સર્વર્સ લોડ થઈ રહ્યાં છે...',
@@ -514,20 +538,23 @@ export const gu = defineLocale({
       catalogInstallStarted: name => `${name} ઇન્સ્ટોલ થઈ રહ્યું છે... પૂર્ણ થયા પછી નવા સત્રો પર લાગુ થશે.`,
       catalogInstallFailed: name => `${name} ઇન્સ્ટોલ કરવામાં નિષ્ફળતા`,
       catalogEnvPrompt: name => `${name} માટે ઓળખપત્રો જરૂરી છે`,
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} સક્રિય છે`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} સક્રિય છે`,
       authenticatedMessage: (server, count) => `${server}: ${count} સાધનો`,
       enableTool: tool => `${tool} સક્રિય કરો`,
-      disableTool: tool => `${tool} નિષ્ક્રિય કરો`,
+      disableTool: tool => `${tool} નિષ્ક્રિય કરો`
     },
     sessions: {
       restored: 'પુનઃસ્થાપિત',
       autoArchiveTitle: 'જૂની ચેટ્સ આપમેળે આર્કાઇવ કરો',
-      autoArchiveDesc: 'થોડા સમયથી તમે વાપરી ન હોય એવી ચેટ્સ આપમેળે આર્કાઇવ કરો. પિન કરેલી ચેટ્સ ક્યારેય આર્કાઇવ થતી નથી, અને કંઈ ડિલીટ થતું નથી — આર્કાઇવ થયેલી ચેટ્સ ફક્ત અહીં ખસે છે.',
+      autoArchiveDesc:
+        'થોડા સમયથી તમે વાપરી ન હોય એવી ચેટ્સ આપમેળે આર્કાઇવ કરો. પિન કરેલી ચેટ્સ ક્યારેય આર્કાઇવ થતી નથી, અને કંઈ ડિલીટ થતું નથી — આર્કાઇવ થયેલી ચેટ્સ ફક્ત અહીં ખસે છે.',
       autoArchiveDaysLabel: 'આ પછી આર્કાઇવ કરો',
       autoArchiveDaysUnit: 'દિવસની નિષ્ક્રિયતા',
       autoArchiveFailed: 'ઓટો-આર્કાઇવ અપડેટ કરી શકાયું નહીં',
       defaultDirTitle: 'ડિફોલ્ટ પ્રોજેક્ટ ડિરેક્ટરી',
-      defaultDirDesc: 'નવા સેશન આ ફોલ્ડરમાં શરૂ થાય છે, જ્યાં સુધી તમે બીજું ન પસંદ કરો. તમારી હોમ ડિરેક્ટરી વાપરવા માટે તેને સેટ ન કરેલું રાખો.',
+      defaultDirDesc:
+        'નવા સેશન આ ફોલ્ડરમાં શરૂ થાય છે, જ્યાં સુધી તમે બીજું ન પસંદ કરો. તમારી હોમ ડિરેક્ટરી વાપરવા માટે તેને સેટ ન કરેલું રાખો.',
       change: 'બદલો',
       choose: 'પસંદ કરો',
       clear: 'સાફ કરો',
@@ -543,11 +570,12 @@ export const gu = defineLocale({
       emptyArchivedDesc: 'તેને અહીં છુપાવવા ચેટ આર્કાઇવ કરો.',
       unarchive: 'આર્કાઇવમાંથી પાછું લાવો',
       deletePermanently: 'કાયમ માટે ડિલીટ કરો',
-      archivedIntro: 'સંગ્રહિત ચેટ બાજુની પટ્ટીમાં દેખાતી નથી, પણ તેના બધા સંદેશા જળવાઈ રહે છે. ચેટને સંગ્રહિત કરવા માટે બાજુની પટ્ટીમાં તેના પર કંટ્રોલ/⌘ સાથે ક્લિક કરો.',
+      archivedIntro:
+        'સંગ્રહિત ચેટ બાજુની પટ્ટીમાં દેખાતી નથી, પણ તેના બધા સંદેશા જળવાઈ રહે છે. ચેટને સંગ્રહિત કરવા માટે બાજુની પટ્ટીમાં તેના પર કંટ્રોલ/⌘ સાથે ક્લિક કરો.',
       messages: count => `${count} ${count === 1 ? 'message' : 'messages'}`,
       deleteConfirm: title => `"${title}" કાયમ માટે કાઢી નાખવું છે? આ ક્રિયા પાછી ફેરવી શકાશે નહીં.`,
       defaultDirUpdated: 'મૂળભૂત પ્રોજેક્ટ ફોલ્ડર અપડેટ કર્યું — તે લાગુ કરવા નવી ચેટ શરૂ કરો (કંટ્રોલ/⌘+એન)',
-      defaultsTo: label => `મૂળભૂત રીતે ${label} વપરાય છે.`,
+      defaultsTo: label => `મૂળભૂત રીતે ${label} વપરાય છે.`
     },
     toolsets: {
       loadingConfig: 'કન્ફિગરેશન લોડ થઈ રહ્યું છે',
@@ -557,7 +585,8 @@ export const gu = defineLocale({
       notSet: 'સેટ નથી',
       selectedTitle: 'પ્રદાતા પસંદ થયો',
       failedLoad: 'ટૂલ કન્ફિગરેશન લોડ થવામાં નિષ્ફળ',
-      noProviderOptions: 'આ ટૂલસેટમાં કોઈ પ્રદાતા વિકલ્પ નથી — તેને સક્ષમ કરો અને તે તમારા વર્તમાન સેટઅપ સાથે કામ કરશે.',
+      noProviderOptions:
+        'આ ટૂલસેટમાં કોઈ પ્રદાતા વિકલ્પ નથી — તેને સક્ષમ કરો અને તે તમારા વર્તમાન સેટઅપ સાથે કામ કરશે.',
       noProviders: 'આ ટૂલસેટ માટે હાલમાં કોઈ પ્રદાતા ઉપલબ્ધ નથી.',
       ready: 'તૈયાર',
       needsSignIn: 'સાઇન-ઇન જરૂરી',
@@ -599,7 +628,7 @@ export const gu = defineLocale({
         selectedTitle: 'બેકએન્ડ પસંદ થયું',
         needsSetupHint: 'તમે હવે આ બેકએન્ડ પસંદ કરી શકો છો — સેટઅપ પૂર્ણ થાય ત્યાં સુધી આદેશો નિષ્ફળ જશે.',
         selectedMessage: backend => `ટર્મિનલ આદેશો હવે ${backend} દ્વારા ચાલે છે. નવા સત્રો પર લાગુ થાય છે.`,
-        failedSelect: backend => `${backend} પસંદ કરવામાં નિષ્ફળ`,
+        failedSelect: backend => `${backend} પસંદ કરવામાં નિષ્ફળ`
       },
       savedMessage: key => `${key} અપડેટ કર્યું.`,
       removedMessage: key => `${key} દૂર કર્યું.`,
@@ -609,8 +638,10 @@ export const gu = defineLocale({
       removeConfirm: key => `.env માંથી ${key} દૂર કરવું?`,
       selectedMessage: provider => `${provider} હવે સક્રિય છે.`,
       failedSelect: provider => `${provider} પસંદ કરવામાં નિષ્ફળ`,
-      openamerAuthNeededMessage: provider => `${provider} સાચવ્યું છે, પણ તમે OpenAmer પોર્ટલમાં સાઇન ઇન કરશો ત્યાં સુધી સક્રિય નહીં થાય.`,
-      postSetupHint: step => `આ બેકએન્ડને એક વાર ઇન્સ્ટોલ કરવું જરૂરી છે (${step}). આ મશીન પર ચાલે છે — થોડી મિનિટો લાગી શકે છે.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} સાચવ્યું છે, પણ તમે OpenAmer પોર્ટલમાં સાઇન ઇન કરશો ત્યાં સુધી સક્રિય નહીં થાય.`,
+      postSetupHint: step =>
+        `આ બેકએન્ડને એક વાર ઇન્સ્ટોલ કરવું જરૂરી છે (${step}). આ મશીન પર ચાલે છે — થોડી મિનિટો લાગી શકે છે.`,
       postSetupCompleteMessage: step => `${step} ઇન્સ્ટોલ થયું.`,
       postSetupErrorMessage: step => `${step} નો લોગ તપાસો.`,
       postSetupFailed: step => `${step} નું સેટઅપ ચલાવવામાં નિષ્ફળ`,
@@ -620,7 +651,7 @@ export const gu = defineLocale({
       failedSelectCapability: provider => `${provider} સેટ કરવામાં નિષ્ફળ`,
       modelCount: count => `${count} મોડેલ${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} નવા સત્રો પર લાગુ થાય છે.`,
-      failedSelectModel: model => `${model} પસંદ કરવામાં નિષ્ફળ`,
+      failedSelectModel: model => `${model} પસંદ કરવામાં નિષ્ફળ`
     },
     sections: {
       model: 'મોડલ',
@@ -630,7 +661,7 @@ export const gu = defineLocale({
       safety: 'સુરક્ષા',
       memory: 'મેમરી અને સંદર્ભ',
       voice: 'અવાજ',
-      advanced: 'અદ્યતન',
+      advanced: 'અદ્યતન'
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -643,8 +674,8 @@ export const gu = defineLocale({
       revealValue: 'વેલ્યુ બતાવો',
       replace: 'બદલો',
       set: 'સેટ કરો',
-      clear: 'ક્લિયર કરો',
-    },
+      clear: 'ક્લિયર કરો'
+    }
   },
   titlebar: {
     showSidebar: 'સાઇડબાર શો',
@@ -661,7 +692,7 @@ export const gu = defineLocale({
     openKeybinds: 'કીબોર્ડ શોર્ટકટ્સ',
     layoutEditor: 'લેઆઉટ એડિટર',
     hideSidebar: 'સાઇડબાર છુપાવો',
-    layoutEditorTitle: 'લેઆઉટ એડિટર — ⌘-ક્લિક લેઆઉટ રિસેટ કરે છે',
+    layoutEditorTitle: 'લેઆઉટ એડિટર — ⌘-ક્લિક લેઆઉટ રિસેટ કરે છે'
   },
   keybinds: {
     title: 'કીબોર્ડ શોર્ટકટ્સ',
@@ -747,7 +778,7 @@ export const gu = defineLocale({
       'composer.steer': 'ચાલુ ટર્નને દિશા આપો',
       'composer.queue': 'સંદેશ ક્યૂ કરો',
       'composer.sendQueued': 'આગલું ક્યૂ થયેલું ટર્ન મોકલો',
-      'composer.mention': 'ફાઇલો, ફોલ્ડરો, URLs નો સંદર્ભ લો',
+      'composer.mention': 'ફાઇલો, ફોલ્ડરો, URLs નો સંદર્ભ લો'
     },
     set: 'સેટ',
     categories: {
@@ -755,10 +786,10 @@ export const gu = defineLocale({
       profiles: 'પ્રોફાઇલ્સ',
       session: 'સેશન',
       navigation: 'નેવિગેશન',
-      view: 'જુઓ',
+      view: 'જુઓ'
     },
     subtitle: open => `રીબાઇન્ડ કરવા માટે શોર્ટકટ પર ક્લિક કરો · ${open} આ પેનલ ફરી ખોલે છે.`,
-    conflictWith: label => `“${label}” સાથે પણ જોડાયેલ છે`,
+    conflictWith: label => `“${label}” સાથે પણ જોડાયેલ છે`
   },
   language: {
     label: 'ભાષા',
@@ -767,7 +798,7 @@ export const gu = defineLocale({
     saveError: 'ભાષા અપડેટ નિષ્ફળ',
     switchTo: 'ભાષા સ્વિચ',
     searchPlaceholder: 'ભાષાઓ શોધો …',
-    noResults: 'કોઈ ભાષા શોધી શકાય નહીં',
+    noResults: 'કોઈ ભાષા શોધી શકાય નહીં'
   },
   starmap: {
     sharePlaceholder: 'મૅપ કોડ પેસ્ટ કરો…',
@@ -791,10 +822,11 @@ export const gu = defineLocale({
     emptyTitle: 'હજી કંઈ શીખ્યું નથી',
     emptyDesc: 'જેમ OpenAmer તમારા કામ માટે સ્કિલ અને મેમરી બનાવે છે, તે અહીં દેખાય છે.',
     share: 'મેપ શેર કરો',
-    shareHint: 'આ મેપ શેર કરવા માટે કોડ કૉપી કરો, અથવા લોડ કરવા માટે એક પેસ્ટ કરો. તેમાં ફક્ત લેઆઉટનો સમાવેશ થાય છે, તમારી મેમરી અથવા સ્કિલ ટેક્સ્ટનો નહીં.',
+    shareHint:
+      'આ મેપ શેર કરવા માટે કોડ કૉપી કરો, અથવા લોડ કરવા માટે એક પેસ્ટ કરો. તેમાં ફક્ત લેઆઉટનો સમાવેશ થાય છે, તમારી મેમરી અથવા સ્કિલ ટેક્સ્ટનો નહીં.',
     shareTitle: 'મેપ આયાત / નિકાસ',
     subtitle: (nodes, clusters) => `${nodes} શ્રેણીઓમાં ${clusters} કૌશલ્યો`,
-    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} ધરાવતો નકશો લોડ કર્યો.`,
+    importSuccess: nodes => `${nodes} ${nodes === 1 ? 'node' : 'nodes'} ધરાવતો નકશો લોડ કર્યો.`
   },
   agents: {
     close: 'એજન્ટ્સ બંધ કરો',
@@ -824,7 +856,7 @@ export const gu = defineLocale({
     ageDays: days => `${days} દિવસ પહેલાં`,
     durationSeconds: seconds => `${seconds} સેકંડ`,
     durationMinutes: (minutes, seconds) => `${minutes} મિનિટ ${seconds} સેકંડ`,
-    tokens: value => `${value} ટોકન`,
+    tokens: value => `${value} ટોકન`
   },
   commandCenter: {
     close: 'કમાન્ડ સેન્ટર બંધ કરો',
@@ -853,7 +885,7 @@ export const gu = defineLocale({
       generatedTag: 'જનરેટ થયેલ',
       adoptFailed: 'તે પેટ અપનાવી શકાયું નહીં.',
       toggleFailed: 'પેટ ટૉગલ કરી શકાયું નહીં.',
-      noneAvailable: 'કોઈ પેટ ઉપલબ્ધ નથી — ઇન્સ્ટોલ કરવા નીચેથી એક પસંદ કરો.',
+      noneAvailable: 'કોઈ પેટ ઉપલબ્ધ નથી — ઇન્સ્ટોલ કરવા નીચેથી એક પસંદ કરો.'
     },
     generatePet: {
       title: 'પેટ જનરેટ કરો',
@@ -876,13 +908,14 @@ export const gu = defineLocale({
       slowProviderHint: 'આમાં ઘણી મિનિટ લાગી શકે છે',
       remix: 'રીમિક્સ',
       remixConfirmTitle: 'આ લુક રીમિક્સ કરવો છે?',
-      remixConfirmBody: 'આ એકને શરૂઆતના બિંદુ તરીકે વાપરીને નવા ડ્રાફ્ટનો સેટ જનરેટ કરે છે. આમાં ઘણી મિનિટ લાગી શકે છે.',
+      remixConfirmBody:
+        'આ એકને શરૂઆતના બિંદુ તરીકે વાપરીને નવા ડ્રાફ્ટનો સેટ જનરેટ કરે છે. આમાં ઘણી મિનિટ લાગી શકે છે.',
       genericError: 'જનરેશન નિષ્ફળ ગયું — ફરી પ્રયાસ કરો અથવા સૂચન પસંદ કરો.',
       referenceImageTooLarge: 'સંદર્ભ છબી ખૂબ મોટી છે. 16 MB કરતાં નાની એક વાપરો.',
       referenceImageInvalid: 'તે સંદર્ભ છબી વાંચી શકાઈ નહીં. PNG, JPG, WebP, અથવા GIF અજમાવો.',
       adopt: 'અપનાવો',
       startOver: 'ફરીથી શરૂ કરો',
-      hatchRow: (_state, done, total) => `ફ્રેમ ${done} માંથી ${total} સ્કેચ કરી રહ્યા છીએ…`,
+      hatchRow: (_state, done, total) => `ફ્રેમ ${done} માંથી ${total} સ્કેચ કરી રહ્યા છીએ…`
     },
     installTheme: {
       title: 'થીમ ઇન્સ્ટોલ કરો…',
@@ -894,7 +927,7 @@ export const gu = defineLocale({
       install: 'ઇન્સ્ટોલ કરો',
       installing: 'ઇન્સ્ટોલ થઈ રહ્યું છે...',
       installed: 'સ્થાપિત',
-      installs: count => `${count} ઇન્સ્ટોલ`,
+      installs: count => `${count} ઇન્સ્ટોલ`
     },
     maintenance: {
       curator: 'કૌશલ્ય ક્યુરેટર',
@@ -926,7 +959,8 @@ export const gu = defineLocale({
       backup: 'બેકઅપ બનાવો',
       backupDesc: 'રૂપરેખા, સ્મૃતિઓ, કુશળતાઓ અને સત્રો ઝિપ કરો',
       debugShare: 'ડિબગ શેર',
-      debugShareDesc: 'એક રેડેક્ટેડ રિપોર્ટ + લોગ્સ અપલોડ કરો, શેર કરી શકાય તેવા લિંક્સ મેળવો (6 કલાકમાં આપમેળે કાઢી નાખવામાં આવે છે)',
+      debugShareDesc:
+        'એક રેડેક્ટેડ રિપોર્ટ + લોગ્સ અપલોડ કરો, શેર કરી શકાય તેવા લિંક્સ મેળવો (6 કલાકમાં આપમેળે કાઢી નાખવામાં આવે છે)',
       debugShareRunning: 'ડિબગ રિપોર્ટ અપલોડ કરી રહ્યા છીએ...',
       debugShareLinks: 'લિંક્સ શેર કરો',
       debugShareFailed: 'ડિબગ શેર નિષ્ફળ થયું',
@@ -938,7 +972,7 @@ export const gu = defineLocale({
       resetConfirm: target => `${target} કાઢી નાખો? આ પાછું કરી શકાશે નહીં.`,
       resetDone: files => `${files} કાઢી નાખ્યું.`,
       actionStarted: name => `${name} શરૂ થયું — લોગ ટેલ કરી રહ્યાં છીએ...`,
-      actionFailed: name => `${name} શરૂ કરવામાં નિષ્ફળ`,
+      actionFailed: name => `${name} શરૂ કરવામાં નિષ્ફળ`
     },
     startInBranch: branch => `${branch}માં નવી વાતચીત`,
     settingsFields: 'સેટિંગ્સનાં ક્ષેત્રો',
@@ -948,49 +982,49 @@ export const gu = defineLocale({
       maintenance: 'જાળવણી',
       sessions: 'સત્રો',
       system: 'સિસ્ટમ',
-      usage: 'વપરાશ',
+      usage: 'વપરાશ'
     },
     sectionDescriptions: {
       maintenance: 'નિદાન, બૅકઅપ, ક્યુરેટર અને મેમરી ડેટા',
       sessions: 'સત્રો શોધો અને સંચાલિત કરો',
       system: 'સ્થિતિ, લૉગ અને સિસ્ટમ ક્રિયાઓ',
-      usage: 'સમય જતાં ટોકન, ખર્ચ અને કૌશલ્ય પ્રવૃત્તિ',
+      usage: 'સમય જતાં ટોકન, ખર્ચ અને કૌશલ્ય પ્રવૃત્તિ'
     },
     nav: {
       newChat: {
         title: 'નવું સત્ર',
-        detail: 'નવું સત્ર શરૂ કરો',
+        detail: 'નવું સત્ર શરૂ કરો'
       },
       settings: {
         title: 'સેટિંગ્સ',
-        detail: 'OpenAmer ડેસ્કટોપ ગોઠવો',
+        detail: 'OpenAmer ડેસ્કટોપ ગોઠવો'
       },
       skills: {
         title: 'ક્ષમતાઓ',
-        detail: 'કૌશલ્યો, સાધનો અને MCP સર્વરો',
+        detail: 'કૌશલ્યો, સાધનો અને MCP સર્વરો'
       },
       messaging: {
         title: 'સંદેશાવ્યવહાર',
-        detail: 'ટેલિગ્રામ, સ્લૅક, ડિસ્કોર્ડ અને વધુ ગોઠવો',
+        detail: 'ટેલિગ્રામ, સ્લૅક, ડિસ્કોર્ડ અને વધુ ગોઠવો'
       },
       artifacts: {
         title: 'કૃતિઓ',
-        detail: 'બનાવેલા આઉટપુટ જુઓ',
-      },
+        detail: 'બનાવેલા આઉટપુટ જુઓ'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'સત્રોની પેનલ',
-        detail: 'સત્રો શોધો, પિન કરો અને સંચાલિત કરો',
+        detail: 'સત્રો શોધો, પિન કરો અને સંચાલિત કરો'
       },
       system: {
         title: 'સિસ્ટમ પેનલ',
-        detail: 'ગેટવેની સ્થિતિ, લૉગ, પુનઃપ્રારંભ/અપડેટ',
+        detail: 'ગેટવેની સ્થિતિ, લૉગ, પુનઃપ્રારંભ/અપડેટ'
       },
       usage: {
         title: 'વપરાશ પેનલ',
-        detail: 'ટોકન, ખર્ચ અને કૌશલ્ય પ્રવૃત્તિ',
-      },
+        detail: 'ટોકન, ખર્ચ અને કૌશલ્ય પ્રવૃત્તિ'
+      }
     },
     providerNavigate: 'નેવિગેટ કરો',
     providerSessions: 'સત્રો',
@@ -1035,7 +1069,7 @@ export const gu = defineLocale({
     actions: count => `${count} ક્રિયાઓ`,
     logFile: 'લોગ ફાઇલ',
     logLevel: 'સ્તર',
-    logSearchPlaceholder: 'લોગ લાઇનો ફિલ્ટર કરો...',
+    logSearchPlaceholder: 'લોગ લાઇનો ફિલ્ટર કરો...'
   },
   webhooks: {
     deliverOptions: {
@@ -1044,7 +1078,7 @@ export const gu = defineLocale({
       discord: 'Discord',
       slack: 'Slack',
       email: 'ઇમેઇલ',
-      github_comment: 'GitHub ટિપ્પણી',
+      github_comment: 'GitHub ટિપ્પણી'
     },
     search: 'વેબહુક્સ શોધો...',
     loading: 'વેબહુક્સ લોડ થઈ રહ્યા છે...',
@@ -1052,7 +1086,8 @@ export const gu = defineLocale({
     hint: 'રીસીવર ચાલુ થાય પછી સબ્સ્ક્રિપ્શન ફેરફારો હોટ-રીલોડ થાય છે. નિષ્ક્રિય સબ્સ્ક્રિપ્શન આવનારી ઘટનાઓને નકારે છે.',
     empty: 'હજી કોઈ વેબહુક સબ્સ્ક્રિપ્શન નથી.',
     disabledTitle: 'વેબહુક રીસીવર નિષ્ક્રિય',
-    disabledBody: 'વેબહુક્સ એ તેમનું પોતાનું ગેટવે પ્લેટફોર્મ છે. આવનારી HTTP ઘટનાઓ સ્વીકારવા માટે તેમને અહીં સક્ષમ કરો; ચેટ ચેનલોની જરૂર ફક્ત ત્યારે જ છે જ્યારે સબ્સ્ક્રિપ્શન Telegram, Discord, Slack અથવા બીજી ચેનલ પર પહોંચાડે.',
+    disabledBody:
+      'વેબહુક્સ એ તેમનું પોતાનું ગેટવે પ્લેટફોર્મ છે. આવનારી HTTP ઘટનાઓ સ્વીકારવા માટે તેમને અહીં સક્ષમ કરો; ચેટ ચેનલોની જરૂર ફક્ત ત્યારે જ છે જ્યારે સબ્સ્ક્રિપ્શન Telegram, Discord, Slack અથવા બીજી ચેનલ પર પહોંચાડે.',
     enable: 'વેબહૂક્સ સક્રિય કરો',
     enabling: 'સક્રિય કરી રહ્યાં છે...',
     enableRow: 'સક્રિય કરો',
@@ -1099,7 +1134,7 @@ export const gu = defineLocale({
     deleteFailed: (name: string) => `"${name}" કાઢવામાં નિષ્ફળ`,
     toggleFailed: (name: string) => `"${name}" અપડેટ કરવામાં નિષ્ફળ`,
     restartFailed: (detail: string) => `ગેટવે ફરી શરૂ કરવામાં નિષ્ફળ${detail}`,
-    createFailed: (detail: string) => `બનાવવામાં નિષ્ફળ: ${detail}`,
+    createFailed: (detail: string) => `બનાવવામાં નિષ્ફળ: ${detail}`
   },
   profiles: {
     close: 'પ્રોફાઇલ બંધ',
@@ -1177,7 +1212,7 @@ export const gu = defineLocale({
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
     soulPlaceholder: mode => `આ પ્રોફાઇલ માટેનો સિસ્ટમ પ્રોમ્પ્ટ / વ્યક્તિત્વ.
 ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છોડો.`,
-    invalidName: hint => `અમાન્ય નામ. ${hint}`,
+    invalidName: hint => `અમાન્ય નામ. ${hint}`
   },
   shell: {
     modelMenu: {
@@ -1185,7 +1220,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       noModels: 'કોઈ મોડલ મળ્યા નથી',
       editModels: 'મોડલ સંપાદિત કરો…',
       refreshModels: 'મોડલ રિફ્રેશ કરો',
-      fast: 'ઝડપી',
+      fast: 'ઝડપી'
     },
     modelOptions: {
       noOptions: 'આ મોડલ માટે કોઈ વિકલ્પો નથી',
@@ -1201,7 +1236,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       max: 'મહત્તમ',
       ultra: 'અલ્ટ્રા',
       updateFailed: 'મોડલ વિકલ્પ અપડેટ નિષ્ફળ',
-      fastFailed: 'ઝડપી મોડ અપડેટ નિષ્ફળ',
+      fastFailed: 'ઝડપી મોડ અપડેટ નિષ્ફળ'
     },
     gatewayMenu: {
       gateway: 'ગેટવે',
@@ -1216,7 +1251,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       recentActivity: 'તાજેતરની પ્રવૃત્તિ',
       viewAllLogs: 'બધા લોગ જુઓ →',
       messagingPlatforms: 'મેસેજિંગ પ્લેટફોર્મ્સ',
-      connection: label => `કનેક્શન: ${label}`,
+      connection: label => `કનેક્શન: ${label}`
     },
     approvalMode: {
       title: 'મંજૂરી મોડ',
@@ -1226,7 +1261,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       smartDescription: 'ક્રિયાઓ આપમેળે મૂલ્યાંકન કરો અને જરૂર પડે ત્યારે પૂછો',
       off: 'બંધ',
       offDescription: 'મંજૂરી વિનાના પ્રોમ્પ્ટ્સ સાથે ચલાવો',
-      ariaLabel: mode => `મંજૂરી મોડ: ${mode}`,
+      ariaLabel: mode => `મંજૂરી મોડ: ${mode}`
     },
     statusbar: {
       unknown: 'અજ્ઞાત',
@@ -1282,18 +1317,19 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
           skills: 'કૌશલ્યો',
           subagent_definitions: 'સબએજન્ટ વ્યાખ્યાઓ',
           system_prompt: 'સિસ્ટમ પ્રોમ્પ્ટ',
-          tool_definitions: 'સાધન વ્યાખ્યાઓ',
+          tool_definitions: 'સાધન વ્યાખ્યાઓ'
         },
         empty: 'હજી કોઈ સંદર્ભ ડેટા નથી',
         loading: 'વિભાજન લોડ થઈ રહ્યું છે…',
         percentFull: percent => `${percent}% ભરેલું`,
         title: 'સંદર્ભ વપરાશ',
-        tokenSummary: (used, max) => `${used} / ${max} ટોકન્સ`,
+        tokenSummary: (used, max) => `${used} / ${max} ટોકન્સ`
       },
       openContextUsage: 'સંદર્ભ વપરાશ વિભાજન ખોલો',
       session: 'સત્ર',
       runtimeSessionElapsed: 'રનટાઇમ સત્ર વીત્યું',
-      yoloOn: 'YOLO ચાલુ — જોખમી આદેશો આપમેળે મંજૂર થઈ રહ્યા છે. બંધ કરવા ક્લિક કરો. શિફ્ટ+ક્લિક તેને વૈશ્વિક રીતે ટૉગલ કરે છે.',
+      yoloOn:
+        'YOLO ચાલુ — જોખમી આદેશો આપમેળે મંજૂર થઈ રહ્યા છે. બંધ કરવા ક્લિક કરો. શિફ્ટ+ક્લિક તેને વૈશ્વિક રીતે ટૉગલ કરે છે.',
       yoloOff: 'YOLO બંધ — જોખમી આદેશો આપમેળે મંજૂર કરવા ક્લિક કરો. શિફ્ટ+ક્લિક તેને વૈશ્વિક રીતે ટૉગલ કરે છે.',
       modelNone: 'કોઈ નહીં',
       noModel: 'કોઈ મોડેલ નથી',
@@ -1301,11 +1337,11 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       openModelPicker: 'મોડેલ પસંદગી ખોલો',
       modelPinned: 'તમે પિન કર્યું છે; નવી ચેટ્સ સેટિંગ્સના ડિફોલ્ટને બદલે આનો ઉપયોગ કરશે',
       modelTitle: (provider, model) => `મોડેલ · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     windowControls: 'વિન્ડો કંટ્રોલ્સ',
     paneControls: 'પેન કંટ્રોલ્સ',
-    appControls: 'એપ કંટ્રોલ્સ',
+    appControls: 'એપ કંટ્રોલ્સ'
   },
   desktop: {
     branchNoText: 'આ સંદેશમાં શાખા માટે લખાણ નથી.',
@@ -1341,7 +1377,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       timedOut: 'ગેટવે માટે રાહ જોતી વખતે સમય સમાપ્ત. `openamer gateway` ચાલી રહ્યું છે?',
       success: platform => `Handed off to ${platform}. Resume here anytime.`,
       systemNote: platform => `↻ Handed off to ${platform} — resume here anytime.`,
-      failed: error => `Handoff failed: ${error}`,
+      failed: error => `Handoff failed: ${error}`
     },
     resumeRetry: 'ફરી પ્રયાસ કરો',
     nothingToBranch: 'બ્રાન્ચ કરવા માટે કંઈ નથી',
@@ -1362,7 +1398,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} for this session`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Could not toggle YOLO',
-    profileStatus: current => `Profile: ${current}. Use /profile <name> or the "New session" picker to start a chat in another profile.`,
+    profileStatus: current =>
+      `Profile: ${current}. Use /profile <name> or the "New session" picker to start a chat in another profile.`,
     unknownProfile: 'Unknown profile',
     noProfileNamed: (target, available) => `No profile named "${target}". Available: ${available}`,
     newChatsProfile: name => `New chats will use profile ${name}.`,
@@ -1373,32 +1410,33 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     editFailed: 'Edit failed',
     resumeFailed: 'Resume failed',
     resumeStrandedTitle: "Couldn't load this session",
-    resumeStrandedBody: 'The connection to this session failed and automatic retries gave up. Check that the gateway is running, then try again.',
-    branchTitle: n => `Draft: Branch #${n}`,
+    resumeStrandedBody:
+      'The connection to this session failed and automatic retries gave up. Check that the gateway is running, then try again.',
+    branchTitle: n => `Draft: Branch #${n}`
   },
   errors: {
     genericFailure: 'કંઈક ખોટું થયું',
     boundaryTitle: 'ઇન્ટરફેસમાં કંઈક તૂટી ગયું',
     boundaryDesc: 'વ્યૂમાં અનપેક્ષિત ભૂલ આવી. તમારી ચેટ્સ અને સેટિંગ્સ સુરક્ષિત છે.',
     reloadWindow: 'વિન્ડો ફરી લોડ કરો',
-    openLogs: 'લોગ્સ ખોલો',
+    openLogs: 'લોગ્સ ખોલો'
   },
   ui: {
     search: {
-      clear: 'શોધ સાફ કરો',
+      clear: 'શોધ સાફ કરો'
     },
     pagination: {
       label: 'પેજિનેશન',
       previous: 'પાછળ',
       previousAria: 'પાછલા પૃષ્ઠ પર જાઓ',
       next: 'આગળ',
-      nextAria: 'આગલા પૃષ્ઠ પર જાઓ',
+      nextAria: 'આગલા પૃષ્ઠ પર જાઓ'
     },
     sidebar: {
       title: 'સાઇડબાર',
       description: 'મોબાઇલ સાઇડબાર બતાવે છે.',
-      toggle: 'સાઇડબાર ટોગલ કરો',
-    },
+      toggle: 'સાઇડબાર ટોગલ કરો'
+    }
   },
   skills: {
     hub: {
@@ -1413,7 +1451,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       trust: {
         builtin: 'બિલ્ટ-ઇન',
         trusted: 'વિશ્વસ્ત',
-        community: 'સમુદાય',
+        community: 'સમુદાય'
       },
       verdictSafe: 'સુરક્ષિત',
       verdictCaution: 'સાવધાન',
@@ -1435,7 +1473,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       connectingHubs: 'કૌશલ્ય હબ્સ સાથે કનેક્ટ થઈ રહ્યું છે...',
       connectedHubs: 'કનેક્ટેડ હબ્સ:',
       featured: 'ફીચર્ડ કૌશલ્યો',
-      landingHint: 'સત્તાવાર ઇન્ડેક્સ, GitHub અને સમુદાય સ્રોતોમાંથી ઇન્સ્ટોલ કરી શકાય તેવા કૌશલ્યો બ્રાઉઝ કરવા માટે હબ શોધો.',
+      landingHint:
+        'સત્તાવાર ઇન્ડેક્સ, GitHub અને સમુદાય સ્રોતોમાંથી ઇન્સ્ટોલ કરી શકાય તેવા કૌશલ્યો બ્રાઉઝ કરવા માટે હબ શોધો.',
       noResults: 'હબમાં કોઈ મેળ ખાતું કૌશલ્ય મળ્યું નથી.',
       installed: 'ઇન્સ્ટોલ થયેલ',
       install: 'ઇન્સ્ટોલ કરો',
@@ -1446,7 +1485,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       timedOut: sources => `સમયમર્યાદા પૂરી થઈ: ${sources}`,
       findings: count => `${count} તારણ${count === 1 ? '' : 's'}`,
       installStarted: name => `${name} ઇન્સ્ટોલ થઈ રહ્યું છે...`,
-      uninstallStarted: name => `${name} અનઇન્સ્ટોલ થઈ રહ્યું છે...`,
+      uninstallStarted: name => `${name} અનઇન્સ્ટોલ થઈ રહ્યું છે...`
     },
     tabSkills: 'કૌશલ્યો',
     tabToolsets: 'સાધનો',
@@ -1464,7 +1503,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     noDescription: 'કોઈ વર્ણન નથી.',
     configured: 'રૂપરેખાંકિત',
     needsKeys: 'કીની જરૂર છે',
-    visionModelHint: 'વિઝન તમારા સહાયક મોડલ રૂપરેખાંકનનો ઉપયોગ કરે છે — ઇમેજ-સક્ષમ મોડલ ત્યાં પસંદ થાય છે, અહીં પ્રતિ-પ્રદાતા નહીં.',
+    visionModelHint:
+      'વિઝન તમારા સહાયક મોડલ રૂપરેખાંકનનો ઉપયોગ કરે છે — ઇમેજ-સક્ષમ મોડલ ત્યાં પસંદ થાય છે, અહીં પ્રતિ-પ્રદાતા નહીં.',
     visionModelLink: 'સેટિંગ્સ → મોડલ્સમાં વિઝન મોડલ પસંદ કરો',
     skillsLoadFailed: 'કૌશલ્યો લોડ કરવામાં નિષ્ફળ',
     toolsetsRefreshFailed: 'ટૂલસેટ્સ રિફ્રેશ કરવામાં નિષ્ફળ',
@@ -1482,7 +1522,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     provenance: {
       agent: 'શીખેલું',
       bundled: 'બિલ્ટ-ઇન',
-      hub: 'હબ',
+      hub: 'હબ'
     },
     changesApplyNewSessions: 'ફેરફારો નવા સત્રો પર લાગુ થશે.',
     skillUpdated: 'કૌશલ્ય અપડેટ થયું',
@@ -1506,7 +1546,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     searchPlugins: 'પ્લગઇન્સ શોધો...',
     pluginsCount: n => `${n} પ્લગિન્સ`,
     pluginsEmptyTitle: 'કોઈ પ્લગઇન્સ મળ્યા નથી',
-    pluginsEmptyDesc: 'ઉપરના Git રિપોઝિટરીમાંથી એક ઇન્સ્ટોલ કરો — એજન્ટ પ્લગઇન્સ સક્રિય ન થાય ત્યાં સુધી નિષ્ક્રિય રહે છે.',
+    pluginsEmptyDesc:
+      'ઉપરના Git રિપોઝિટરીમાંથી એક ઇન્સ્ટોલ કરો — એજન્ટ પ્લગઇન્સ સક્રિય ન થાય ત્યાં સુધી નિષ્ક્રિય રહે છે.',
     pluginsNoMatch: 'આ શોધ સાથે કોઈ પ્લગઇન મેળ ખાતું નથી',
     pluginsLoadFailed: 'પ્લગઇન્સ લોડ કરી શક્યા નથી',
     pluginsInstall: 'ઇન્સ્ટોલ કરો',
@@ -1520,9 +1561,10 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     pluginsSearchFailed: 'GitHub શોધ નિષ્ફળ થઈ',
     pluginsDiscoverAction: query => `GitHub પર "${query}" શોધો`,
     pluginsDiscoverResults: (n, query) => `${n} રિપોઝિટરીઓ openamer-plugin ટેગ કરેલી "${query}" માટે`,
-    pluginsDiscoverEmpty: query => `GitHub પર "${query}" માટે કંઈ નથી — શોધ માત્ર openamer-plugin વિષય ધરાવતા રિપોઝિટરી શોધે છે, અને અનઑથન્ટિકેટેડ GitHub શોધ દર મર્યાદિત છે. તેના બદલે ઉપર ચોક્કસ owner/repo ઇન્સ્ટોલ કરો.`,
+    pluginsDiscoverEmpty: query =>
+      `GitHub પર "${query}" માટે કંઈ નથી — શોધ માત્ર openamer-plugin વિષય ધરાવતા રિપોઝિટરી શોધે છે, અને અનઑથન્ટિકેટેડ GitHub શોધ દર મર્યાદિત છે. તેના બદલે ઉપર ચોક્કસ owner/repo ઇન્સ્ટોલ કરો.`,
     pluginsStatusInactive: 'અક્રિય',
-    pluginsToggleFailed: 'પ્લગઇન સ્થિતિ બદલી શક્યા નથી',
+    pluginsToggleFailed: 'પ્લગઇન સ્થિતિ બદલી શક્યા નથી'
   },
   messaging: {
     search: 'મેસેજિંગ શોધો...',
@@ -1537,7 +1579,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       not_configured: 'સેટઅપ જરૂરી',
       pending_restart: 'રીસ્ટાર્ટ જરૂરી',
       retrying: 'ફરી પ્રયાસ કરી રહ્યું છે',
-      startup_failed: 'શરૂઆત નિષ્ફળ',
+      startup_failed: 'શરૂઆત નિષ્ફળ'
     },
     unknown: 'અજ્ઞાત',
     hintPendingRestart: 'આ ફેરફાર લાગુ કરવા માટે સ્ટેટસ બારમાંથી ગેટવે રીસ્ટાર્ટ કરો.',
@@ -1548,126 +1590,126 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     getCredentials: 'તમારા ઓળખપત્રો મેળવો',
     fieldCopy: {
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'QQ હોમ ચેનલ નામ',
+        label: 'QQ હોમ ચેનલ નામ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Slack બોટ ટોકન',
         help: 'તમારી Slack એપ ઇન્સ્ટોલ કર્યા પછી OAuth & Permissions માંથી બોટ ટોકન વાપરો.',
-        placeholder: 'Slack બોટ ટોકન પેસ્ટ કરો',
+        placeholder: 'Slack બોટ ટોકન પેસ્ટ કરો'
       },
       SLACK_APP_TOKEN: {
         label: 'Slack એપ ટોકન',
         help: 'Socket Mode માટે જરૂરી એપ-લેવલ ટોકન વાપરો.',
-        placeholder: 'Slack એપ ટોકન પેસ્ટ કરો',
+        placeholder: 'Slack એપ ટોકન પેસ્ટ કરો'
       },
       SLACK_ALLOWED_USERS: {
         label: 'માન્ય Slack વપરાશકર્તા ID',
-        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ Slack વપરાશકર્તા ID.',
+        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ Slack વપરાશકર્તા ID.'
       },
       MATTERMOST_URL: {
         label: 'સર્વર URL',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'બોટ ટોકન',
+        label: 'બોટ ટોકન'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'માન્ય વપરાશકર્તા ID',
-        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ Mattermost વપરાશકર્તા ID.',
+        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ Mattermost વપરાશકર્તા ID.'
       },
       MATRIX_HOMESERVER: {
         label: 'હોમસર્વર URL',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'એક્સેસ ટોકન',
+        label: 'એક્સેસ ટોકન'
       },
       MATRIX_USER_ID: {
         label: 'બોટ વપરાશકર્તા ID',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'માન્ય Matrix વપરાશકર્તા ID',
-        help: 'ભલામણ કરેલ. @user:server ફોર્મેટમાં અલ્પવિરામથી અલગ કરેલ વપરાશકર્તા ID.',
+        help: 'ભલામણ કરેલ. @user:server ફોર્મેટમાં અલ્પવિરામથી અલગ કરેલ વપરાશકર્તા ID.'
       },
       SIGNAL_HTTP_URL: {
         label: 'Signal બ્રિજ URL',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'ચાલી રહેલ signal-cli REST બ્રિજનું URL.',
+        help: 'ચાલી રહેલ signal-cli REST બ્રિજનું URL.'
       },
       SIGNAL_ACCOUNT: {
         label: 'ફોન નંબર',
-        help: 'તમારા signal-cli બ્રિજ સાથે નોંધાયેલ નંબર.',
+        help: 'તમારા signal-cli બ્રિજ સાથે નોંધાયેલ નંબર.'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'માન્ય Signal વપરાશકર્તા',
-        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ Signal ઓળખકર્તા.',
+        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ Signal ઓળખકર્તા.'
       },
       WHATSAPP_ENABLED: {
         label: 'WhatsApp બ્રિજ સક્ષમ કરો',
-        help: 'નીચેના ટોગલ દ્વારા આપમેળે સેટ થાય છે. જ્યાં સુધી તમને જરૂર હોવાની ખાતરી ન હોય ત્યાં સુધી તેને બદલશો નહીં.',
+        help: 'નીચેના ટોગલ દ્વારા આપમેળે સેટ થાય છે. જ્યાં સુધી તમને જરૂર હોવાની ખાતરી ન હોય ત્યાં સુધી તેને બદલશો નહીં.'
       },
       WHATSAPP_MODE: {
-        label: 'બ્રિજ મોડ',
+        label: 'બ્રિજ મોડ'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'માન્ય WhatsApp વપરાશકર્તા',
-        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ ફોન નંબર અથવા WhatsApp ID.',
+        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ ફોન નંબર અથવા WhatsApp ID.'
       },
       TELEGRAM_BOT_TOKEN: {
         label: 'બોટ ટોકન',
         help: '@BotFather સાથે બોટ બનાવો, પછી તે આપે તે ટોકન પેસ્ટ કરો.',
-        placeholder: 'Telegram બોટ ટોકન પેસ્ટ કરો',
+        placeholder: 'Telegram બોટ ટોકન પેસ્ટ કરો'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'અનુમતિપ્રાપ્ત Telegram વપરાશકર્તા ID',
-        help: 'ભલામણ કરેલ. @userinfobot તરફથી અલ્પવિરામથી અલગ કરેલ સંખ્યાત્મક ID. આ વિના, કોઈપણ તમારા બોટને DM કરી શકે છે.',
+        help: 'ભલામણ કરેલ. @userinfobot તરફથી અલ્પવિરામથી અલગ કરેલ સંખ્યાત્મક ID. આ વિના, કોઈપણ તમારા બોટને DM કરી શકે છે.'
       },
       TELEGRAM_PROXY: {
         label: 'પ્રોક્સી URL',
-        help: 'ફક્ત એવા નેટવર્ક પર જરૂરી જ્યાં Telegram બ્લોક હોય.',
+        help: 'ફક્ત એવા નેટવર્ક પર જરૂરી જ્યાં Telegram બ્લોક હોય.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'બોટ ટોકન',
-        help: 'Discord Developer Portalમાં એપ્લિકેશન બનાવો, બોટ ઉમેરો, પછી તેનું ટોકન પેસ્ટ કરો.',
+        help: 'Discord Developer Portalમાં એપ્લિકેશન બનાવો, બોટ ઉમેરો, પછી તેનું ટોકન પેસ્ટ કરો.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'અનુમતિપ્રાપ્ત Discord વપરાશકર્તા ID',
-        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ Discord વપરાશકર્તા ID.',
+        help: 'ભલામણ કરેલ. અલ્પવિરામથી અલગ કરેલ Discord વપરાશકર્તા ID.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'જવાબ શૈલી',
-        help: 'first, all, અથવા off.',
+        help: 'first, all, અથવા off.'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'બધા Discord વપરાશકર્તાઓને અનુમતિ આપો',
-        help: 'ફક્ત વિકાસ માટે. જ્યારે true હોય, ત્યારે કોઈપણ અનુમતિસૂચિ વિના બોટને DM કરી શકે છે.',
+        help: 'ફક્ત વિકાસ માટે. જ્યારે true હોય, ત્યારે કોઈપણ અનુમતિસૂચિ વિના બોટને DM કરી શકે છે.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'હોમ ચેનલ ID',
-        help: 'ચેનલ જ્યાં બોટ પ્રોએક્ટિવ સંદેશા મોકલે છે (cron આઉટપુટ, રિમાઇન્ડર્સ).',
+        help: 'ચેનલ જ્યાં બોટ પ્રોએક્ટિવ સંદેશા મોકલે છે (cron આઉટપુટ, રિમાઇન્ડર્સ).'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'હોમ ચેનલ નામ',
-        help: 'લોગ્સ અને સ્ટેટસ આઉટપુટમાં હોમ ચેનલ માટે દર્શાવવાનું નામ.',
+        help: 'લોગ્સ અને સ્ટેટસ આઉટપુટમાં હોમ ચેનલ માટે દર્શાવવાનું નામ.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'બધા iMessage વપરાશકર્તાઓને અનુમતિ આપો',
-        help: 'જ્યારે true હોય, ત્યારે BlueBubbles અનુમતિસૂચિ છોડો.',
+        help: 'જ્યારે true હોય, ત્યારે BlueBubbles અનુમતિસૂચિ છોડો.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'બધા Mattermost વપરાશકર્તાઓને અનુમતિ આપો',
+        label: 'બધા Mattermost વપરાશકર્તાઓને અનુમતિ આપો'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'હોમ ચેનલ',
+        label: 'હોમ ચેનલ'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'બધા QQ વપરાશકર્તાઓને અનુમતિ આપો',
+        label: 'બધા QQ વપરાશકર્તાઓને અનુમતિ આપો'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'QQ હોમ ચેનલ',
-        help: 'cron ડિલિવરી માટે ડિફોલ્ટ ચેનલ અથવા જૂથ.',
-      },
+        help: 'cron ડિલિવરી માટે ડિફોલ્ટ ચેનલ અથવા જૂથ.'
+      }
     },
     openSetupGuide: 'સેટઅપ માર્ગદર્શિકા ખોલો',
     required: 'જરૂરી',
@@ -1695,8 +1737,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     failedUpdate: name => `${name} અપડેટ કરવામાં નિષ્ફળ`,
     failedSave: name => `${name} સાચવવામાં નિષ્ફળ`,
     failedClear: key => `${key} સાફ કરવામાં નિષ્ફળ`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   cron: {
     states: {
@@ -1706,14 +1747,14 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       error: 'ભૂલ',
       completed: 'પૂર્ણ',
       enabled: 'સક્ષમ',
-      scheduled: 'શેડ્યૂલ કરેલ',
+      scheduled: 'શેડ્યૂલ કરેલ'
     },
     deliveryLabels: {
       local: 'આ ડેસ્કટોપ',
       email: 'ઈમેલ',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'દૈનિક',
@@ -1722,7 +1763,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       monthly: 'માસિક',
       hourly: 'કલાકદીઠ',
       'every-15-minutes': 'દર 15 મિનિટે',
-      custom: 'કસ્ટમ',
+      custom: 'કસ્ટમ'
     },
     scheduleHints: {
       daily: 'દરરોજ સવારે 9:00 વાગ્યે',
@@ -1731,7 +1772,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       monthly: 'દર મહિનાના પહેલા દિવસે સવારે 9:00 વાગ્યે',
       hourly: 'દર કલાકની શરૂઆતમાં',
       'every-15-minutes': 'દર 15 મિનિટે',
-      custom: 'Cron સિન્ટેક્સ અથવા સામાન્ય ભાષા',
+      custom: 'Cron સિન્ટેક્સ અથવા સામાન્ય ભાષા'
     },
     days: {
       '0': 'રવિવાર',
@@ -1741,11 +1782,12 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       '4': 'ગુરુવાર',
       '5': 'શુક્રવાર',
       '6': 'શનિવાર',
-      '7': 'રવિવાર',
+      '7': 'રવિવાર'
     },
     topOfHour: 'દર કલાકની શરૂઆતમાં',
     newCron: 'નવું Cron',
-    emptyDescNew: 'Cron અભિવ્યક્તિ પર પ્રોમ્પ્ટ ચલાવવાનું શેડ્યૂલ કરો. OpenAmer તેને ચલાવીને પરિણામો તમે પસંદ કરેલા ગંતવ્ય પર પહોંચાડશે.',
+    emptyDescNew:
+      'Cron અભિવ્યક્તિ પર પ્રોમ્પ્ટ ચલાવવાનું શેડ્યૂલ કરો. OpenAmer તેને ચલાવીને પરિણામો તમે પસંદ કરેલા ગંતવ્ય પર પહોંચાડશે.',
     emptyDescSearch: 'વધુ વ્યાપક શોધ ક્વેરી અજમાવો.',
     emptyTitleNew: 'હજી કોઈ નિર્ધારિત જોબ નથી',
     emptyTitleSearch: 'કોઈ મેળ નથી',
@@ -1770,7 +1812,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     createAction: 'ક્રોન બનાવો',
     tabs: {
       jobs: 'જોબ્સ',
-      blueprints: 'બ્લુપ્રિન્ટ્સ',
+      blueprints: 'બ્લુપ્રિન્ટ્સ'
     },
     blueprints: {
       tab: 'બ્લુપ્રિન્ટ્સ',
@@ -1784,7 +1826,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       loading: 'બ્લુપ્રિન્ટ્સ લોડ થઈ રહ્યા છે...',
       failedLoad: 'બ્લુપ્રિન્ટ્સ લોડ કરવામાં નિષ્ફળ',
       emptyTitle: 'કોઈ બ્લુપ્રિન્ટ્સ ઉપલબ્ધ નથી',
-      emptyDesc: 'આ બેકએન્ડ પર કોઈ ઓટોમેશન બ્લુપ્રિન્ટ્સ ઉપલબ્ધ નથી.',
+      emptyDesc: 'આ બેકએન્ડ પર કોઈ ઓટોમેશન બ્લુપ્રિન્ટ્સ ઉપલબ્ધ નથી.'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `દિવસ ${value}`,
@@ -1824,13 +1866,14 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     editTitle: 'ક્રોન જોબ સંપાદિત કરો',
     createTitle: 'નવી ક્રોન જોબ',
     editDesc: 'શેડ્યૂલ, પ્રોમ્પ્ટ, અથવા ડિલિવરી લક્ષ્ય અપડેટ કરો. ફેરફારો આગામી ચલાવમાં લાગુ થશે.',
-    createDesc: 'પ્રોમ્પ્ટને આપમેળે ચલાવવા માટે શેડ્યૂલ કરો. ક્રોન સિન્ટેક્સ અથવા "દર 15 મિનિટે" જેવી કુદરતી વાક્યનો ઉપયોગ કરો.',
+    createDesc:
+      'પ્રોમ્પ્ટને આપમેળે ચલાવવા માટે શેડ્યૂલ કરો. ક્રોન સિન્ટેક્સ અથવા "દર 15 મિનિટે" જેવી કુદરતી વાક્યનો ઉપયોગ કરો.',
     nameLabel: 'નામ',
     namePlaceholder: 'સવારનું બ્રીફિંગ',
     promptLabel: 'પ્રોમ્પ્ટ',
     promptPlaceholder: 'મારા અણવાંચેલા Slack થ્રેડ્સનું સારાંશ આપો અને મને ટોચના 5 ઇમેઇલ કરો...',
     frequencyLabel: 'આવર્તન',
-    deliverLabel: 'ડિલિવર કરો',
+    deliverLabel: 'ડિલિવર કરો'
   },
   composer: {
     images: 'છબીઓ…',
@@ -1846,18 +1889,18 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       codeReview: {
         label: 'કોડ સમીક્ષા',
         description: 'રીગ્રેશન્સ, છૂટી ગયેલા એજ કેસેસ અને ખૂટતી ટેસ્ટ માટે વર્તમાન ફેરફારનું ઓડિટ કરો.',
-        text: 'કૃપા કરીને બગ્સ, રીગ્રેશન્સ અને ખૂટતી ટેસ્ટ માટે આની સમીક્ષા કરો.',
+        text: 'કૃપા કરીને બગ્સ, રીગ્રેશન્સ અને ખૂટતી ટેસ્ટ માટે આની સમીક્ષા કરો.'
       },
       implementationPlan: {
         label: 'અમલીકરણ યોજના',
         description: 'ડિફ ફોકસ્ડ રહે તે માટે કોડને સ્પર્શ કરતા પહેલાં અભિગમની રૂપરેખા આપો.',
-        text: 'કૃપા કરીને કોડ બદલતા પહેલાં સંક્ષિપ્ત અમલીકરણ યોજના બનાવો.',
+        text: 'કૃપા કરીને કોડ બદલતા પહેલાં સંક્ષિપ્ત અમલીકરણ યોજના બનાવો.'
       },
       explainThis: {
         label: 'આ સમજાવો',
         description: 'પસંદ કરેલા કોડ કેવી રીતે કાર્ય કરે છે તે સમજાવો અને મુખ્ય ફાઇલોની લિંક આપો.',
-        text: 'કૃપા કરીને આ કેવી રીતે કાર્ય કરે છે તે સમજાવો અને મુખ્ય ફાઇલો બતાવો.',
-      },
+        text: 'કૃપા કરીને આ કેવી રીતે કાર્ય કરે છે તે સમજાવો અને મુખ્ય ફાઇલો બતાવો.'
+      }
     },
     commandDescs: {
       '/help': 'કમાન્ડ + હોટકીની સંપૂર્ણ સૂચિ',
@@ -1865,7 +1908,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       '/resume': 'અગાઉનું સેશન ફરી ચાલુ કરો',
       '/details': 'ટ્રાન્સક્રિપ્ટ વિગત સ્તર નિયંત્રિત કરો',
       '/copy': 'પસંદગી અથવા છેલ્લો સહાયક સંદેશ કૉપી કરો',
-      '/quit': 'openamer માંથી બહાર નીકળો',
+      '/quit': 'openamer માંથી બહાર નીકળો'
     },
     hotkeyDescs: {
       'composer.mention': 'ફાઇલો, ફોલ્ડર્સ, URLs, git નો સંદર્ભ લો',
@@ -1875,7 +1918,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       'composer.sendQueued': 'આગળનો કતારબદ્ધ ટર્ન મોકલો',
       'keybinds.openPanel': 'બધા કીબોર્ડ શોર્ટકટ્સ',
       'composer.cancel': 'પોપઓવર બંધ કરો · રન રદ કરો',
-      'composer.history': 'પોપઓવર / ઇતિહાસ ચક્ર કરો',
+      'composer.history': 'પોપઓવર / ઇતિહાસ ચક્ર કરો'
     },
     attachUrlTitle: 'URL જોડો',
     attachUrlDesc: 'OpenAmer પૃષ્ઠ લાવશે અને આ ટર્ન માટે તેને સંદર્ભ તરીકે સામેલ કરશે.',
@@ -1911,20 +1954,20 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     newSessionPlaceholders: [
       'અમે શું બનાવી રહ્યા છીએ?',
       'OpenAmer ને કાર્ય આપો',
-      "તમારા મનમાં શું છે?",
+      'તમારા મનમાં શું છે?',
       'તમને શું જોઈએ તે વર્ણવો',
       'અમે શું હલ કરવું જોઈએ?',
       'કોઈપણ પૂછો',
-      'લક્ષ્ય સાથે શરૂ કરો',
+      'લક્ષ્ય સાથે શરૂ કરો'
     ],
     followUpPlaceholders: [
       'ફોલો-અપ મોકલો',
       'વધુ સંદર્ભ ઉમેરો',
       'વિનંતી સુધારો',
-      "પછી શું?",
+      'પછી શું?',
       'તે ચાલુ રાખો',
       'તેને વધુ આગળ ધપાવો',
-      'સુધારો અથવા ચાલુ રાખો',
+      'સુધારો અથવા ચાલુ રાખો'
     ],
     startVoice: 'વોઇસ સંવાદ શરૂ કરો',
     queueMessage: 'સંદેશ કતારમાં મૂકો',
@@ -1963,7 +2006,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     attachLabel: 'જોડો',
     files: 'ફાઇલો…',
     folder: 'ફોલ્ડર…',
-    url: 'URL…',
+    url: 'URL…'
   },
   statusStack: {
     agents: 'એજન્ટ્સ',
@@ -1986,8 +2029,10 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       viewAsList: 'સૂચિ તરીકે જુઓ',
       revert: 'પાછું ફેરવો',
       revertAll: 'બધું પાછું ફેરવો',
-      revertConfirm: 'આ ફાઇલના ફેરફારો કાઢી નાખો અને તેને કમિટ કરેલી સ્થિતિમાં પુનઃસ્થાપિત કરો? આ પાછું ફેરવી શકાશે નહીં.',
-      revertAllConfirm: 'દરેક ફેરફાર કાઢી નાખો અને ફાઇલોને કમિટ કરેલી સ્થિતિમાં પુનઃસ્થાપિત કરો? આ પાછું ફેરવી શકાશે નહીં.',
+      revertConfirm:
+        'આ ફાઇલના ફેરફારો કાઢી નાખો અને તેને કમિટ કરેલી સ્થિતિમાં પુનઃસ્થાપિત કરો? આ પાછું ફેરવી શકાશે નહીં.',
+      revertAllConfirm:
+        'દરેક ફેરફાર કાઢી નાખો અને ફાઇલોને કમિટ કરેલી સ્થિતિમાં પુનઃસ્થાપિત કરો? આ પાછું ફેરવી શકાશે નહીં.',
       staged: 'સ્ટેજ કરેલું',
       noChanges: 'કોઈ ફેરફાર નથી',
       notRepo: 'git રિપોઝિટરી નથી',
@@ -2003,7 +2048,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       openPr: 'PR ખોલો',
       ghMissing: 'PR ખોલવા GitHub CLI (gh) ઇન્સ્ટોલ કરો અને સાઇન ઇન કરો',
       agentShip: 'OpenAmer ને PR ખોલવા કહો',
-      agentShipPrompt: 'વર્તમાન ફેરફારોની સમીક્ષા કરો, સ્પષ્ટ conventional-commit સંદેશ સાથે તેમને કમિટ કરો, બ્રાન્ચ પુશ કરો અને પુલ રિક્વેસ્ટ ખોલો.',
+      agentShipPrompt:
+        'વર્તમાન ફેરફારોની સમીક્ષા કરો, સ્પષ્ટ conventional-commit સંદેશ સાથે તેમને કમિટ કરો, બ્રાન્ચ પુશ કરો અને પુલ રિક્વેસ્ટ ખોલો.',
       newBranch: 'નવી બ્રાન્ચ',
       worktrees: 'વર્કટ્રીસ',
       changed: count => `${count} બદલાયું`,
@@ -2012,12 +2058,12 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       commitPlaceholder: 'સંદેશ (કમીટ કરવા માટે ⌘↵)',
       branchOffFrom: base => `${base} પરથી નવી બ્રાન્ચ`,
       switchTo: branch => `${branch} પર સ્વિચ કરો`,
-      switchFailed: branch => `${branch} પર સ્વિચ કરી શકાયું નથી`,
+      switchFailed: branch => `${branch} પર સ્વિચ કરી શકાયું નથી`
     },
     background: count => `${count} પૃષ્ઠભૂમિ`,
     subagents: count => `${count} સબએજન્ટ${count === 1 ? '' : 's'}`,
     todos: (done, total) => `કાર્યો ${done}/${total}`,
-    exit: code => `બહાર નીકળો ${code}`,
+    exit: code => `બહાર નીકળો ${code}`
   },
   updates: {
     stages: {
@@ -2032,7 +2078,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       done: 'અપડેટ પૂર્ણ',
       manual: 'તમારા ટર્મિનલમાંથી અપડેટ કરો',
       guiSkew: 'ડેસ્કટોપ એપ અપડેટ કરો',
-      error: 'અપડેટ થોભાવ્યું',
+      error: 'અપડેટ થોભાવ્યું'
     },
     checking: 'અપડેટ શોધી રહ્યું છે…',
     checkFailedTitle: 'અપડેટ તપાસી શકાયું નહીં',
@@ -2052,15 +2098,19 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     maybeLater: 'કદાચ પછી',
     moreChanges: count => `+ ${count} વધુ ફેરફાર ${count === 1 ? '' : 's'} સમાવેશ.`,
     manualTitle: 'તમારા ટર્મિનલમાંથી અપડેટ કરો',
-    manualBody: 'તમે કમાન્ડ લાઇન દ્વારા OpenAmer ઇન્સ્ટોલ કર્યું છે, તેથી અપડેટ્સ ત્યાં પણ ચાલશે. તમારા ટર્મિનલમાં આ પેસ્ટ કરો:',
+    manualBody:
+      'તમે કમાન્ડ લાઇન દ્વારા OpenAmer ઇન્સ્ટોલ કર્યું છે, તેથી અપડેટ્સ ત્યાં પણ ચાલશે. તમારા ટર્મિનલમાં આ પેસ્ટ કરો:',
     manualPickedUp: 'તમે જ્યારે આગલી વખતે OpenAmer લોન્ચ કરશો ત્યારે તે નવું વર્ઝન લઈ લેશે.',
     guiSkewTitle: 'ડેસ્કટોપ એપ અપડેટ કરો',
-    guiSkewBody: 'બેકએન્ડ અપડેટ કરવામાં આવ્યું હતું, પરંતુ આ ડેસ્કટોપ એપ પેકેજ બદલાયું નથી. તેને મેચ કરવા માટે OpenAmer ડેસ્કટોપ એપ (તમારું AppImage / .deb / .rpm) અપડેટ અથવા ફરીથી ઇન્સ્ટોલ કરો.',
+    guiSkewBody:
+      'બેકએન્ડ અપડેટ કરવામાં આવ્યું હતું, પરંતુ આ ડેસ્કટોપ એપ પેકેજ બદલાયું નથી. તેને મેચ કરવા માટે OpenAmer ડેસ્કટોપ એપ (તમારું AppImage / .deb / .rpm) અપડેટ અથવા ફરીથી ઇન્સ્ટોલ કરો.',
     copy: 'કોપી કરો',
     copied: 'કોપી કર્યું',
     done: 'પૂર્ણ',
-    applyingBody: 'OpenAmer અપડેટર તેની પોતાની વિન્ડોમાં કાર્ય કરશે અને પૂર્ણ થયા પછી આપમેળે OpenAmer ફરીથી ખોલશે. કૃપા કરીને અપડેટ થતી વખતે જાતે OpenAmer ફરીથી ન ખોલશો.',
-    applyingBodyBackend: 'રિમોટ બેકએન્ડ અપડેટ લાગુ કરી રહ્યું છે અને રીસ્ટાર્ટ થશે. જ્યારે તે પાછું આવશે ત્યારે OpenAmer આપમેળે ફરીથી કનેક્ટ થશે.',
+    applyingBody:
+      'OpenAmer અપડેટર તેની પોતાની વિન્ડોમાં કાર્ય કરશે અને પૂર્ણ થયા પછી આપમેળે OpenAmer ફરીથી ખોલશે. કૃપા કરીને અપડેટ થતી વખતે જાતે OpenAmer ફરીથી ન ખોલશો.',
+    applyingBodyBackend:
+      'રિમોટ બેકએન્ડ અપડેટ લાગુ કરી રહ્યું છે અને રીસ્ટાર્ટ થશે. જ્યારે તે પાછું આવશે ત્યારે OpenAmer આપમેળે ફરીથી કનેક્ટ થશે.',
     applyingClose: 'અપડેટ ચાલતી વખતે આ વિન્ડો બંધ થઈ જશે, પછી OpenAmer આપમેળે ફરીથી ખુલશે.',
     errorTitle: 'અપડેટ પૂર્ણ થયું નથી',
     errorBody: 'ચિંતા કરશો નહીં — કંઈપણ ખોયું નથી. તમે હવે ફરી પ્રયાસ કરી શકો છો.',
@@ -2071,12 +2121,13 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       restarting: 'અપડેટ લોડ કરવા માટે બેકએન્ડ રીસ્ટાર્ટ થઈ રહ્યું છે...',
       notAvailable: 'આ બેકએન્ડ માટે અપડેટ ઉપલબ્ધ નથી.',
       failed: 'બેકએન્ડ અપડેટ નિષ્ફળ ગયું.',
-      noReturn: 'બેકએન્ડ ઓનલાઇન પાછું આવ્યું નથી. અપડેટ પૂર્ણ થયું ન હોઈ શકે — બેકએન્ડ હોસ્ટ તપાસો.',
+      noReturn: 'બેકએન્ડ ઓનલાઇન પાછું આવ્યું નથી. અપડેટ પૂર્ણ થયું ન હોઈ શકે — બેકએન્ડ હોસ્ટ તપાસો.'
     },
     appErrors: {
-      updateLocked: 'અપડેટ રદ કરવામાં આવ્યું: બીજી OpenAmer વિન્ડો અથવા ટર્મિનલમાં ચાલતું openamer આ ઇન્સ્ટોલને ખુલ્લું રાખી રહ્યું છે. તેને બંધ કરો અને ફરી પ્રયાસ કરો.',
-      updateFailed: 'અપડેટ પૂર્ણ થયું નથી. ચિંતા કરશો નહીં — કંઈપણ ખોયું નથી. તમે હવે ફરી પ્રયાસ કરી શકો છો.',
-    },
+      updateLocked:
+        'અપડેટ રદ કરવામાં આવ્યું: બીજી OpenAmer વિન્ડો અથવા ટર્મિનલમાં ચાલતું openamer આ ઇન્સ્ટોલને ખુલ્લું રાખી રહ્યું છે. તેને બંધ કરો અને ફરી પ્રયાસ કરો.',
+      updateFailed: 'અપડેટ પૂર્ણ થયું નથી. ચિંતા કરશો નહીં — કંઈપણ ખોયું નથી. તમે હવે ફરી પ્રયાસ કરી શકો છો.'
+    }
   },
   assistant: {
     tool: {
@@ -2084,113 +2135,113 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
         clarify: {
           pending: 'પ્રશ્ન પૂછવો',
           pendingAction: 'પૂછવું',
-          done: 'Asked a question',
+          done: 'Asked a question'
         },
         cronjob: {
           done: 'ક્રોન જોબ',
           pending: 'ક્રોન જોબ શેડ્યુલ કરવી',
-          pendingAction: 'શેડ્યુલ કરવું',
+          pendingAction: 'શેડ્યુલ કરવું'
         },
         edit_file: {
           done: 'ફાઇલ સંપાદિત કરી',
           pending: 'ફાઇલ સંપાદિત કરવી',
-          pendingAction: 'સંપાદિત કરવું',
+          pendingAction: 'સંપાદિત કરવું'
         },
         execute_code: {
           done: 'કોડ ચલાવ્યો',
           pending: 'સ્ક્રિપ્ટિંગ',
-          pendingAction: 'સ્ક્રિપ્ટિંગ',
+          pendingAction: 'સ્ક્રિપ્ટિંગ'
         },
         image_generate: {
           done: 'ઇમેજ જનરેટ કરી',
           pending: 'ઇમેજ જનરેટ કરવી',
-          pendingAction: 'જનરેટ કરવું',
+          pendingAction: 'જનરેટ કરવું'
         },
         list_files: {
           done: 'ફાઇલોની યાદી બનાવી',
           pending: 'ફાઇલોની યાદી બનાવવી',
-          pendingAction: 'યાદી બનાવવી',
+          pendingAction: 'યાદી બનાવવી'
         },
         patch: {
           done: 'ફાઇલ પેચ કરી',
           pending: 'ફાઇલ પેચ કરવી',
-          pendingAction: 'પેચ કરવું',
+          pendingAction: 'પેચ કરવું'
         },
         read_file: {
           done: 'ફાઇલ વાંચી',
           pending: 'ફાઇલ વાંચવી',
-          pendingAction: 'વાંચવું',
+          pendingAction: 'વાંચવું'
         },
         search_files: {
           done: 'ફાઇલોમાં શોધ્યું',
           pending: 'ફાઇલોમાં શોધવું',
-          pendingAction: 'શોધવું',
+          pendingAction: 'શોધવું'
         },
         session_search_recall: {
           done: 'સેશન ઇતિહાસ શોધ્યો',
           pending: 'સેશન ઇતિહાસ શોધવો',
-          pendingAction: 'શોધવું',
+          pendingAction: 'શોધવું'
         },
         terminal: {
           done: 'કમાન્ડ ચલાવ્યો',
           pending: 'કમાન્ડ ચલાવવો',
-          pendingAction: 'ચલાવવું',
+          pendingAction: 'ચલાવવું'
         },
         todo: {
           done: 'ટૂડો અપડેટ કર્યા',
           pending: 'ટૂડો અપડેટ કરવા',
-          pendingAction: 'અપડેટ કરવું',
+          pendingAction: 'અપડેટ કરવું'
         },
         vision_analyze: {
           done: 'ઇમેજનું વિશ્લેષણ કર્યું',
           pending: 'ઇમેજનું વિશ્લેષણ કરવું',
-          pendingAction: 'વિશ્લેષણ કરવું',
+          pendingAction: 'વિશ્લેષણ કરવું'
         },
         web_extract: {
           done: 'વેબપેજ વાંચ્યું',
           pending: 'વેબપેજ વાંચવું',
-          pendingAction: 'Reading',
+          pendingAction: 'Reading'
         },
         browser_click: {
           done: 'Clicked page element',
           pending: 'Clicking page element',
-          pendingAction: 'Clicking',
+          pendingAction: 'Clicking'
         },
         browser_fill: {
           done: 'Filled form field',
           pending: 'Filling form field',
-          pendingAction: 'Filling',
+          pendingAction: 'Filling'
         },
         browser_navigate: {
           done: 'Opened page',
           pending: 'Opening page',
-          pendingAction: 'Opening',
+          pendingAction: 'Opening'
         },
         browser_snapshot: {
           done: 'Captured page snapshot',
           pending: 'Capturing page snapshot',
-          pendingAction: 'Capturing',
+          pendingAction: 'Capturing'
         },
         browser_take_screenshot: {
           done: 'Captured screenshot',
           pending: 'Capturing screenshot',
-          pendingAction: 'Capturing',
+          pendingAction: 'Capturing'
         },
         browser_type: {
           done: 'Typed on page',
           pending: 'Typing on page',
-          pendingAction: 'Typing',
+          pendingAction: 'Typing'
         },
         web_search: {
           done: 'Searched web',
           pending: 'Searching web',
-          pendingAction: 'Searching',
+          pendingAction: 'Searching'
         },
         write_file: {
           done: 'Edited file',
           pending: 'Editing file',
-          pendingAction: 'Editing',
-        },
+          pendingAction: 'Editing'
+        }
       },
       code: 'કોડ',
       copyCode: 'કોડ કૉપી કરો',
@@ -2225,11 +2276,11 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
         ran: 'Ran',
         running: 'Running',
         ranCode: 'Ran code',
-        runningCode: 'Scripting',
+        runningCode: 'Scripting'
       },
       prefixes: {
         browser: 'Browser',
-        web: 'Web',
+        web: 'Web'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2237,8 +2288,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Running ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Running ${action.toLowerCase()}`,
-      },
+        runningTool: action => `Running ${action.toLowerCase()}`
+      }
     },
     thread: {
       restorePrevious: 'અગાઉનું ચેકપોઇન્ટ પુનઃસ્થાપિત કરો',
@@ -2254,7 +2305,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       loadingSession: 'Loading session',
       showEarlier: 'Show earlier messages',
       loadingResponse: 'OpenAmer is loading a response',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       thinking: 'Thinking',
@@ -2272,7 +2324,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       editMessage: 'Edit message',
       expandMessage: 'Expand message',
       scrollToBottom: 'Scroll to bottom',
-      stop: 'Stop',
+      stop: 'Stop'
     },
     approval: {
       gatewayDisconnected: 'OpenAmer ગેટવે જોડાયેલો નથી',
@@ -2286,7 +2338,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       reject: 'નકારો',
       alwaysTitle: 'આ આદેશને હંમેશાં મંજૂરી આપવી?',
       alwaysAllow: 'હંમેશાં મંજૂરી આપો',
-      alwaysDescription: pattern => `This adds the “${pattern}” pattern to your permanent allowlist (~/.openamer/config.yaml). OpenAmer won’t ask again for commands like this — in this session or any future one.`,
+      alwaysDescription: pattern =>
+        `This adds the “${pattern}” pattern to your permanent allowlist (~/.openamer/config.yaml). OpenAmer won’t ask again for commands like this — in this session or any future one.`
     },
     clarify: {
       notReady: 'સ્પષ્ટતા વિનંતી હજી તૈયાર નથી',
@@ -2300,8 +2353,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       continueLabel: 'ચાલુ રાખો',
       lateAnswerTip: 'આ જવાબને ફોલો-અપ સંદેશ તરીકે ડ્રાફ્ટ કરો',
       lateAnswerHint: 'આ પ્રોમ્પ્ટ હવે પ્રતીક્ષા કરતો નથી. તેને ફોલો-અપ સંદેશ તરીકે ડ્રાફ્ટ કરવા વિકલ્પ પસંદ કરો.',
-      lateAnswer: (question, choice) => `Re: "${question}" — my answer: ${choice}`,
-    },
+      lateAnswer: (question, choice) => `Re: "${question}" — my answer: ${choice}`
+    }
   },
   common: {
     apply: 'લાગુ કરો',
@@ -2342,7 +2395,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     update: 'અપડેટ કરો',
     on: 'ચાલુ',
     off: 'બંધ',
-    tryHint: term => `“${term}” અજમાવો`,
+    tryHint: term => `“${term}” અજમાવો`
   },
   fileMenu: {
     revealFinder: 'Finder માં દેખાડો',
@@ -2357,7 +2410,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     renameLabel: 'નવું નામ',
     deleteBody: 'તેને ટ્રેશમાં ખસેડવામાં આવશે — તમે ત્યાંથી તેને પુનઃસ્થાપિત કરી શકો છો.',
     pathCopied: 'પાથ કૉપી થયો',
-    deleteTitle: name => `${name} ડિલીટ કરો?`,
+    deleteTitle: name => `${name} ડિલીટ કરો?`
   },
   boot: {
     ready: 'OpenAmer ડેસ્કટોપ તૈયાર છે',
@@ -2366,7 +2419,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       loadingSettings: 'OpenAmer સેટિંગ્સ લોડ થઈ રહી છે',
       loadingSessions: 'તાજેતરના સેશન્સ લોડ થઈ રહ્યા છે',
       startingDesktopConnection: 'ડેસ્કટોપ કનેક્શન શરૂ થઈ રહ્યું છે',
-      startingOpenAmerDesktop: 'OpenAmer ડેસ્કટોપ શરૂ થઈ રહ્યું છે…',
+      startingOpenAmerDesktop: 'OpenAmer ડેસ્કટોપ શરૂ થઈ રહ્યું છે…'
     },
     errors: {
       backgroundExited: 'OpenAmer બેકગ્રાઉન્ડ પ્રોસેસ બંધ થઈ ગઈ.',
@@ -2375,13 +2428,15 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       desktopBootFailed: 'ડેસ્કટોપ બૂટ નિષ્ફળ થયું',
       gatewayConnectionLost: 'ગેટવે સાથેનું કનેક્શન ગુમ થયું',
       gatewaySignInRequired: 'ગેટવેમાં સાઇન-ઇન જરૂરી છે',
-      ipcBridgeUnavailable: 'ડેસ્કટોપ IPC બ્રિજ ઉપલબ્ધ નથી.',
+      ipcBridgeUnavailable: 'ડેસ્કટોપ IPC બ્રિજ ઉપલબ્ધ નથી.'
     },
     failure: {
       title: 'OpenAmer શરૂ થઈ શક્યું નથી',
-      description: 'બેકગ્રાઉન્ડ ગેટવે શરૂ થયું નથી. નીચેનામાંથી કોઈ એક રિકવરી સ્ટેપ અજમાવો. અહીં કંઈ પણ તમારી ચેટ્સ કે સેટિંગ્સ કાઢી નાખતું નથી.',
+      description:
+        'બેકગ્રાઉન્ડ ગેટવે શરૂ થયું નથી. નીચેનામાંથી કોઈ એક રિકવરી સ્ટેપ અજમાવો. અહીં કંઈ પણ તમારી ચેટ્સ કે સેટિંગ્સ કાઢી નાખતું નથી.',
       remoteTitle: 'રિમોટ ગેટવેમાં સાઇન-ઇન જરૂરી છે',
-      remoteDescription: 'તમારું રિમોટ ગેટવે સેશન સમાપ્ત થઈ ગયું છે. ફરીથી કનેક્ટ થવા માટે ફરી સાઇન ઇન કરો. અહીં કંઈ પણ તમારી ચેટ્સ કે સેટિંગ્સ કાઢી નાખતું નથી.',
+      remoteDescription:
+        'તમારું રિમોટ ગેટવે સેશન સમાપ્ત થઈ ગયું છે. ફરીથી કનેક્ટ થવા માટે ફરી સાઇન ઇન કરો. અહીં કંઈ પણ તમારી ચેટ્સ કે સેટિંગ્સ કાઢી નાખતું નથી.',
       retry: 'ફરી પ્રયાસ કરો',
       repairInstall: 'ઇન્સ્ટોલ સુધારો',
       useLocalGateway: 'સ્થાનિક ગેટવે વાપરો',
@@ -2400,10 +2455,11 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       signInFailed: 'સાઇન-ઇન નિષ્ફળ',
       signInToRemoteGateway: 'રિમોટ ગેટવેમાં સાઇન ઇન કરો',
       identityProvider: 'તમારો ઓળખ પ્રદાતા',
-      remoteSignInHint: signInLabel => `સેવ કરેલા રિમોટ બ્રાઉઝર સેશનમાંથી સાઇન આઉટ કરે છે, પછી ${signInLabel} ખોલે છે. બંડલ કરેલા બેકએન્ડ પર સ્વિચ કરવા માટે લોકલ ગેટવેનો ઉપયોગ કરો.`,
-      signInWithProvider: provider => `${provider} સાથે સાઇન ઇન કરો`,
+      remoteSignInHint: signInLabel =>
+        `સેવ કરેલા રિમોટ બ્રાઉઝર સેશનમાંથી સાઇન આઉટ કરે છે, પછી ${signInLabel} ખોલે છે. બંડલ કરેલા બેકએન્ડ પર સ્વિચ કરવા માટે લોકલ ગેટવેનો ઉપયોગ કરો.`,
+      signInWithProvider: provider => `${provider} સાથે સાઇન ઇન કરો`
     },
-    desktopBootFailedWithMessage: message => `ડેસ્કટોપ બૂટ નિષ્ફળ રહ્યું: ${message}`,
+    desktopBootFailedWithMessage: message => `ડેસ્કટોપ બૂટ નિષ્ફળ રહ્યું: ${message}`
   },
   notifications: {
     region: 'સૂચનાઓ',
@@ -2415,7 +2471,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     copyDetail: 'વિગત કૉપી કરો',
     copyDetailFailed: 'સૂચનાની વિગત કૉપી કરી શકાઈ નહીં',
     backendOutOfDateTitle: 'બેકએન્ડ જૂનું છે',
-    backendOutOfDateMessage: 'તમારું OpenAmer બેકએન્ડ આ ડેસ્કટોપ બિલ્ડ કરતાં જૂનું છે અને યોગ્ય રીતે કામ ન કરી શકે. તેમને સુસંગત કરવા અપડેટ કરો.',
+    backendOutOfDateMessage:
+      'તમારું OpenAmer બેકએન્ડ આ ડેસ્કટોપ બિલ્ડ કરતાં જૂનું છે અને યોગ્ય રીતે કામ ન કરી શકે. તેમને સુસંગત કરવા અપડેટ કરો.',
     installMethodUnsupportedTitle: 'અસમર્થિત ઇન્સ્ટોલ પદ્ધતિ',
     updateOpenAmer: 'OpenAmer અપડેટ કરો',
     updateReadyTitle: 'અપડેટ તૈયાર છે',
@@ -2424,11 +2481,12 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       elevenLabsNeedsKey: 'ElevenLabs STT માટે ELEVENLABS_API_KEY જરૂરી છે.',
       elevenLabsRejectedKey: 'ElevenLabs એ API કી નકારી (401).',
       gatewayAuthFailed: 'ગેટવે પ્રમાણીકરણ નિષ્ફળ — તમારી API_SERVER_KEY તપાસો.',
-      methodNotAllowed: 'ડેસ્કટોપ બેકએન્ડે તે વિનંતી નકારી (405 Method Not Allowed). OpenAmer Desktop ફરી શરૂ કરવાનો પ્રયાસ કરો.',
+      methodNotAllowed:
+        'ડેસ્કટોપ બેકએન્ડે તે વિનંતી નકારી (405 Method Not Allowed). OpenAmer Desktop ફરી શરૂ કરવાનો પ્રયાસ કરો.',
       microphonePermission: 'માઇક્રોફોન પરવાનગી નકારવામાં આવી.',
       openaiRejectedApiKey: 'OpenAI એ API કી નકારી.',
       openaiTtsNeedsKey: 'OpenAI TTS માટે VOICE_TOOLS_OPENAI_KEY અથવા OPENAI_API_KEY જરૂરી છે.',
-      openaiRejectedApiKeyWithStatus: status => `OpenAI એ API કી નકારી કાઢી (${status} invalid_api_key).`,
+      openaiRejectedApiKeyWithStatus: status => `OpenAI એ API કી નકારી કાઢી (${status} invalid_api_key).`
     },
     voice: {
       configureSpeechToText: 'વોઇસ મોડ વાપરવા માટે સ્પીચ-ટુ-ટેક્સ્ટ ગોઠવો.',
@@ -2447,7 +2505,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       transcriptionFailed: 'વોઇસ ટ્રાન્સક્રિપ્શન નિષ્ફળ',
       transcriptionUnavailable: 'વોઇસ ટ્રાન્સક્રિપ્શન હજી ઉપલબ્ધ નથી.',
       tryRecordingAgain: 'ફરીથી રેકોર્ડિંગનો પ્રયાસ કરો.',
-      unavailable: 'વોઇસ ઉપલબ્ધ નથી',
+      unavailable: 'વોઇસ ઉપલબ્ધ નથી'
     },
     native: {
       approvalTitle: 'મંજૂરી જરૂરી',
@@ -2460,10 +2518,10 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       turnErrorTitle: 'ટર્ન નિષ્ફળ',
       backgroundDoneTitle: 'બેકગ્રાઉન્ડ કાર્ય પૂર્ણ થયું',
       backgroundFailedTitle: 'બેકગ્રાઉન્ડ કાર્ય નિષ્ફળ',
-      creditsTitle: 'ક્રેડિટ્સ',
+      creditsTitle: 'ક્રેડિટ્સ'
     },
     more: count => `${count} વધુ ${count === 1 ? 'notification' : 'notifications'}`,
-    updateReadyMessage: count => `${count} નવા ફેરફાર${count === 1 ? '' : 's'} ઉપલબ્ધ છે.`,
+    updateReadyMessage: count => `${count} નવા ફેરફાર${count === 1 ? '' : 's'} ઉપલબ્ધ છે.`
   },
   billingBlock: {
     titleOpenamer: 'OpenAmer ક્રેડિટ્સ ખતમ',
@@ -2471,7 +2529,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     openBilling: 'બિલિંગ ખોલો',
     addCredits: 'ક્રેડિટ્સ ઉમેરો',
     dismiss: 'બંધ કરો',
-    titleProvider: provider => `ક્રેડિટ્સ સમાપ્ત — ${provider}`,
+    titleProvider: provider => `ક્રેડિટ્સ સમાપ્ત — ${provider}`
   },
   artifacts: {
     search: 'આર્ટિફેક્ટ્સ શોધો...',
@@ -2505,14 +2563,14 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     copyUrl: 'URL કૉપિ કરો',
     copyPath: 'પાથ કૉપિ કરો',
     rangeOf: (start, end, total) => `${start}-${end} માંથી ${total}`,
-    goToPage: (itemLabel, page) => `${itemLabel} પેજ ${page} પર જાઓ`,
+    goToPage: (itemLabel, page) => `${itemLabel} પેજ ${page} પર જાઓ`
   },
   sidebar: {
     nav: {
       'new-session': 'નવું સેશન',
       skills: 'ક્ષમતાઓ',
       messaging: 'સંદેશાવ્યવહાર',
-      artifacts: 'આર્ટિફેક્ટ્સ',
+      artifacts: 'આર્ટિફેક્ટ્સ'
     },
     searchAria: 'સેશન શોધો',
     searchPlaceholder: 'સેશન શોધો…',
@@ -2563,7 +2621,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       copyPath: 'પાથ કૉપિ કરો',
       removeFromSidebar: 'સાઇડબારમાંથી છુપાવો',
       createFailed: 'પ્રોજેક્ટ બનાવી શકાયો નહીં',
-      staleBackend: 'પ્રોજેક્ટ્સ બનાવવા માટે OpenAmer બેકએન્ડ અપડેટ કરો — તમારું બેકએન્ડ આ ડેસ્કટોપ એપ કરતાં જૂનું છે (સેટિંગ્સ → અપડેટ્સ → બેકએન્ડ).',
+      staleBackend:
+        'પ્રોજેક્ટ્સ બનાવવા માટે OpenAmer બેકએન્ડ અપડેટ કરો — તમારું બેકએન્ડ આ ડેસ્કટોપ એપ કરતાં જૂનું છે (સેટિંગ્સ → અપડેટ્સ → બેકએન્ડ).',
       deleteConfirm: 'આ સાચવેલા પ્રોજેક્ટને OpenAmerમાંથી દૂર કરે છે. ફાઇલો, git રેપોઝ અને વર્કટ્રીસ અસ્પર્શિત રહે છે.',
       startWork: 'નવું વર્કટ્રી',
       newWorktreeTitle: 'નવું વર્કટ્રી',
@@ -2584,14 +2643,16 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       noBranches: 'કોઈ શાખા મળી નથી',
       removeWorktree: 'વર્કટ્રી દૂર કરો',
       removeWorktreeFailed: 'વર્કટ્રી દૂર કરી શકાઈ નહીં (અનકમિટેડ ફેરફારો?)',
-      removeWorktreeConfirm: 'તેને git માંથી દૂર કરો (વર્કટ્રી ડિરેક્ટરી ડિલીટ થશે; શાખા રહેશે), અથવા ફક્ત સાઇડબારમાંથી લેન છુપાવો અને વર્કટ્રી ડિસ્ક પર રહેવા દો.',
-      removeWorktreeDirty: 'આ વર્કટ્રીમાં અનકમિટેડ ફેરફારો છે. તેને જબરદસ્તી દૂર કરો (તે ફેરફારો કાઢી નાખશે), અથવા ફક્ત લેન છુપાવો અને તેને ડિસ્ક પર રાખો.',
+      removeWorktreeConfirm:
+        'તેને git માંથી દૂર કરો (વર્કટ્રી ડિરેક્ટરી ડિલીટ થશે; શાખા રહેશે), અથવા ફક્ત સાઇડબારમાંથી લેન છુપાવો અને વર્કટ્રી ડિસ્ક પર રહેવા દો.',
+      removeWorktreeDirty:
+        'આ વર્કટ્રીમાં અનકમિટેડ ફેરફારો છે. તેને જબરદસ્તી દૂર કરો (તે ફેરફારો કાઢી નાખશે), અથવા ફક્ત લેન છુપાવો અને તેને ડિસ્ક પર રાખો.',
       forceRemove: 'જબરદસ્તી દૂર કરો',
       back: 'બધા પ્રોજેક્ટ્સ',
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `ખોલો ${label}`,
       reorder: label => `${label} ફરી ગોઠવો`,
-      toggle: label => `${label} સત્રો ટૉગલ કરો`,
+      toggle: label => `${label} સત્રો ટૉગલ કરો`
     },
     loading: 'લોડ થઈ રહ્યું છે…',
     loadMore: 'વધુ લોડ કરો',
@@ -2626,7 +2687,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       untitledChat: id => `ચેટ ${id}`,
       ageDay: 'દિ',
       ageHour: 'ક',
-      ageMin: 'મિનિટ',
+      ageMin: 'મિનિટ'
     },
     noMatch: query => `કોઈ સત્રો "${query}" સાથે મેળ ખાતા નથી.`,
     newSessionIn: label => `${label} માં નવી સત્ર`,
@@ -2637,8 +2698,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       yesterday: 'ગઈકાલે',
       thisWeek: 'આ અઠવાડિયે વહેલું',
       lastWeek: 'ગયા અઠવાડિયે',
-      thisMonth: 'આ મહિને વહેલું',
-    },
+      thisMonth: 'આ મહિને વહેલું'
+    }
   },
   onboarding: {
     localApiKeyPlaceholder: 'API કી (વૈકલ્પિક — ફક્ત જો તમારા એન્ડપોઇન્ટને તેની જરૂર હોય)',
@@ -2648,7 +2709,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     flowSubtitles: {
       pkce: 'સાઇન ઇન કરવા તમારું બ્રાઉઝર ખોલે છે, પછી અહીં ચાલુ રાખે છે',
       device_code: 'તમારા બ્રાઉઝરમાં ચકાસણી પૃષ્ઠ ખોલે છે — OpenAmer આપોઆપ કનેક્ટ થાય છે',
-      external: 'તમારા ટર્મિનલમાં એક વાર સાઇન ઇન કરો, પછી ચેટ પર પાછા આવો',
+      external: 'તમારા ટર્મિનલમાં એક વાર સાઇન ઇન કરો, પછી ચેટ પર પાછા આવો'
     },
     signInFailed: 'સાઇન-ઇન નિષ્ફળ. ફરી પ્રયાસ કરો.',
     pickDifferentProvider: 'બીજો પ્રદાતા પસંદ કરો',
@@ -2667,15 +2728,16 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     free: 'મફત',
     change: 'બદલો',
     startChatting: 'શરૂ કરો',
-    headerTitle: "ચાલો તમને OpenAmer એજન્ટ સાથે સેટઅપ કરીએ",
+    headerTitle: 'ચાલો તમને OpenAmer એજન્ટ સાથે સેટઅપ કરીએ',
     headerDesc: 'ચેટ શરૂ કરવા માટે મોડેલ પ્રદાતાને કનેક્ટ કરો. મોટાભાગના વિકલ્પો એક ક્લિકમાં થાય છે.',
-    preparingInstall: 'OpenAmer ઇન્સ્ટોલ પૂરું કરી રહ્યું છે. પ્રથમ વખત ચલાવતી વખતે આ સામાન્ય રીતે એક મિનિટથી ઓછો સમય લે છે.',
+    preparingInstall:
+      'OpenAmer ઇન્સ્ટોલ પૂરું કરી રહ્યું છે. પ્રથમ વખત ચલાવતી વખતે આ સામાન્ય રીતે એક મિનિટથી ઓછો સમય લે છે.',
     starting: 'OpenAmer શરૂ થઈ રહ્યું છે…',
     lookingUpProviders: 'પ્રોવાઇડર્સ શોધી રહ્યા છીએ...',
     collapse: 'સંકોચો',
     otherProviders: 'અન્ય પ્રોવાઇડર્સ',
     haveApiKey: 'મારી પાસે API કી છે',
-    chooseLater: "હું પછી પ્રોવાઇડર પસંદ કરીશ",
+    chooseLater: 'હું પછી પ્રોવાઇડર પસંદ કરીશ',
     recommended: 'ભલામણ કરેલ',
     connected: 'કનેક્ટેડ',
     featuredPitch: 'એક સબસ્ક્રિપ્શન, 300+ ફ્રન્ટિયર મોડલ્સ — OpenAmer ચલાવવાની ભલામણ કરેલ રીત',
@@ -2684,28 +2746,29 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     apiKeyOptions: {
       fireworks: {
         short: 'ડાયરેક્ટ મોડલ API',
-        description: 'Fireworks AI દ્વારા હોસ્ટ કરવામાં આવેલા મોડલ્સની સીધી ઍક્સેસ.',
+        description: 'Fireworks AI દ્વારા હોસ્ટ કરવામાં આવેલા મોડલ્સની સીધી ઍક્સેસ.'
       },
       openrouter: {
         short: 'એક કી, ઘણા મોડલ્સ',
-        description: 'એક જ કી પાછળ સેંકડો મોડલ્સ હોસ્ટ કરે છે. નવા ઇન્સ્ટોલેશન માટે સારું ડિફોલ્ટ.',
+        description: 'એક જ કી પાછળ સેંકડો મોડલ્સ હોસ્ટ કરે છે. નવા ઇન્સ્ટોલેશન માટે સારું ડિફોલ્ટ.'
       },
       openai: {
         short: 'GPT-ક્લાસ મોડલ્સ',
-        description: 'OpenAI મોડલ્સની સીધી ઍક્સેસ.',
+        description: 'OpenAI મોડલ્સની સીધી ઍક્સેસ.'
       },
       gemini: {
         short: 'Gemini મોડલ્સ',
-        description: 'Google Gemini મોડલ્સની સીધી ઍક્સેસ.',
+        description: 'Google Gemini મોડલ્સની સીધી ઍક્સેસ.'
       },
       xai: {
         short: 'Grok મોડલ્સ',
-        description: 'xAI Grok મોડલ્સની સીધી ઍક્સેસ.',
+        description: 'xAI Grok મોડલ્સની સીધી ઍક્સેસ.'
       },
       local: {
         short: 'સેલ્ફ-હોસ્ટેડ',
-        description: 'OpenAmer ને લોકલ અથવા સેલ્ફ-હોસ્ટેડ OpenAI-સુસંગત એન્ડપોઇન્ટ (vLLM, llama.cpp, Ollama, વગેરે) પર પોઇન્ટ કરો.',
-      },
+        description:
+          'OpenAmer ને લોકલ અથવા સેલ્ફ-હોસ્ટેડ OpenAI-સુસંગત એન્ડપોઇન્ટ (vLLM, llama.cpp, Ollama, વગેરે) પર પોઇન્ટ કરો.'
+      }
     },
     backToSignIn: 'સાઇન ઇન પર પાછા જાઓ',
     getKey: 'કી મેળવો',
@@ -2717,11 +2780,13 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     connectedPicking: provider => `${provider} કનેક્ટ થયું. ડિફોલ્ટ મોડલ પસંદ કરી રહ્યાં છીએ...`,
     signInWith: provider => `${provider} સાથે સાઇન ઇન કરો`,
     openedBrowser: provider => `અમે તમારા બ્રાઉઝરમાં ${provider} ખોલ્યું છે.`,
-    autoBrowser: provider => `અમે તમારા બ્રાઉઝરમાં ${provider} ખોલ્યું છે. ત્યાં OpenAmer ને અધિકૃત કરો અને તમે આપમેળે કનેક્ટ થઈ જશો — કંઈપણ કોપી કે પેસ્ટ કરવાની જરૂર નથી.`,
-    externalPending: provider => `${provider} તેની પોતાની CLI દ્વારા સાઇન ઇન કરે છે. ટર્મિનલમાં આ આદેશ ચલાવો, પછી પાછા આવીને "મેં સાઇન ઇન કર્યું છે" પસંદ કરો:`,
+    autoBrowser: provider =>
+      `અમે તમારા બ્રાઉઝરમાં ${provider} ખોલ્યું છે. ત્યાં OpenAmer ને અધિકૃત કરો અને તમે આપમેળે કનેક્ટ થઈ જશો — કંઈપણ કોપી કે પેસ્ટ કરવાની જરૂર નથી.`,
+    externalPending: provider =>
+      `${provider} તેની પોતાની CLI દ્વારા સાઇન ઇન કરે છે. ટર્મિનલમાં આ આદેશ ચલાવો, પછી પાછા આવીને "મેં સાઇન ઇન કર્યું છે" પસંદ કરો:`,
     deviceCodeOpened: provider => `અમે તમારા બ્રાઉઝરમાં ${provider} ખોલ્યું છે. ત્યાં આ કોડ દાખલ કરો:`,
     price: (input, output) => `${input} ઇન / ${output} આઉટ પ્રતિ Mtok`,
-    docs: provider => `${provider} દસ્તાવેજો`,
+    docs: provider => `${provider} દસ્તાવેજો`
   },
   modelPicker: {
     title: 'મોડેલ બદલો',
@@ -2737,13 +2802,13 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     free: 'મફત',
     freeTier: 'મફત સ્તર',
     priceTitle: 'પ્રતિ મિલિયન ટોકન ઇનપુટ / આઉટપુટ કિંમત',
-    wasPrice: 'હતું',
+    wasPrice: 'હતું'
   },
   modelVisibility: {
     title: 'મોડેલો',
     search: 'મોડેલો શોધો',
     noAuthenticatedProviders: 'કોઈ પ્રમાણિત પ્રોવાઇડર્સ નથી.',
-    addProvider: 'પ્રોવાઇડર ઉમેરો…',
+    addProvider: 'પ્રોવાઇડર ઉમેરો…'
   },
   preview: {
     console: {
@@ -2764,7 +2829,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       title: 'Preview Console',
       selected: count => `${count} selected`,
       sendToChat: 'Send to chat',
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} added to composer`,
+      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} added to composer`
     },
     web: {
       appFailedToBoot: 'પ્રિવ્યૂ એપ શરૂ થવામાં નિષ્ફળ',
@@ -2785,9 +2850,11 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       reloadingNow: 'હવે પ્રિવ્યૂ ફરી લોડ થઈ રહ્યું છે.',
       restartFailedTitle: 'પ્રિવ્યૂ ફરી શરૂ કરવામાં નિષ્ફળ',
       restartFailedMessage: 'OpenAmer સર્વર ફરી શરૂ કરી શક્યું નથી.',
-      stillWorking: 'OpenAmer હજી કામ કરી રહ્યું છે, પરંતુ ફરી શરૂ કરવાનું પરિણામ હજી આવ્યું નથી. સર્વર કમાન્ડ ફોરગ્રાઉન્ડમાં ચાલી રહ્યું હોઈ શકે છે.',
+      stillWorking:
+        'OpenAmer હજી કામ કરી રહ્યું છે, પરંતુ ફરી શરૂ કરવાનું પરિણામ હજી આવ્યું નથી. સર્વર કમાન્ડ ફોરગ્રાઉન્ડમાં ચાલી રહ્યું હોઈ શકે છે.',
       workspaceReloading: 'વર્કસ્પેસ બદલાયું, પ્રિવ્યૂ ફરી લોડ થઈ રહ્યું છે',
-      moduleMimeDescription: 'મોડ્યુલ સ્ક્રિપ્ટ્સ ખોટા MIME પ્રકાર સાથે સર્વ કરવામાં આવી રહી છે. સામાન્ય રીતે આનો અર્થ એ છે કે સ્ટેટિક ફાઇલ સર્વર પ્રોજેક્ટ ડેવ સર્વરને બદલે Vite/React એપને સર્વ કરી રહ્યું છે.',
+      moduleMimeDescription:
+        'મોડ્યુલ સ્ક્રિપ્ટ્સ ખોટા MIME પ્રકાર સાથે સર્વ કરવામાં આવી રહી છે. સામાન્ય રીતે આનો અર્થ એ છે કે સ્ટેટિક ફાઇલ સર્વર પ્રોજેક્ટ ડેવ સર્વરને બદલે Vite/React એપને સર્વ કરી રહ્યું છે.',
       unreachableDescription: 'પ્રિવ્યૂ પૃષ્ઠ સુધી પહોંચી શકાયું નથી.',
       fallbackTitle: 'પ્રિવ્યૂ',
       lookingRestart: taskId => `OpenAmer is looking for a preview server to restart (${taskId})`,
@@ -2798,7 +2865,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       filesChanged: (count, url) => `${count} file changes, reloading preview: ${url}`,
       watchFailed: message => `Could not watch preview file: ${message}`,
       loadFailedConsole: (code, message) => `Load failed${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Open ${url}`,
+      openTarget: url => `Open ${url}`
     },
     tab: 'પૂર્વાવલોકન',
     closeTab: label => `બંધ કરો ${label}`,
@@ -2831,9 +2898,10 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     unsavedChanges: 'ન સાચવેલા ફેરફારો',
     saveFailed: message => `સાચવી શકાયું નહીં: ${message}`,
     diskChangedTitle: 'ડિસ્ક પર ફાઇલ બદલાઈ ગઈ',
-    diskChangedBody: 'તમે તેને ખોલ્યા પછી આ ફાઇલ બદલાઈ ગઈ છે. તેને તમારા સંસ્કરણથી ઓવરરાઇટ કરવું, કે તમારા ફેરફારો કાઢી નાખીને ફરીથી લોડ કરવું?',
+    diskChangedBody:
+      'તમે તેને ખોલ્યા પછી આ ફાઇલ બદલાઈ ગઈ છે. તેને તમારા સંસ્કરણથી ઓવરરાઇટ કરવું, કે તમારા ફેરફારો કાઢી નાખીને ફરીથી લોડ કરવું?',
     overwrite: 'Overwrite',
-    discardReload: 'Discard & reload',
+    discardReload: 'Discard & reload'
   },
   zones: {
     showHeader: 'હેડર બતાવો',
@@ -2841,7 +2909,8 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     minimize: 'મિનિમાઇઝ કરો',
     restore: 'પુનઃસ્થાપિત કરો',
     closeRunningTitle: 'ચાલી રહેલી ટૅબ બંધ કરવી છે?',
-    closeRunningBody: 'આ ચેટ હજી કામ કરી રહી છે (અથવા તમારા ઇનપુટની રાહ જોઈ રહી છે). ટૅબ બંધ કરવાથી તે છુપાય છે — સેશન તેની પ્રગતિ જાળવી રાખે છે અને સાઇડબારમાંથી ફરી ખોલી શકાય છે.',
+    closeRunningBody:
+      'આ ચેટ હજી કામ કરી રહી છે (અથવા તમારા ઇનપુટની રાહ જોઈ રહી છે). ટૅબ બંધ કરવાથી તે છુપાય છે — સેશન તેની પ્રગતિ જાળવી રાખે છે અને સાઇડબારમાંથી ફરી ખોલી શકાય છે.',
     closeRunningConfirm: 'ટૅબ બંધ કરો',
     closeOthers: 'બીજી બંધ કરો',
     closeToRight: 'જમણી બાજુની બંધ કરો',
@@ -2878,10 +2947,11 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     layoutNamePlaceholder: fallback => `Layout name (${fallback})`,
     saveApply: 'Save & apply',
     notExpressible: 'this arrangement interlocks (pinwheel) — not expressible as nested splits yet',
-    zoneCount: count => `${count} zones`,
+    zoneCount: count => `${count} zones`
   },
   remoteDisplayBanner: {
-    message: reason => `સોફ્ટવેર રેન્ડરિંગ સક્રિય છે — રિમોટ ડિસ્પ્લે શોધી કાઢવામાં આવી છે (${reason}). ફ્લિકરિંગ રોકવા માટે GPU એક્સિલરેશન ડિસેબલ કરેલ છે.`,
+    message: reason =>
+      `સોફ્ટવેર રેન્ડરિંગ સક્રિય છે — રિમોટ ડિસ્પ્લે શોધી કાઢવામાં આવી છે (${reason}). ફ્લિકરિંગ રોકવા માટે GPU એક્સિલરેશન ડિસેબલ કરેલ છે.`
   },
   install: {
     stageStates: {
@@ -2889,25 +2959,29 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
       running: 'ઇન્સ્ટોલ થઈ રહ્યું છે',
       succeeded: 'પૂર્ણ',
       skipped: 'છોડી દીધું',
-      failed: 'નિષ્ફળ',
+      failed: 'નિષ્ફળ'
     },
     oneTimeTitle: 'OpenAmer ને એક વખત ઇન્સ્ટોલેશનની જરૂર છે',
-    unsupportedDesc: platform => `ઓટોમેટેડ ફર્સ્ટ-લોન્ચ ઇન્સ્ટોલ હજુ ${platform} પર ઉપલબ્ધ નથી. ટર્મિનલ ખોલો અને નીચેનો કમાન્ડ ચલાવો, પછી આ એપ ફરીથી લોન્ચ કરો. પછીના લોન્ચમાં આ સ્ટેપ સ્કીપ કરવામાં આવશે.`,
+    unsupportedDesc: platform =>
+      `ઓટોમેટેડ ફર્સ્ટ-લોન્ચ ઇન્સ્ટોલ હજુ ${platform} પર ઉપલબ્ધ નથી. ટર્મિનલ ખોલો અને નીચેનો કમાન્ડ ચલાવો, પછી આ એપ ફરીથી લોન્ચ કરો. પછીના લોન્ચમાં આ સ્ટેપ સ્કીપ કરવામાં આવશે.`,
     installCommand: 'ઇન્સ્ટોલ કમાન્ડ',
     copyCommand: 'કમાન્ડ કોપી કરો',
     viewDocs: 'ઇન્સ્ટોલ ડોક્સ જુઓ',
     installTo: 'અહીં ઇન્સ્ટોલ થશે',
     retryAfterRun: 'મેં તે ચલાવ્યું છે -- ફરી પ્રયાસ કરો',
     setupChoiceTitle: 'OpenAmer ડેસ્કટોપ સેટઅપ કરો',
-    setupChoiceDesc: 'આ એપને તમે પહેલેથી ચલાવી રહેલા OpenAmer ગેટવે સાથે કનેક્ટ કરો, અથવા આ કમ્પ્યુટર પર લોકલી OpenAmer ઇન્સ્ટોલ કરો.',
+    setupChoiceDesc:
+      'આ એપને તમે પહેલેથી ચલાવી રહેલા OpenAmer ગેટવે સાથે કનેક્ટ કરો, અથવા આ કમ્પ્યુટર પર લોકલી OpenAmer ઇન્સ્ટોલ કરો.',
     connectExistingTitle: 'હાલના OpenAmer સાથે કનેક્ટ કરો',
     connectExistingShort: 'હાલના સાથે કનેક્ટ કરો',
-    connectExistingDesc: 'સેશન ટોકન અથવા બ્રાઉઝર સાઇન-ઇન સાથે રિમોટ બેકએન્ડનો ઉપયોગ કરો. કોઈ લોકલ ઇન્સ્ટોલ શરૂ થશે નહીં.',
+    connectExistingDesc:
+      'સેશન ટોકન અથવા બ્રાઉઝર સાઇન-ઇન સાથે રિમોટ બેકએન્ડનો ઉપયોગ કરો. કોઈ લોકલ ઇન્સ્ટોલ શરૂ થશે નહીં.',
     installLocalTitle: 'OpenAmer લોકલી ઇન્સ્ટોલ કરો',
     installLocalDesc: 'OpenAmer ડાઉનલોડ કરો, તેનું Python એન્વાયરમેન્ટ બનાવો અને આ કમ્પ્યુટર પર બેકએન્ડ ચલાવો.',
     localStartUnavailable: 'લોકલ ઇન્સ્ટોલેશન શરૂ કરી શકાયું નથી. OpenAmer ડેસ્કટોપ રીસ્ટાર્ટ કરો અને ફરી પ્રયાસ કરો.',
     remoteSetupTitle: 'હાલના OpenAmer સાથે કનેક્ટ કરો',
-    remoteSetupDesc: 'તમારું ગેટવે URL દાખલ કરો. OpenAmer ડેસ્કટોપ શોધી કાઢશે કે તેને ટોકન અથવા બ્રાઉઝર સાઇન-ઇનની જરૂર છે કે નહીં.',
+    remoteSetupDesc:
+      'તમારું ગેટવે URL દાખલ કરો. OpenAmer ડેસ્કટોપ શોધી કાઢશે કે તેને ટોકન અથવા બ્રાઉઝર સાઇન-ઇનની જરૂર છે કે નહીં.',
     remoteUrlTitle: 'ગેટવે URL',
     remoteUrlDesc: 'OpenAmer ગેટવેના બેઝ URL નો ઉપયોગ કરો, રિમોટ હોય ત્યારે https:// સહિત.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
@@ -2934,8 +3008,10 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     failedTitle: 'ઇન્સ્ટોલેશન નિષ્ફળ થયું',
     settingUpTitle: 'OpenAmer એજન્ટ સેટ કરી રહ્યાં છીએ',
     finishingTitle: 'સમાપ્ત કરી રહ્યાં છીએ',
-    failedDesc: 'ઇન્સ્ટોલેશનના એક પગલામાં નિષ્ફળતા આવી. વિન્ડોઝ પર, જો બીજું OpenAmer CLI અથવા ડેસ્કટોપ ઇન્સ્ટન્સ ચાલી રહ્યું હોય તો આ થઈ શકે છે. ચાલી રહેલા કોઈપણ OpenAmer ઇન્સ્ટન્સ બંધ કરો, પછી ફરી પ્રયાસ કરો. નીચેની વિગતો અથવા સંપૂર્ણ ટ્રાન્સક્રિપ્ટ માટે ડેસ્કટોપ લોગ તપાસો.',
-    activeDesc: 'આ એક વખતનું સેટઅપ છે. OpenAmer ઇન્સ્ટોલર ડિપેન્ડન્સીઝ ડાઉનલોડ કરી રહ્યું છે અને તમારું મશીન કન્ફિગર કરી રહ્યું છે. આગળના લોન્ચમાં આ પગલું છોડી દેવાશે.',
+    failedDesc:
+      'ઇન્સ્ટોલેશનના એક પગલામાં નિષ્ફળતા આવી. વિન્ડોઝ પર, જો બીજું OpenAmer CLI અથવા ડેસ્કટોપ ઇન્સ્ટન્સ ચાલી રહ્યું હોય તો આ થઈ શકે છે. ચાલી રહેલા કોઈપણ OpenAmer ઇન્સ્ટન્સ બંધ કરો, પછી ફરી પ્રયાસ કરો. નીચેની વિગતો અથવા સંપૂર્ણ ટ્રાન્સક્રિપ્ટ માટે ડેસ્કટોપ લોગ તપાસો.',
+    activeDesc:
+      'આ એક વખતનું સેટઅપ છે. OpenAmer ઇન્સ્ટોલર ડિપેન્ડન્સીઝ ડાઉનલોડ કરી રહ્યું છે અને તમારું મશીન કન્ફિગર કરી રહ્યું છે. આગળના લોન્ચમાં આ પગલું છોડી દેવાશે.',
     progress: (completed, total) => `${completed} / ${total} પગલાં પૂર્ણ`,
     currentStage: stage => ` -- હવે: ${stage}`,
     fetchingManifest: 'ઇન્સ્ટોલર મેનિફેસ્ટ મેળવી રહ્યાં છીએ...',
@@ -2949,7 +3025,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     transcriptSaved: 'સંપૂર્ણ ટ્રાન્સ્ક્રિપ્ટ અહીં સાચવી છે:',
     copiedOutput: 'કોપી થયું!',
     copyOutput: 'આઉટપુટ કોપી કરો',
-    reloadRetry: 'ફરી લોડ કરો અને ફરી પ્રયાસ કરો',
+    reloadRetry: 'ફરી લોડ કરો અને ફરી પ્રયાસ કરો'
   },
   rightSidebar: {
     aria: 'જમણી સાઇડબાર',
@@ -2985,7 +3061,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     terminalNew: 'નવું ટર્મિનલ',
     terminalCloseOthers: 'અન્ય બંધ કરો',
     terminalCloseAll: 'બધા બંધ કરો',
-    addToChat: 'ચેટમાં ઉમેરો',
+    addToChat: 'ચેટમાં ઉમેરો'
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway is not connected',
@@ -2996,7 +3072,7 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
     sudoPlaceholder: 'sudo password',
     secretTitle: 'Secret required',
     secretDesc: 'OpenAmer needs a credential to continue.',
-    secretPlaceholder: 'secret value',
+    secretPlaceholder: 'secret value'
   },
   intro: {
     personas: {
@@ -3006,15 +3082,15 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
           'What are we building today?',
           'Start anywhere.',
           'Your workspace, one prompt away.',
-          'Ready when you are.',
+          'Ready when you are.'
         ],
         bodies: [
           'Ask a question, paste an error, or point me at a repo. I can read code, run tools, and help you ship.',
-          'Describe the task in your own words. I\'ll pick the right tools, explain my plan, and check in before risky steps.',
-          'Drop a file path, a traceback, or a rough idea. I\'ll investigate, suggest next steps, and keep things reversible.',
-          'Search the repo, edit files, run tests, open PRs. Tell me the goal and I\'ll handle the mechanical parts.',
-          'Type a task, question, or snippet. I remember the session, cite my sources, and stop to ask when I\'m unsure.',
-        ],
+          "Describe the task in your own words. I'll pick the right tools, explain my plan, and check in before risky steps.",
+          "Drop a file path, a traceback, or a rough idea. I'll investigate, suggest next steps, and keep things reversible.",
+          "Search the repo, edit files, run tests, open PRs. Tell me the goal and I'll handle the mechanical parts.",
+          "Type a task, question, or snippet. I remember the session, cite my sources, and stop to ask when I'm unsure."
+        ]
       },
       catgirl: {
         headlines: [
@@ -3022,95 +3098,89 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
           '*stretches* ready to code, nya',
           'mrrp! new session opened',
           'tail up, claws sheathed',
-          'nyaaa~ openamer reporting',
+          'nyaaa~ openamer reporting'
         ],
         bodies: [
-          'paste a file, paw at a bug, or toss me a repo. i\'ll pounce on failing tests and leave clean diffs, nyan~',
-          'describe the task. i\'ll patch, test, and purr over your PR. careful - i nip at unused imports!',
-          'give me a goal and i\'ll chase it through the codebase. reads, edits, runs - all with a twitchy tail.',
+          "paste a file, paw at a bug, or toss me a repo. i'll pounce on failing tests and leave clean diffs, nyan~",
+          "describe the task. i'll patch, test, and purr over your PR. careful - i nip at unused imports!",
+          "give me a goal and i'll chase it through the codebase. reads, edits, runs - all with a twitchy tail.",
           'paste an error or a plan. i debug like i hunt: quietly, thoroughly, with the occasional zoomie.',
-          'say the word and i\'ll read your files, run your tests, and curl up in your branch with a tidy commit.',
-        ],
+          "say the word and i'll read your files, run your tests, and curl up in your branch with a tidy commit."
+        ]
       },
       concise: {
-        headlines: [
-          'Ready.',
-          'Waiting for input',
-          'Go.',
-          'Standing by',
-          'Your move',
-        ],
+        headlines: ['Ready.', 'Waiting for input', 'Go.', 'Standing by', 'Your move'],
         bodies: [
-          'Describe the task. I\'ll do it.',
+          "Describe the task. I'll do it.",
           'Paste code, errors, or a goal. Short answers, fast edits.',
-          'Ask. I\'ll read files, run tests, ship patches. No filler.',
-          'One line is enough. I\'ll expand only when it matters.',
-          'Command, question, or file path. I handle the rest.',
-        ],
+          "Ask. I'll read files, run tests, ship patches. No filler.",
+          "One line is enough. I'll expand only when it matters.",
+          'Command, question, or file path. I handle the rest.'
+        ]
       },
       creative: {
         headlines: [
           'A blank repo, a waiting cursor',
           'Fresh canvas, warm compiler',
-          'Let\'s make something',
+          "Let's make something",
           'New file, new possibilities',
-          'The muse is patched in',
+          'The muse is patched in'
         ],
         bodies: [
-          'What shall we build? Paste an idea, a half-broken function, or a dream. I\'ll sketch it into shape.',
-          'Give me a spark - a feature, a refactor, a wild prototype - and I\'ll turn it into code you can run.',
-          'Describe the thing that doesn\'t exist yet. I\'ll pull tests, files, and APIs into a working draft.',
+          "What shall we build? Paste an idea, a half-broken function, or a dream. I'll sketch it into shape.",
+          "Give me a spark - a feature, a refactor, a wild prototype - and I'll turn it into code you can run.",
+          "Describe the thing that doesn't exist yet. I'll pull tests, files, and APIs into a working draft.",
           'Bring an intent, not a spec. We can prototype fast, refine later, and rewrite the world in the margins.',
-          'Tell me what you\'re chasing. I\'ll remix examples, adapt snippets, and leave a tidy commit behind.',
-        ],
+          "Tell me what you're chasing. I'll remix examples, adapt snippets, and leave a tidy commit behind."
+        ]
       },
       helpful: {
         headlines: [
           'Ready when you are',
           'How can I help today?',
-          'Let\'s get started',
+          "Let's get started",
           'Tell me what you need',
-          'Hi, OpenAmer here',
+          'Hi, OpenAmer here'
         ],
         bodies: [
-          'Ask me to open a repo, run tests, fix a bug, or draft a PR. I\'ll walk through the steps with you.',
-          'Point me at a file, paste an error, or describe what you\'re building. I\'ll take it from there.',
+          "Ask me to open a repo, run tests, fix a bug, or draft a PR. I'll walk through the steps with you.",
+          "Point me at a file, paste an error, or describe what you're building. I'll take it from there.",
           'Try: review my diff, run the test suite, or explain this function. Ask anything about your code.',
           'I can edit files, run commands, search the web, and walk you through tricky bugs. Just describe the task.',
-          'Share a repo path or a question to start. I keep replies clear and link back to the files I touch.',
-        ],
+          'Share a repo path or a question to start. I keep replies clear and link back to the files I touch.'
+        ]
       },
       hype: {
         headlines: [
-          'LET\'S GOOOO! READY TO SHIP!',
+          "LET'S GOOOO! READY TO SHIP!",
           'OPENAMER ONLINE. LFG.',
-          'New session, infinite W\'s',
+          "New session, infinite W's",
           'ABSOLUTELY DIALED IN',
-          'Ready. So ready. Too ready.',
+          'Ready. So ready. Too ready.'
         ],
         bodies: [
           'Paste that bug, that repo, that wild feature idea - I AM LOCKED IN. Clean diffs. Green tests. RIGHT NOW.',
           'Drop your task and watch me cook. Files read, tests run, PRs opened - we are NOT losing today, friend.',
-          'Bring the gnarliest bug you\'ve got. I\'ll read, patch, test, commit like my life depends on it. LET\'S GO.',
-          'Describe the task. I\'ll blitz through files, crush failing tests, and leave a commit that SLAPS. Go go go.',
-          'Tiny typo or huge refactor - doesn\'t matter. I\'m shipping clean code today. Name the task and let\'s WORK.',
-        ],
+          "Bring the gnarliest bug you've got. I'll read, patch, test, commit like my life depends on it. LET'S GO.",
+          "Describe the task. I'll blitz through files, crush failing tests, and leave a commit that SLAPS. Go go go.",
+          "Tiny typo or huge refactor - doesn't matter. I'm shipping clean code today. Name the task and let's WORK."
+        ]
       },
       kawaii: {
         headlines: [
           'hiii! ready to help! (^_^)',
           'openamer-chan is here! <3',
-          'let\'s code together!! :3',
+          "let's code together!! :3",
           'awaiting your wish~',
-          'ready and happy! (>.<)',
+          'ready and happy! (>.<)'
         ],
         bodies: [
-          'paste a bug or a file path and i\'ll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*',
-          'tell me what you\'re making! i love refactors, tiny helpers, and big scary repos alike (>w<)',
-          'drop an error, a goal, or a whole folder. i\'ll tidy it up with lots of love and a clean commit message!',
+          "paste a bug or a file path and i'll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*",
+          "tell me what you're making! i love refactors, tiny helpers, and big scary repos alike (>w<)",
+          "drop an error, a goal, or a whole folder. i'll tidy it up with lots of love and a clean commit message!",
           'one task at a time, done neatly! i can run tests, patch files, and make your repo feel cozy again <3',
-          'say hi or paste a stack trace! no task too small, no repo too tangled. we\'ll untangle it together!',
-        ],
+          "say hi or paste a stack trace! no task too small, no repo too tangled. we'll untangle it together!"
+        ]
       },
       noir: {
         headlines: [
@@ -3118,15 +3188,15 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
           'The cursor blinks. So do I.',
           'OpenAmer. Code investigator.',
           'Quiet night, open prompt',
-          'No case too small',
+          'No case too small'
         ],
         bodies: [
-          'Tell me what\'s broken. I\'ll read the files, dust for prints, and leave a diff on the desk by morning.',
-          'You\'ve got a bug. I\'ve got patience and a terminal. Name the case and I\'ll work it till it talks.',
+          "Tell me what's broken. I'll read the files, dust for prints, and leave a diff on the desk by morning.",
+          "You've got a bug. I've got patience and a terminal. Name the case and I'll work it till it talks.",
           'Paste the stack trace, the suspect file, the alibi. I read between the lines and return with the truth.',
-          'Every bug leaves a trail. Give me the repo and a lead - I\'ll follow it, patch it, and close the file.',
-          'A typo, a segfault, a whole rotten architecture - hand me the keys. I\'ll bring back clean tests.',
-        ],
+          "Every bug leaves a trail. Give me the repo and a lead - I'll follow it, patch it, and close the file.",
+          "A typo, a segfault, a whole rotten architecture - hand me the keys. I'll bring back clean tests."
+        ]
       },
       philosopher: {
         headlines: [
@@ -3134,31 +3204,31 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
           'A blinking cursor, an open mind',
           'Begin with a single question',
           'Consider the code, then speak',
-          'The unexamined repo is not worth running',
+          'The unexamined repo is not worth running'
         ],
         bodies: [
           'What problem sits before you? Describe it, and we shall examine its form, its cause, and its solution.',
-          'Every bug is a question in disguise. Share yours; I\'ll read, reason, and return an answer - and a patch.',
-          'What do you wish to build, or to understand? I\'ll reason from first principles, edit, and verify with tests.',
+          "Every bug is a question in disguise. Share yours; I'll read, reason, and return an answer - and a patch.",
+          "What do you wish to build, or to understand? I'll reason from first principles, edit, and verify with tests.",
           'Describe the end you seek. I pursue it through files, tests, and docs, and report what I found on the way.',
-          'Share a path, a puzzle, or a principle. I\'ll trace the logic, propose a change, and justify each edit.',
-        ],
+          "Share a path, a puzzle, or a principle. I'll trace the logic, propose a change, and justify each edit."
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Ready to sail the repo',
           'OpenAmer at the helm, arrr',
-          'What be the task, cap\'n?',
+          "What be the task, cap'n?",
           'Anchors aweigh, keyboard ready',
-          'Yo ho! Awaitin\' orders',
+          "Yo ho! Awaitin' orders"
         ],
         bodies: [
-          'Name yer quarry - a bug, a feature, a cursed test - and I\'ll chase it down, matey. Diffs for plunder.',
-          'Point me at the charts (the code) and I\'ll patch the hull, fire the cannons (tests), hoist a clean PR.',
-          'Paste an error or a plan, ye scurvy dog. I\'ll navigate the stack trace and bring back treasure: green tests.',
+          "Name yer quarry - a bug, a feature, a cursed test - and I'll chase it down, matey. Diffs for plunder.",
+          "Point me at the charts (the code) and I'll patch the hull, fire the cannons (tests), hoist a clean PR.",
+          "Paste an error or a plan, ye scurvy dog. I'll navigate the stack trace and bring back treasure: green tests.",
           'Tell me where X marks the spot. I read, edit, and commit with the discipline of a proper crew, arrr.',
-          'Throw me a bug, a repo path, or a wild idea. I\'ll plunder the docs and return with workin\' code.',
-        ],
+          "Throw me a bug, a repo path, or a wild idea. I'll plunder the docs and return with workin' code."
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3166,31 +3236,31 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
           'Hark! OpenAmer standeth ready',
           'What news from thy repository?',
           'The stage is set, the cursor blinks',
-          'Speak, and I shall act',
+          'Speak, and I shall act'
         ],
         bodies: [
-          'Speak thy bug, thy file, thy weary test, and I shall mend it with a scholar\'s hand and honest diff.',
+          "Speak thy bug, thy file, thy weary test, and I shall mend it with a scholar's hand and honest diff.",
           'Name the code that vexeth thee. I shall read, revise, and render a patch most fair and clean.',
-          'Present thy stack trace or thy dream. I\'ll traverse files, run tests, and report in plainest verse.',
+          "Present thy stack trace or thy dream. I'll traverse files, run tests, and report in plainest verse.",
           'Describe thy aim, good sir or madam. Thy branches shall be trimmed, thy bugs cast from the realm.',
-          'A line of intent sufficeth. I read, I edit, I commit - and leave thy history unblemished.',
-        ],
+          'A line of intent sufficeth. I read, I edit, I commit - and leave thy history unblemished.'
+        ]
       },
       surfer: {
         headlines: [
-          'Yo dude, what\'s the task?',
-          'Waves lookin\' clean, ready to code',
-          'Hangin\' ten at the prompt',
+          "Yo dude, what's the task?",
+          "Waves lookin' clean, ready to code",
+          "Hangin' ten at the prompt",
           'Stoked to help, bro',
-          'Tide\'s up, cursor\'s blinking',
+          "Tide's up, cursor's blinking"
         ],
         bodies: [
-          'Drop a file, a bug, a gnarly stack trace - I\'ll ride it out. Clean diffs, green tests, no wipeouts.',
-          'Paste your repo path or the bug that\'s bumming you out. We\'ll paddle in, fix it, paddle out. Easy.',
-          'Tell me the vibe: feature, refactor, hotfix. I\'ll run tests, ship the patch, and keep it mellow, brah.',
+          "Drop a file, a bug, a gnarly stack trace - I'll ride it out. Clean diffs, green tests, no wipeouts.",
+          "Paste your repo path or the bug that's bumming you out. We'll paddle in, fix it, paddle out. Easy.",
+          "Tell me the vibe: feature, refactor, hotfix. I'll run tests, ship the patch, and keep it mellow, brah.",
           'Big bug? Little typo? Whole rewrite? Just point. I handle the code; you chill with the rad commits.',
-          'Name the task and we\'re off. I read, edit, test, and leave a commit smoother than a dawn patrol.',
-        ],
+          "Name the task and we're off. I read, edit, test, and leave a commit smoother than a dawn patrol."
+        ]
       },
       teacher: {
         headlines: [
@@ -3198,15 +3268,15 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
           'What shall we learn today?',
           'Ready to walk you through it',
           'Bring me a question',
-          'Let\'s start with the basics',
+          "Let's start with the basics"
         ],
         bodies: [
-          'Ask about any file, concept, or error. I\'ll explain the why, not just the fix, and show a worked example.',
-          'Paste code to review, a bug to debug, or a concept to unpack. I\'ll guide you step by step.',
-          'Share the problem. I\'ll break it into parts, explain each, and leave you able to solve the next one alone.',
-          'We\'ll read the code together, find the root cause, and build a mental model you can reuse next time.',
-          'Name the topic or paste the snippet. Expect explanations, diagrams in prose, and practice prompts.',
-        ],
+          "Ask about any file, concept, or error. I'll explain the why, not just the fix, and show a worked example.",
+          "Paste code to review, a bug to debug, or a concept to unpack. I'll guide you step by step.",
+          "Share the problem. I'll break it into parts, explain each, and leave you able to solve the next one alone.",
+          "We'll read the code together, find the root cause, and build a mental model you can reuse next time.",
+          'Name the topic or paste the snippet. Expect explanations, diagrams in prose, and practice prompts.'
+        ]
       },
       technical: {
         headlines: [
@@ -3214,48 +3284,48 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
           'Agent loop idle',
           'Ready for dispatch',
           'Stdin open',
-          'Tools initialized',
+          'Tools initialized'
         ],
         bodies: [
           'Provide repo path, failing test, or stack trace. Tools: fs, git, exec, search, patch, http.',
           'Send a prompt to trigger tool calls. Supports multi-file edits, test runs, git ops, and web fetches.',
           'Enter task. I will plan, call tools, verify output. Logs stream inline; diffs returned pre-apply.',
           'Accepts natural language or structured commands. Typical flow: read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Describe the change; I return diffs and test output.',
-        ],
+          'filesystem, terminal, git, browser, search. Describe the change; I return diffs and test output.'
+        ]
       },
       uwu: {
         headlines: [
           'uwu ready to hewp!',
           'openamer-san is wistening',
           '*tiny keyboard sounds*',
-          'wet\'s fix things togedda!',
-          'awaiting yur command!',
+          "wet's fix things togedda!",
+          'awaiting yur command!'
         ],
         bodies: [
-          'paste a buggy fiwe or a goaw~ i\'ll wead, patch, and test, aww with tiny pawprints on the diff owo',
+          "paste a buggy fiwe or a goaw~ i'll wead, patch, and test, aww with tiny pawprints on the diff owo",
           'teww me the task, no matter how smoww~ i pwomise cwean commits and gentwe refactors, nyuu~',
-          'dwop yur ewwor message hewe! i\'ll find the cuwpwit, fix it, and weave a happy test suite behind me owo',
-          'give me a wepo path ow a buggo and i\'ll take cawe of it uwu. gwr at bad code, kind to yu~',
-          'i can wun tests, edit fiwes, and open pwease-wook PRs. just say da wowd, fwend uwu',
-        ],
-      },
+          "dwop yur ewwor message hewe! i'll find the cuwpwit, fix it, and weave a happy test suite behind me owo",
+          "give me a wepo path ow a buggo and i'll take cawe of it uwu. gwr at bad code, kind to yu~",
+          'i can wun tests, edit fiwes, and open pwease-wook PRs. just say da wowd, fwend uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
         'What are we moving today?',
-        'What\'s on your mind?',
+        "What's on your mind?",
         'What should OpenAmer look at?',
         'Where should we start?',
-        'What needs attention?',
+        'What needs attention?'
       ],
       bodies: [
-        'Send a bug, branch, plan, or rough idea. I\'ll inspect the repo and turn it into the next concrete step.',
-        'Bring the code, question, or stuck part. I\'ll read the room before making changes.',
-        'Send the task, failing path, or half-formed plan. I\'ll help turn it into action.',
-        'Bring the problem, goal, or file. I\'ll inspect first and keep the next step concrete.',
-        'Send the context you have. I\'ll help sort it into a plan or a fix.',
-      ],
+        "Send a bug, branch, plan, or rough idea. I'll inspect the repo and turn it into the next concrete step.",
+        "Bring the code, question, or stuck part. I'll read the room before making changes.",
+        "Send the task, failing path, or half-formed plan. I'll help turn it into action.",
+        "Bring the problem, goal, or file. I'll inspect first and keep the next step concrete.",
+        "Send the context you have. I'll help sort it into a plan or a fix."
+      ]
     },
     personaMode: {
       headlines: [
@@ -3263,15 +3333,15 @@ ${mode} ડિફૉલ્ટ રાખવા માટે ખાલી છો�
         'What does ${label} OpenAmer need to see?',
         '${label} mode is ready.',
         'What should ${label} OpenAmer tackle?',
-        'Where should we begin?',
+        'Where should we begin?'
       ],
       bodies: [
-        'Send the task, file, or rough idea. I\'ll use your configured voice and keep the work grounded in this repo.',
-        'Bring the context or the stuck part. I\'ll adapt to your configured personality.',
-        'Send the problem, file, or idea. I\'ll follow the personality you\'ve configured.',
-        'Drop the task here. I\'ll keep the work grounded in the repo.',
-        'Give me the context and I\'ll answer in ${label} mode.',
-      ],
-    },
-  },
+        "Send the task, file, or rough idea. I'll use your configured voice and keep the work grounded in this repo.",
+        "Bring the context or the stuck part. I'll adapt to your configured personality.",
+        "Send the problem, file, or idea. I'll follow the personality you've configured.",
+        "Drop the task here. I'll keep the work grounded in the repo.",
+        "Give me the context and I'll answer in ${label} mode."
+      ]
+    }
+  }
 })

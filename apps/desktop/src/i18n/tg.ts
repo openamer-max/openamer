@@ -24,7 +24,7 @@ export const tg = defineLocale({
       noSpeechDetected: 'Гуфтор ошкор нашуд',
       playbackFailed: 'Пахши овоз ноком шуд',
       recordingFailed: 'Сабти овоз ноком шуд',
-      transcriptionFailed: 'Табдили гуфтор ба матн ноком шуд',
+      transcriptionFailed: 'Табдили гуфтор ба матн ноком шуд'
     },
     native: {
       approvalTitle: 'Тасдиқ лозим аст',
@@ -37,7 +37,7 @@ export const tg = defineLocale({
       turnErrorTitle: 'Навишти кор ноком шуд',
       backgroundDoneTitle: 'Вазифаи фонӣ анҷом ёфт',
       backgroundFailedTitle: 'Вазифаи фонӣ ноком шуд',
-      creditsTitle: 'Кредитҳо',
+      creditsTitle: 'Кредитҳо'
     },
     region: 'Огоҳиномаҳо',
     hide: 'Пинҳон кардан',
@@ -49,22 +49,25 @@ export const tg = defineLocale({
     copyDetail: 'Нусхабардории тафсилот',
     copyDetailFailed: 'Тафсилоти огоҳинома нусхабардорӣ нашуд',
     backendOutOfDateTitle: 'Қисми серверӣ кӯҳна шудааст',
-    backendOutOfDateMessage: 'Қисми серверии OpenAmer аз ин сохти барномаи мизи корӣ кӯҳнатар аст ва метавонад нодуруст кор кунад. Барои мувофиқ кардани онҳо навсозӣ кунед.',
+    backendOutOfDateMessage:
+      'Қисми серверии OpenAmer аз ин сохти барномаи мизи корӣ кӯҳнатар аст ва метавонад нодуруст кор кунад. Барои мувофиқ кардани онҳо навсозӣ кунед.',
     installMethodUnsupportedTitle: 'Усули насб дастгирӣ намешавад',
     updateOpenAmer: 'Навсозии OpenAmer',
     updateReadyTitle: 'Навсозӣ омода аст',
     updateReadyMessage: count => `${count} тағйироти нав${count === 1 ? '' : 's'} дастрас аст.`,
-    seeWhatsNew: "Навигариҳоро бинед",
+    seeWhatsNew: 'Навигариҳоро бинед',
     errors: {
       elevenLabsNeedsKey: 'Барои табдили нутқ ба матн дар Илевенлабс ELEVENLABS_API_KEY лозим аст.',
       elevenLabsRejectedKey: 'Илевенлабс калиди API-ро рад кард (401).',
       gatewayAuthFailed: 'Санҷиши аслияти дарвоза ноком шуд — калиди API-и серверро санҷед.',
-      methodNotAllowed: 'Хидмати пасзаминаи барномаи мизи корӣ ин дархостро рад кард (405: усул иҷозат дода нашудааст). OpenAmer-ро аз нав оғоз кунед.',
+      methodNotAllowed:
+        'Хидмати пасзаминаи барномаи мизи корӣ ин дархостро рад кард (405: усул иҷозат дода нашудааст). OpenAmer-ро аз нав оғоз кунед.',
       microphonePermission: 'Иҷозати истифодаи микрофон рад шуд.',
       openaiRejectedApiKey: 'ОпенЭйАй калиди API-ро рад кард.',
       openaiRejectedApiKeyWithStatus: status => `ОпенЭйАй калиди API-ро рад кард (${status} калиди API нодуруст аст).`,
-      openaiTtsNeedsKey: 'Барои табдили матн ба гуфтор дар ОпенЭйАй калиди ОпенЭйАй барои абзорҳои овозӣ ё калиди API-и ОпенЭйАй лозим аст.',
-    },
+      openaiTtsNeedsKey:
+        'Барои табдили матн ба гуфтор дар ОпенЭйАй калиди ОпенЭйАй барои абзорҳои овозӣ ё калиди API-и ОпенЭйАй лозим аст.'
+    }
   },
   billingBlock: {
     titleOpenamer: 'Кредитҳои OpenAmer тамом шуданд',
@@ -72,7 +75,7 @@ export const tg = defineLocale({
     openBilling: 'Кушидани ҳисоб',
     addCredits: 'Кредит илова кардан',
     dismiss: 'Пӯшидан',
-    titleProvider: provider => `Эътибор тамом шуд — ${provider}`,
+    titleProvider: provider => `Эътибор тамом шуд — ${provider}`
   },
   titlebar: {
     hideSidebar: 'Панели бокӯ пинҳон кардан',
@@ -89,7 +92,7 @@ export const tg = defineLocale({
     openStarmap: 'Кушодни графи хотира',
     openKeybinds: 'Миёбӣҳои клавиатура',
     layoutEditor: 'Таҳриргари машқул',
-    layoutEditorTitle: 'Таҳриргари машқул — ⌘-click машқулро аз нав мегузорад',
+    layoutEditorTitle: 'Таҳриргари машқул — ⌘-click машқулро аз нав мегузорад'
   },
   keybinds: {
     set: 'Танҳо кардан',
@@ -98,7 +101,7 @@ export const tg = defineLocale({
       profiles: 'Профилҳо',
       session: 'Сессия',
       navigation: 'Роҳнавигатсия',
-      view: 'Намоиш',
+      view: 'Намоиш'
     },
     actions: {
       'keybinds.openPanel': 'Кушодани тугмаҳои миёнагии устуворӣ',
@@ -177,7 +180,7 @@ export const tg = defineLocale({
       'composer.slash': 'Палитраи фармонҳои слэш',
       'composer.help': 'Ёрии фаврӣ',
       'composer.history': 'Гузариш байни равзанаи поп-ап ва таърих',
-      'composer.cancel': 'Равзанаи поп-апро пӯшед · иҷроро бекор кунед',
+      'composer.cancel': 'Равзанаи поп-апро пӯшед · иҷроро бекор кунед'
     },
     title: 'Миёбӣҳои клавиатура',
     search: 'Ҷустуҷӯи миёбӣҳо…',
@@ -186,7 +189,7 @@ export const tg = defineLocale({
     resetAll: 'Ҳамаиро аз нав кардан',
     pressKey: 'Клавишро бишӯед…',
     subtitle: open => `Барои тағйир додани миёнбур онро пахш кунед · ${open} ин лавҳаро боз мекушояд.`,
-    conflictWith: label => `Ҳамчунин ба «${label}» таъин шудааст`,
+    conflictWith: label => `Ҳамчунин ба «${label}» таъин шудааст`
   },
   settings: {
     plugins: {
@@ -194,10 +197,11 @@ export const tg = defineLocale({
       kinds: {
         bundled: 'ҳамроҳ',
         disk: 'дар диск',
-        runtime: 'вақти иҷро',
+        runtime: 'вақти иҷро'
       },
       title: 'Васлкунакҳои мизи корӣ',
-      blurb: 'Васеъкуниҳои интерфейс, ки ба ин барнома бор шудаанд — ҳамроҳи барнома оварда шудаанд ё ба ҷузвдони васлкунакҳои мизи корӣ гузошта шудаанд (аз ҷумла онҳое, ки OpenAmer менависад). Ғайрифаъолкунӣ васлкунакро фавран аз хотира хориҷ мекунад ва пас аз бозоғозӣ низ боқӣ мемонад.',
+      blurb:
+        'Васеъкуниҳои интерфейс, ки ба ин барнома бор шудаанд — ҳамроҳи барнома оварда шудаанд ё ба ҷузвдони васлкунакҳои мизи корӣ гузошта шудаанд (аз ҷумла онҳое, ки OpenAmer менависад). Ғайрифаъолкунӣ васлкунакро фавран аз хотира хориҷ мекунад ва пас аз бозоғозӣ низ боқӣ мемонад.',
       count: n => `${n} насб шудааст`,
       openFolder: 'Кушодани ҷузвдони васлкунакҳо',
       rescan: 'Бозсканкунӣ',
@@ -205,52 +209,55 @@ export const tg = defineLocale({
       enable: 'Фаъол кардан',
       disable: 'Ғайрифаъол кардан',
       failed: 'ноком шуд',
-      manage: 'Идоракунии плагинҳои агент',
+      manage: 'Идоракунии плагинҳои агент'
     },
     notifications: {
       title: 'Огоҳиҳо',
-      intro: 'Огоҳиҳои миқдории дастгирии компютер, аз хабари дохили барнома ҷудо. Инҳо маҳалдӣ мебошанд — ҳар компютер танзими худро дорад.',
+      intro:
+        'Огоҳиҳои миқдории дастгирии компютер, аз хабари дохили барнома ҷудо. Инҳо маҳалдӣ мебошанд — ҳар компютер танзими худро дорад.',
       enableAll: 'Огоҳиҳоро фаъол кун',
       enableAllDesc: 'Ҳолати асосӣ. Инро хомӯш кунед, то ҳамаи огоҳиҳои зериро сӯ шувед.',
       focusedHint: 'Огоҳиҳои анҷоми кор танҳо вақте пайдо мешаванд, ки OpenAmer дар паси ҳолат аст.',
       kinds: {
         approval: {
           label: 'Тасдиқ лозим аст',
-          description: 'Фармон мунтазири тасдиқ ё радкунии шумост.',
+          description: 'Фармон мунтазири тасдиқ ё радкунии шумост.'
         },
         input: {
           label: 'Вуруд лозим аст',
-          description: 'OpenAmer савол кард ё ба парол ё сир ниёб кард.',
+          description: 'OpenAmer савол кард ё ба парол ё сир ниёб кард.'
         },
         turnDone: {
           label: 'Ҷавоб тайё аст',
-          description: 'Навбат вақте ба итмом расид, ки OpenAmer дар паси ҳолат буд.',
+          description: 'Навбат вақте ба итмом расид, ки OpenAmer дар паси ҳолат буд.'
         },
         turnError: {
           label: 'Навбат ноком шуд',
-          description: 'Навбат бо хато ба итмом расид.',
+          description: 'Навбат бо хато ба итмом расид.'
         },
         backgroundDone: {
           label: 'Вазифаи фонӣ ба итмом расід',
-          description: 'Фармони терминал дар паси ҳолат иҷро шуд.',
+          description: 'Фармони терминал дар паси ҳолат иҷро шуд.'
         },
         credits: {
           label: 'Огоҳиҳои кредит',
-          description: 'Дастрасӣ ба қарз боздошта ё барқарор мешавад.',
-        },
+          description: 'Дастрасӣ ба қарз боздошта ё барқарор мешавад.'
+        }
       },
       test: 'Фиристодани огоҳиномаи санҷишӣ',
       testTitle: 'OpenAmer',
       testBody: 'Огоҳиҳо кор мекунанд.',
-      testSent: 'Санҷиш фиристода шуд. Агар чизе намоён нашавад, иҷозатҳои огоҳии низоми амалкунанда ва ҳолати «Тамаркуз» ё «Монеъ нашавед»-ро санҷед.',
+      testSent:
+        'Санҷиш фиристода шуд. Агар чизе намоён нашавад, иҷозатҳои огоҳии низоми амалкунанда ва ҳолати «Тамаркуз» ё «Монеъ нашавед»-ро санҷед.',
       testUnsupported: 'Ин низом огоҳиҳои дохилиро дастгирӣ намекунад.',
       completionSoundTitle: 'Садои анҷом',
       completionSoundDesc: 'Ҳангоми анҷоми навбати агент садо медиҳад. Оҳанги омодаро интихоб карда, ин ҷо гӯш кунед.',
-      completionSoundPreview: 'Пешшунавӣ',
+      completionSoundPreview: 'Пешшунавӣ'
     },
     appearance: {
       embedsTitle: 'Дастгириии байни хатлар',
-      embedsDesc: 'Пеш намудҳои пурра аз сайтҳои беромӣ (YouTube, X, …) бор мешаванд. Дар ҳолати «Пурсиш» то ҳар якеро иҷозат надиҳед, ҷойи он нишона ишода мешавад; «Ҳамиша» онҳоро худкор бор мекунад; «Хомӯш» танҳо истинодҳоро нишон медиҳад.',
+      embedsDesc:
+        'Пеш намудҳои пурра аз сайтҳои беромӣ (YouTube, X, …) бор мешаванд. Дар ҳолати «Пурсиш» то ҳар якеро иҷозат надиҳед, ҷойи он нишона ишода мешавад; «Ҳамиша» онҳоро худкор бор мекунад; «Хомӯш» танҳо истинодҳоро нишон медиҳад.',
       embedsAsk: 'Пурсиш',
       embedsAlways: 'Ҳамиша',
       embedsOff: 'Хомӯш',
@@ -261,7 +268,8 @@ export const tg = defineLocale({
       themeTitle: 'Ранг',
       themeDesc: 'Тангафаҳҳои танҳои компютер. Ҳолати интихобшуда болои он татбиқ дода мешавад.',
       installTitle: 'Насб аз VS Code',
-      installDesc: 'ID-и афзунчаи Marketplace-ро часӣш кун (масалан dracula-theme.theme-dracula) то рангчашмаи онро ба тангафаҳи компютер табдил деҳ.',
+      installDesc:
+        'ID-и афзунчаи Marketplace-ро часӣш кун (масалан dracula-theme.theme-dracula) то рангчашмаи онро ба тангафаҳи компютер табдил деҳ.',
       installButton: 'Насб',
       installing: 'Насб карда истода…',
       installError: 'Он рангро насб кардан нашуд.',
@@ -269,8 +277,10 @@ export const tg = defineLocale({
       importedBadge: 'Импорт шуд',
       pet: {
         title: 'Сӣғол',
-        intro: 'Маскоти ҳавоӣ-ҳаракатдори petdexро қабул кунед, ки болои барнома шиш мешавад ва ба амалиёти OpenAmer ҳавоия медиҳад — ҳангоми иҷрои абзор давидан, дар муваффақият шодан ва дар хато норӯҳ кардан.',
-        restartHint: 'Ҳайвонотҳо ба сарӯҳои нав ниёз доранд — барномаи ҷорӣ пеш аз илова шудани ин имконият оғоз шудааст. OpenAmer-ро пӯшӯд ва дубора кушода, ба ин саҳифа баръакс ҳараред.',
+        intro:
+          'Маскоти ҳавоӣ-ҳаракатдори petdexро қабул кунед, ки болои барнома шиш мешавад ва ба амалиёти OpenAmer ҳавоия медиҳад — ҳангоми иҷрои абзор давидан, дар муваффақият шодан ва дар хато норӯҳ кардан.',
+        restartHint:
+          'Ҳайвонотҳо ба сарӯҳои нав ниёз доранд — барномаи ҷорӣ пеш аз илова шудани ин имконият оғоз шудааст. OpenAmer-ро пӯшӯд ва дубора кушода, ба ин саҳифа баръакс ҳараред.',
         on: 'Бол',
         off: 'Хом',
         scaleTitle: 'Андоза',
@@ -280,7 +290,8 @@ export const tg = defineLocale({
         chooseTitle: 'Ҳайвонот интихоб кунед',
         chooseDesc: 'Интихоби якто онро насб мекунад (агар зарур бошад) ва фаъол мӯҳамм аст.',
         searchPlaceholder: 'Ҳайвонотҳоро ҷуёш кунед…',
-        unreachable: 'Галереяи petdex-ро дастгир кардан мумкин нест. Пайвасти худро тафтиш кунед ва ин саҳифаро дубора кушод.',
+        unreachable:
+          'Галереяи petdex-ро дастгир кардан мумкин нест. Пайвасти худро тафтиш кунед ва ин саҳифаро дубора кушод.',
         installedTag: 'Насбшуда',
         generatedTag: 'Сохташуда',
         deleteBody: 'Ин ҳайвонотро ба ҳамеша нест мекунад — дубора онро насб кардан мумкин нест.',
@@ -302,16 +313,18 @@ export const tg = defineLocale({
         renameFailed: slug => `Натавонист ${slug}-ро номдиҳӣ кунад`,
         exportFailed: slug => `Натавонист ${slug}-ро содир кунад`,
         turnOnFailed: 'Натавонист ҳайвони хонагиро фаъол кунад.',
-        turnOffFailed: 'Натавонист ҳайвони хонагиро хомӯш кунад.',
+        turnOffFailed: 'Натавонист ҳайвони хонагиро хомӯш кунад.'
       },
       title: 'Намуди зоҳирӣ',
-      intro: 'Инҳо танҳо танзимоти намоиши мизи корӣ мебошанд. Реҷим дурахшониро назорат мекунад; мавзуъ палитраи аксент ва услуби сатҳи чатро назорат мекунад.',
+      intro:
+        'Инҳо танҳо танзимоти намоиши мизи корӣ мебошанд. Реҷим дурахшониро назорат мекунад; мавзуъ палитраи аксент ва услуби сатҳи чатро назорат мекунад.',
       colorMode: 'Реҷаи ранг',
       colorModeDesc: 'Реҷаи собит choose кунед ё ба OpenAmer иҷоза диҳед, ки танзимоти системаи шуморо пайгирӣ кунад.',
       toolViewTitle: 'Намоиши даъвати абзор',
       toolViewDesc: 'Маҳсулот борҳои хоми абзорро пинҳон мекунад; Техникӣ воридот/вориҷоти пурраро нишон медиҳад.',
       uiScaleTitle: 'Миқёси UI',
-      uiScaleDesc: (percent: number) => `Матн ва назоратчиёнро дар тамоми замият миқёс мекунад. Cmd/Ctrl бо +, - ва 0 низ кор мекунад. Ҳоло: ${percent}%.`,
+      uiScaleDesc: (percent: number) =>
+        `Матн ва назоратчиёнро дар тамоми замият миқёс мекунад. Cmd/Ctrl бо +, - ва 0 низ кор мекунад. Ҳоло: ${percent}%.`,
       translucencyTitle: 'Шаффофияти тиреза',
       translucencyDesc: 'Мизи кории худро аз тавассути тамоми тиреза бинед. Танҳо барои macOS ва Windows.',
       backdropTitle: 'Заминаи чат',
@@ -319,7 +332,7 @@ export const tg = defineLocale({
       embedsReset: (count: number) => `Барқароркунии ${count} иҷозат аст ${count === 1 ? 'service' : 'services'}`,
       themeProfileNote: profile => `Барои профили ${profile} захира шуд — ҳар як профил мавзуи худро нигоҳ медорад.`,
       installPlaceholder: 'ношир.васеъшавӣ',
-      installed: name => `“${name}” насб шуд.`,
+      installed: name => `“${name}” насб шуд.`
     },
     config: {
       none: 'Ҳеҷ',
@@ -335,7 +348,8 @@ export const tg = defineLocale({
       imported: 'Конфигурация ворид карда шуд',
       invalidJson: 'JSON-и конфигурация нодуруст аст',
       keepAwakeTitle: 'Компютерро бедор ҳол нигоҳ доред',
-      keepAwakeDesc: 'Компютерро аз хӯлӣ баромадан боздоред, то корҳои дароз ва шабонагӣ давом ёбанд. Нури экран метавонад кам шавад.',
+      keepAwakeDesc:
+        'Компютерро аз хӯлӣ баромадан боздоред, то корҳои дароз ва шабонагӣ давом ёбанд. Нури экран метавонад кам шавад.'
     },
     credentials: {
       pasteKey: 'Ключро гузоштан',
@@ -345,7 +359,7 @@ export const tg = defineLocale({
       remove: 'Ҳазф кардан',
       getKey: 'Ключ гирифтан',
       saving: 'Сохтшаванда',
-      pasteLabelKey: label => `Чоспидани калиди ${label}`,
+      pasteLabelKey: label => `Чоспидани калиди ${label}`
     },
     envActions: {
       credentialActions: 'Амалиёти идоракунонӣ',
@@ -356,7 +370,7 @@ export const tg = defineLocale({
       replace: 'Иваз кардан',
       set: 'Таъин кардан',
       clear: 'Тоза кардан',
-      actionsFor: label => `Амалҳо барои ${label}`,
+      actionsFor: label => `Амалҳо барои ${label}`
     },
     gateway: {
       loading: 'Бордиқшани танзимоти шлюз...',
@@ -364,26 +378,33 @@ export const tg = defineLocale({
       unavailableDesc: 'Кӯпӯрӣ IPC-и барномаи компютерӣ танзимоти шлюз-ро пеш раҳ намекунад.',
       title: 'Пайвасти шлюз',
       envOverride: 'Таҳоитиҳи муҳит',
-      intro: 'OpenAmer Desktop аз ҳаққ тоғики шлюзи маҳалӣ худро оғоз мекунад. Шлюзи дурро истифода баред, агар мехоҳед ин барнома OpenAmer-и корӣ дар як мошин ё дар паси проксии таъминшударо идора кунад. Профили зериро интихоб кунед, то шлюзи дури мустақила ба он дода шавад.',
+      intro:
+        'OpenAmer Desktop аз ҳаққ тоғики шлюзи маҳалӣ худро оғоз мекунад. Шлюзи дурро истифода баред, агар мехоҳед ин барнома OpenAmer-и корӣ дар як мошин ё дар паси проксии таъминшударо идора кунад. Профили зериро интихоб кунед, то шлюзи дури мустақила ба он дода шавад.',
       appliesTo: 'Татбиқ мешавад ба',
       allProfiles: 'Ҳамаи профилҳо',
       defaultConnection: 'Пайвасти пешфарз барои ҳамаи профилҳое, ки таҳоитиҳи мустақила надоранд.',
       envOverrideTitle: 'Таҳоитиҳҳои муҳит ин ҷойи корӣ ин барномаи компютерӣ-ро идора мекунанд.',
-      envOverrideDesc: 'OPENAMER_DESKTOP_REMOTE_URL ва OPENAMER_DESKTOP_REMOTE_TOKEN-ро бекор созед, то танзими ҳифзшудаи зериро истифода баред.',
+      envOverrideDesc:
+        'OPENAMER_DESKTOP_REMOTE_URL ва OPENAMER_DESKTOP_REMOTE_TOKEN-ро бекор созед, то танзими ҳифзшудаи зериро истифода баред.',
       signOut: 'Хуҷоз аз ҳисоб',
       authTitle: 'Идентификация',
-      authSignedInPassword: 'Ин шлюз аз номи корбар ва парол истифода мебарад. Шумо ворид шудаи��; машғуллат ба таври автоматӣ нав карда мешавад.',
-      authSignedInOauth: 'Ин шлюз аз OAuth истифода мебарад. Шумо ворид шудаид; машғуллат ба таври автоматӣ нав карда мешавад.',
-      authNeedsPassword: 'Ин шлюз аз номи корбар ва парол истифода мебарад. Барои додан иҷоза ба ин барномаи десктопӣ воред шавед.',
+      authSignedInPassword:
+        'Ин шлюз аз номи корбар ва парол истифода мебарад. Шумо ворид шудаи��; машғуллат ба таври автоматӣ нав карда мешавад.',
+      authSignedInOauth:
+        'Ин шлюз аз OAuth истифода мебарад. Шумо ворид шудаид; машғуллат ба таври автоматӣ нав карда мешавад.',
+      authNeedsPassword:
+        'Ин шлюз аз номи корбар ва парол истифода мебарад. Барои додан иҷоза ба ин барномаи десктопӣ воред шавед.',
       tokenTitle: 'Нишонаи машғуллат',
-      tokenDesc: 'Нишонаи машғуллати панели идорасозӣ, ки барои дастёбии REST ва WebSocket истифода мешавад. Холӣ бир харо ёи дастгирӣ нашавед, то нишонаи сагташударо истифода баред.',
+      tokenDesc:
+        'Нишонаи машғуллати панели идорасозӣ, ки барои дастёбии REST ва WebSocket истифода мешавад. Холӣ бир харо ёи дастгирӣ нашавед, то нишонаи сагташударо истифода баред.',
       savedToken: 'сагташуда',
       pasteSessionToken: 'Нишонаи машғуллатро часб кун',
       testRemote: 'Санҷиши шлюзи дур',
       saveForRestart: 'Барои оғози навбатӣ нигоҳ доштан',
       saveAndReconnect: 'Нигоҳ доштан ва дубора пайваст шудан',
       diagnostics: 'Диагностика',
-      diagnosticsDesc: '`desktop.log`-ро дар муҳарриши файлҳоятон нишон деҳ — ин ҳангоми муасиса нашудани шлюз муфид аст.',
+      diagnosticsDesc:
+        '`desktop.log`-ро дар муҳарриши файлҳоятон нишон деҳ — ин ҳангоми муасиса нашудани шлюз муфид аст.',
       openLogs: 'Кушодани логоҳҳо',
       incompleteTitle: 'Шлюзи дур нопурра аст',
       incompleteSignIn: 'Пеш аз гузариш ба шлюзи дур, URL-и дурро воред ва хуҷоз шавед.',
@@ -393,7 +414,7 @@ export const tg = defineLocale({
       cloudNoAgents: {
         before: 'Дар ин ҳисоб ягон агент ёфт нашууд. Яке дар',
         linkText: 'портали OpenAmer созед',
-        after: ', сипас навсозӣ кунед.',
+        after: ', сипас навсозӣ кунед.'
       },
       cloudRefresh: 'Навсозӣ',
       cloudConnect: 'Пайваст кардан',
@@ -407,20 +428,25 @@ export const tg = defineLocale({
       cloudConnectedPill: 'Пайваст шуд',
       cloudAgentProvisioning: 'Таъмин кардан…',
       remoteUrlTitle: 'URL-и масофавӣ',
-      remoteUrlDesc: 'URL-и асосӣ барои back-end-и дастгоҳи масофавӣ. Префиксҳои роҳ ҳам дастгирӣ мешаванд, масалан /openamer.',
+      remoteUrlDesc:
+        'URL-и асосӣ барои back-end-и дастгоҳи масофавӣ. Префиксҳои роҳ ҳам дастгирӣ мешаванд, масалан /openamer.',
       probing: 'Санҷиши он ки ин дарвоза чӣ гуна муаллифӣ мекунад…',
-      probeError: 'То ҳозир ин дарвоза дастгирӣ нашуд. URL-ро санҷиш кунед — усули муаллифӣ пас аз ҷавоб додан он мешавад.',
+      probeError:
+        'То ҳозир ин дарвоза дастгирӣ нашуд. URL-ро санҷиш кунед — усули муаллифӣ пас аз ҷавоб додан он мешавад.',
       signedIn: 'Ворид шуд',
       signIn: 'Воридшавӣ',
-      sshErrNotInstalled: 'OpenAmer дар хости дур нас гузошта нашудааст. Онро дар он ҷойгир кун (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) ё роҳи OpenAmer-ро муайян кунед.',
-      sshErrPlatform: 'Платформаи дур дастгирӣ намешавад. Режими SSH-и OpenAmer Desktop дар хости дур Linux, macOS ва Windows-ро дастгирӣ мекунад.',
+      sshErrNotInstalled:
+        'OpenAmer дар хости дур нас гузошта нашудааст. Онро дар он ҷойгир кун (curl -fsSL https://github.com/openamer/openamer/raw/main/scripts/install.sh | sh) ё роҳи OpenAmer-ро муайян кунед.',
+      sshErrPlatform:
+        'Платформаи дур дастгирӣ намешавад. Режими SSH-и OpenAmer Desktop дар хости дур Linux, macOS ва Windows-ро дастгирӣ мекунад.',
       sshErrTimeout: 'Пайвасти SSH аз вақт гузашт. Ҳост метавонад дастгирӣ нашавад ё хоб бошад.',
       sshErrUpdateRequired: 'Пеш аз пайвастшавӣ бо Desktop SSH, OpenAmer-ро дар хости дур аз нав бахуд гиред.',
       sshErrUnknown: 'Пайвастшавӣ ба SSH ноком буд.',
       enterUrlFirst: 'Аввал URL-и дур сервер воред.',
       restartingTitle: 'Пайвасти шлюз аз нав тасдиқ мешавад',
       savedTitle: 'Танзимоти шлюз саҳл шуд',
-      restartingMessage: 'OpenAmer Desktop бо танзимоти саҳлшуда дубора пайваст мешавад — панели тавсиянӣ кушода мемонанд.',
+      restartingMessage:
+        'OpenAmer Desktop бо танзимоти саҳлшуда дубора пайваст мешавад — панели тавсиянӣ кушода мемонанд.',
       savedMessage: 'Барои тасдиқи навбатӣ саҳл шуд.',
       reachableTitle: 'Шлюзи дур дастрас аст',
       signedOutTitle: 'Аз ҳисоб баромад',
@@ -432,7 +458,8 @@ export const tg = defineLocale({
       applyFailed: 'Татбиқи танзимоти шлюз мумкин нашуд',
       saveFailed: 'Саҳл кардани танзимоти шлюз мумкин нашуд',
       sshTitle: 'Пайвастшавӣ тавассути SSH',
-      sshDesc: 'OpenAmer дар сервери дур тавассути SSH оғоз мешавад ва ба ин замина интиқол дода мешавад — оғоз кардан ё аз худ сар кардан лозим нест. Дастрасии кормандаи SSH ба сервер зарур аст.',
+      sshDesc:
+        'OpenAmer дар сервери дур тавассути SSH оғоз мешавад ва ба ин замина интиқол дода мешавад — оғоз кардан ё аз худ сар кардан лозим нест. Дастрасии кормандаи SSH ба сервер зарур аст.',
       sshTrustHint: 'Калиди аввалии сервер бовардо ва мустақим шудааст; тағйироти дастӣ баъдӣ қабул карда намешаванд.',
       sshHostTitle: 'Сервер',
       sshHostDesc: 'user@host, ё иқтибоси Сервер аз ~/.ssh/config.',
@@ -455,19 +482,24 @@ export const tg = defineLocale({
       sshButtonsHint: 'Сақташ дар оғози нав амал мешавад. Пайвастӣ ҳоло аз нав пайваст мешавад.',
       sshIncompleteHost: 'Пеш аз пайвастӣ мизбони SSH-ро ворид кунед.',
       sshErrUnreachable: 'Пайвастӣ ба он мизбон бо SSH мумкин нашуд. Мизбон, порт ва шабакаи худро санҷиш кунед.',
-      sshErrAuth: 'Аутентификатсияи SSH ноком шуд. Калиди худро ба ssh-agent бор кунед (ssh-add) ё IdentityFile-ро дар ~/.ssh/config танъим кунед — OpenAmer ssh-ро бе ҳамкорӣ иҷро мекунад.',
-      sshErrHostKey: 'Калиди мизбон аз замине ки шу ба шуда тағйир ёфтааст. Инро тасдиқ кунед, сипас ssh-keygen -R <host>-ро иҷро кунед ва дубора пайваст шавед.',
-      profileConnection: profile => `Пайвастшавӣ танҳо вақте истифода мешавад, ки “${profile}” профили фаъол аст. Барои бекор кардани он, «Истифодаи шлюзи стандартӣ»-ро интихоб кунед.`,
+      sshErrAuth:
+        'Аутентификатсияи SSH ноком шуд. Калиди худро ба ssh-agent бор кунед (ssh-add) ё IdentityFile-ро дар ~/.ssh/config танъим кунед — OpenAmer ssh-ро бе ҳамкорӣ иҷро мекунад.',
+      sshErrHostKey:
+        'Калиди мизбон аз замине ки шу ба шуда тағйир ёфтааст. Инро тасдиқ кунед, сипас ssh-keygen -R <host>-ро иҷро кунед ва дубора пайваст шавед.',
+      profileConnection: profile =>
+        `Пайвастшавӣ танҳо вақте истифода мешавад, ки “${profile}” профили фаъол аст. Барои бекор кардани он, «Истифодаи шлюзи стандартӣ»-ро интихоб кунед.`,
       modeTitle: 'Реҷаи пайвастшавӣ',
       localTitle: 'Шлюзи маҳаллӣ',
       localDesc: 'Шурӯи OpenAmer backend-и хусусӣ дар localhost. Ин танзимоти стандартӣ аст ва офлайн кор мекунад.',
       inheritTitle: 'Истифодаи шлюзи стандартӣ',
-      inheritDesc: "Бекор кардани танзимоти ин профил ва истифодаи пайвасти стандартӣ.",
+      inheritDesc: 'Бекор кардани танзимоти ин профил ва истифодаи пайвасти стандартӣ.',
       remoteTitle: 'Шлюзи дур',
       remoteDesc: 'Пайваст кардани ин пустуи мизи корӣ ба OpenAmer backend-и дур.',
-      remoteAuthHint: 'Шлюзҳои мизондшуда OAuth ё ном ва паролро истифода мекунанд; шлюзҳои худсоз метавонанд токени сессияро истифода баранд.',
+      remoteAuthHint:
+        'Шлюзҳои мизондшуда OAuth ё ном ва паролро истифода мекунанд; шлюзҳои худсоз метавонанд токени сессияро истифода баранд.',
       cloudTitle: 'OpenAmer Абр',
-      cloudDesc: 'Як бор ба OpenAmer Cloud ворид шавед ва аз агентҳои ҳисоби худ интихоб кунед — ягон URL барои чоспидан лозим нест.',
+      cloudDesc:
+        'Як бор ба OpenAmer Cloud ворид шавед ва аз агентҳои ҳисоби худ интихоб кунед — ягон URL барои чоспидан лозим нест.',
       cloudSignInTitle: 'OpenAmer Абр',
       cloudSignIn: 'Ворид шудан ба OpenAmer Cloud',
       cloudSignedIn: 'Ба OpenAmer Cloud ворид шудаед',
@@ -482,15 +514,16 @@ export const tg = defineLocale({
       cloudConnectedTo: name => `Ба ${name} пайваст шуд.`,
       cloudStatusLabel: status => `Ҳолат: ${status}`,
       signInWith: provider => `Бо ${provider} ворид шавед`,
-      authNeedsOauth: provider => `Ин шлюз OAuth-ро истифода мебарад. Барои иҷозат додани ин барномаи мизи корӣ бо ${provider} ворид шавед.`,
+      authNeedsOauth: provider =>
+        `Ин шлюз OAuth-ро истифода мебарад. Барои иҷозат додани ин барномаи мизи корӣ бо ${provider} ворид шавед.`,
       existingToken: value => `Токени мавҷуда ${value}`,
       connectedTo: (baseUrl, version) => `Ба ${baseUrl}${version ? ` · OpenAmer ${version}` : ''} пайваст шуд`,
-      sshReachable: (host, platform) => `Дастрас: ${host} (${platform}) — OpenAmer ёфт шуд`,
+      sshReachable: (host, platform) => `Дастрас: ${host} (${platform}) — OpenAmer ёфт шуд`
     },
     keys: {
       loading: 'Клитҳои API ва иттилоотномаҳо дар баргирӣ...',
       failedLoad: 'Клитҳои API аз бор кардани сӯхфт буданд',
-      empty: 'Дар ин категория ҳанӯз чӣзи танзим нашудааст.',
+      empty: 'Дар ин категория ҳанӯз чӣзи танзим нашудааст.'
     },
     mcp: {
       loading: 'Серверҳои MCP дар баргирӣ...',
@@ -542,7 +575,8 @@ export const tg = defineLocale({
       catalogInstallFailed: name => `Насби ${name} ноком шуд`,
       catalogEnvPrompt: name => `${name} маълумоти воридшавӣ талаб мекунад`,
       catalogEnvRequired: 'Пеш аз насб, қиматҳои зарурӣро пур кунед.',
-      capabilitySummary: (tools, prompts, resources) => `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} фаъол аст`,
+      capabilitySummary: (tools, prompts, resources) =>
+        `${[`${tools} tools`, ...(prompts ? [`${prompts} prompts`] : []), ...(resources ? [`${resources} resources`] : [])].join(', ')} фаъол аст`,
       statusConnecting: 'Пайваст шуда истодааст…',
       statusNeedsAuth: 'Тасдиқи ҳувият лозим аст',
       statusError: 'Хатогӣ',
@@ -555,7 +589,7 @@ export const tg = defineLocale({
       unsavedConnect: 'Захора нашуд — барои пайваст шудан mcp.json-ро захира кунед.',
       enableTool: tool => `Фаъол кардани ${tool}`,
       disableTool: tool => `Хомӯш кардани ${tool}`,
-      noOutput: 'Ҳанӯз натиҷае нест.',
+      noOutput: 'Ҳанӯз натиҷае нест.'
     },
     model: {
       model: 'Модел',
@@ -566,7 +600,8 @@ export const tg = defineLocale({
       defaultsFailed: 'Пешфартҳои моделро нигоҳ кардан нашуд',
       auxiliaryTitle: 'Моделҳои ёрмандӣ',
       resetAllToMain: 'Ҳамаро ба асосӣ баръакс кун',
-      auxiliaryDesc: 'Вазифаҳои ёрмандӣ аз рӯи модели асосӣ иҷро мешаванд. Ба ҳар як вазифа модели аз ҷудошуда таъйин намоед, то ба ҳадл баръакс шавад.',
+      auxiliaryDesc:
+        'Вазифаҳои ёрмандӣ аз рӯи модели асосӣ иҷро мешаванд. Ба ҳар як вазифа модели аз ҷудошуда таъйин намоед, то ба ҳадл баръакс шавад.',
       setToMain: 'Ба асосӣ таъйин кардан',
       change: 'Тағйир додан',
       autoUseMain: 'худкор · модели асосӣ истифода шавад',
@@ -577,45 +612,47 @@ export const tg = defineLocale({
       tasks: {
         vision: {
           label: 'Рӯй',
-          hint: 'Таҳлили тасвир',
+          hint: 'Таҳлили тасвир'
         },
         web_extract: {
           label: 'Маълумоти веб',
-          hint: 'Чамъоварии саҳифа',
+          hint: 'Чамъоварии саҳифа'
         },
         compression: {
           label: 'Фишур',
-          hint: 'Фишурдани контекст',
+          hint: 'Фишурдани контекст'
         },
         skills_hub: {
           label: 'Маркази малаҳиятҳо',
-          hint: 'Ҷоисти малаҳият',
+          hint: 'Ҷоисти малаҳият'
         },
         approval: {
           label: 'Тасдиқ',
-          hint: 'Тасдиқи худкор боқиши зур',
+          hint: 'Тасдиқи худкор боқиши зур'
         },
         mcp: {
           hint: 'Раҳбарии абзори MCP',
-          label: 'MCP',
+          label: 'MCP'
         },
         title_generation: {
           label: 'Сохтори унвон',
-          hint: 'Унвонҳои сессия',
+          hint: 'Унвонҳои сессия'
         },
         curator: {
           label: 'Муҳарриф',
-          hint: 'Баррӯи истифодаи малаҳият',
-        },
+          hint: 'Баррӯи истифодаи малаҳият'
+        }
       },
       loading: 'Боргузории танзимоти модел...',
-      appliesDesc: 'Ба сессияҳои нав таъсир мекунад. Барои иваз кардани чати фаъол, аз интихоби модел дар композитор истифода баред.',
-      provider: 'Таъминкунанда',
+      appliesDesc:
+        'Ба сессияҳои нав таъсир мекунад. Барои иваз кардани чати фаъол, аз интихоби модел дар композитор истифода баред.',
+      provider: 'Таъминкунанда'
     },
     providers: {
       connectAccount: 'Пайдост кардани ҳисоб',
       haveApiKey: 'API-ключи доред?',
-      intro: 'Бо обуна ворид шавед — API-ключи лозим нест. OpenAmer барои шумо браузериро барои воридшавӣ истифода мебарад, ҳамин ҷо дар барнома.',
+      intro:
+        'Бо обуна ворид шавед — API-ключи лозим нест. OpenAmer барои шумо браузериро барои воридшавӣ истифода мебарад, ҳамин ҷо дар барнома.',
       connected: 'Пайдост шуд',
       collapse: 'Пӯшидани',
       connectAnother: 'Пайдост кардани провайдери дигар',
@@ -625,7 +662,8 @@ export const tg = defineLocale({
       removeConfirm: provider => `Ҳذف кардани ${provider}?`,
       removeExternalGeneric: provider => `${provider} бо CLI-и худ идора мешавад — онро аз ҳамон ҷо нест кунед.`,
       removeKeyManaged: provider => `${provider} тавассути калиди API танзим мешавад. Онро аз Калидҳои API нест кунед.`,
-      removeTerminalConfirm: (provider, command) => `Пайвасти ${provider}-ро қатъ кунед? Ин фармони "${command}"-ро дар терминал барои тоза кардани маълумоти ҳувият иҷро мекунад.`,
+      removeTerminalConfirm: (provider, command) =>
+        `Пайвасти ${provider}-ро қатъ кунед? Ин фармони "${command}"-ро дар терминал барои тоза кардани маълумоти ҳувият иҷро мекунад.`,
       removeTerminalRunning: provider => `Иҷрои қатъи пайвасти ${provider} дар терминал…`,
       removedTitle: 'Ҳисоб ҳذف шуд',
       removedMessage: provider => `${provider} нест карда шуд.`,
@@ -635,14 +673,16 @@ export const tg = defineLocale({
       noKeysMatch: 'Ҳеҷ як провайдер ба ҷустуҷӯи шумо мувофиқат намекунад.',
       localEndpoint: {
         title: 'Нуқтаи пайвасти маҳаллӣ / махсус',
-        description: 'OpenAmer-ро ба ҳар як нуқтаи пайвасти бо OpenAI мувофиқ (Zyphra, vLLM, llama.cpp, Ollama ва ғ.) пайваст кунед.',
+        description:
+          'OpenAmer-ро ба ҳар як нуқтаи пайвасти бо OpenAI мувофиқ (Zyphra, vLLM, llama.cpp, Ollama ва ғ.) пайваст кунед.'
       },
-      loading: 'Боргузории провайдерҳо...',
+      loading: 'Боргузории провайдерҳо...'
     },
     sessions: {
       autoArchiveFailed: 'Авто-архивни навзар кардан нашуд',
       defaultDirTitle: 'Тоталишии лоишаи пешфарзд',
-      defaultDirDesc: 'Ҷайҳои нав дар ин папка оғоз меёнд, агар ҷои дигаре интихоб накунед. Онро боз нагузед, то аз хонаи худ истифода баред.',
+      defaultDirDesc:
+        'Ҷайҳои нав дар ин папка оғоз меёнд, агар ҷои дигаре интихоб накунед. Онро боз нагузед, то аз хонаи худ истифода баред.',
       defaultDirUpdated: 'Тоталишии лоишаи пешфарзд навзар шуд — барои амал кардан чатипи навиро (Ctrl/⌘+N) оғоз кунед',
       change: 'Тағйир додан',
       choose: 'Интихоб кардан',
@@ -655,7 +695,8 @@ export const tg = defineLocale({
       clearDirFailed: 'Тоталишии умумии лоишаро соф кардан нашуд',
       loading: 'Боргузории сессияҳои архивӣ…',
       archivedTitle: 'Сессияҳои архивӣ',
-      archivedIntro: 'Чатҳои архивӣ аз панели паҳлӯ пинҳон шудаанд, вале ҳамаи паёмҳояшонро нигоҳ медоранд. Барои архив кардани чат, дар панели паҳлӯ Ctrl/⌘-клики кунед.',
+      archivedIntro:
+        'Чатҳои архивӣ аз панели паҳлӯ пинҳон шудаанд, вале ҳамаи паёмҳояшонро нигоҳ медоранд. Барои архив кардани чат, дар панели паҳлӯ Ctrl/⌘-клики кунед.',
       emptyArchivedTitle: 'Ҳеҷ чиз дар архив нест',
       emptyArchivedDesc: 'Барои пинҳон кардани чат, онро ба архив фиристед.',
       unarchive: 'Баргардонидан аз архив',
@@ -664,10 +705,11 @@ export const tg = defineLocale({
       restored: 'Барқарор шуд',
       deleteConfirm: title => `Чат "${title}"-ро ҳамешагуна ҳذف кунед? Ин амалро бебозгашт аст.`,
       autoArchiveTitle: 'Архивкунии автоматии чатҳои беистифода',
-      autoArchiveDesc: "Чатҳоеро, ки муддати тӯлонӣ истифода накардаед, ба таври автоматикӣ архив кунед. Чатҳои такяшуда (pinned) ҳеҷ гоҳ архив намешаванд ва ҳеҷ чиз ҳذف намешавад — чатҳои архивӣ танҳо ба ин ҷо интиқол меёбанд.",
+      autoArchiveDesc:
+        'Чатҳоеро, ки муддати тӯлонӣ истифода накардаед, ба таври автоматикӣ архив кунед. Чатҳои такяшуда (pinned) ҳеҷ гоҳ архив намешаванд ва ҳеҷ чиз ҳذف намешавад — чатҳои архивӣ танҳо ба ин ҷо интиқол меёбанд.',
       autoArchiveDaysLabel: 'Архив пас аз',
       autoArchiveDaysUnit: 'рӯзҳои бефаъолӣ',
-      defaultsTo: label => `Қимати пешфарз ${label} аст.`,
+      defaultsTo: label => `Қимати пешфарз ${label} аст.`
     },
     toolsets: {
       loadingConfig: 'Танзим бор карда мешавад',
@@ -697,16 +739,20 @@ export const tg = defineLocale({
         unavailable: 'Дастнопаст',
         inUse: 'Истифода мешавад',
         selectedTitle: 'Аз ҳисоб интихоб шуд',
-        needsSetupHint: 'Ҳоло ин аз ҳисобро интихоб карда метавонед — то дамгирии пурра шавад, фармонҳо ноком мешаванд.',
-        selectedMessage: backend => `Фармонҳои терминал акнун тавассути ${backend} иҷро мешаванд. Ба сессияҳои нав таъсир мекунад.`,
-        failedSelect: backend => `Интихоби ${backend} ноком шуд`,
+        needsSetupHint:
+          'Ҳоло ин аз ҳисобро интихоб карда метавонед — то дамгирии пурра шавад, фармонҳо ноком мешаванд.',
+        selectedMessage: backend =>
+          `Фармонҳои терминал акнун тавассути ${backend} иҷро мешаванд. Ба сессияҳои нав таъсир мекунад.`,
+        failedSelect: backend => `Интихоби ${backend} ноком шуд`
       },
-      noProviderOptions: 'Ин якбораи абзур ягон варианти провайдер надорад — онро фаъол кунед, он бо созатҳои ҷорӣ шумо кор мекунад.',
+      noProviderOptions:
+        'Ин якбораи абзур ягон варианти провайдер надорад — онро фаъол кунед, он бо созатҳои ҷорӣ шумо кор мекунад.',
       noProviders: 'Ҳозир барои ин якбораи абзур ҳеҷ провайдер мавжуд нест.',
       ready: 'Тайёр',
       needsSignIn: 'Воридшавӣ талаб аст',
       needsSetup: 'Танзим талаб аст',
-      openamerIncluded: 'Дар муқовиси илтишоми OpenAmer ҳамгиро шудааст — барои фаъолсозӣ ба OpenAmer Portal ворид шавед.',
+      openamerIncluded:
+        'Дар муқовиси илтишоми OpenAmer ҳамгиро шудааст — барои фаъолсозӣ ба OpenAmer Portal ворид шавед.',
       openamerAuthNeededTitle: 'Ба OpenAmer Portal ворид шавед',
       openamerAuthSignIn: 'Ворид шудан',
       openamerAuthDoneTitle: 'OpenAmer Portal пайваст шудааст',
@@ -729,8 +775,10 @@ export const tg = defineLocale({
       removeConfirm: key => `Ҳذف кардани ${key} аз .env?`,
       selectedMessage: provider => `${provider} ҳоло фаъол аст.`,
       failedSelect: provider => `Интихоби ${provider} ноком шуд`,
-      openamerAuthNeededMessage: provider => `${provider} захира шуд, аммо то ба OpenAmer Portal ворид нашавед, фаъол намешавад.`,
-      postSetupHint: step => `Ин бакенд насби яккаро талаб мекунад (${step}). Дар ин дастгоҳ иҷро мешавад — метавонад чанд дақиқа вақт гирад.`,
+      openamerAuthNeededMessage: provider =>
+        `${provider} захира шуд, аммо то ба OpenAmer Portal ворид нашавед, фаъол намешавад.`,
+      postSetupHint: step =>
+        `Ин бакенд насби яккаро талаб мекунад (${step}). Дар ин дастгоҳ иҷро мешавад — метавонад чанд дақиқа вақт гирад.`,
       postSetupCompleteMessage: step => `${step} насб шуд.`,
       postSetupErrorMessage: step => `Логи ${step}-ро санҷед.`,
       postSetupFailed: step => `Иҷрои танзимоти ${step} ноком шуд`,
@@ -740,7 +788,7 @@ export const tg = defineLocale({
       failedSelectCapability: provider => `Танзими ${provider} ноком шуд`,
       modelCount: count => `${count} модел${count === 1 ? '' : 's'}`,
       modelSelectedMessage: model => `${model} ба сессияҳои нав татбиқ мешавад.`,
-      failedSelectModel: model => `Интихоби ${model} ноком шуд`,
+      failedSelectModel: model => `Интихоби ${model} ноком шуд`
     },
     closeSettings: 'Пӯшидани танзимот',
     exportConfig: 'Содир кардани танзимот',
@@ -764,7 +812,7 @@ export const tg = defineLocale({
       about: 'Дар бораи барнома',
       billing: 'Ҳисоббаробаркунӣ',
       notifications: 'Огоҳиҳо',
-      plugins: 'Васлкунакҳо',
+      plugins: 'Васлкунакҳо'
     },
     sections: {
       model: 'Модел',
@@ -774,7 +822,7 @@ export const tg = defineLocale({
       safety: 'Бехатарӣ',
       memory: 'Хотира ва замина',
       voice: 'Овоз',
-      advanced: 'Пешрафта',
+      advanced: 'Пешрафта'
     },
     searchPlaceholder: {
       about: 'Дар бораи OpenAmer барои мизи корӣ',
@@ -782,21 +830,21 @@ export const tg = defineLocale({
       gateway: 'Пайвастшавӣ ба дарвоза...',
       keys: 'Ҷустуҷӯи калидҳои API...',
       mcp: 'Ҷустуҷӯи серверҳои MCP...',
-      sessions: 'Ҷустуҷӯи ҷаласаҳои бойгонишуда...',
+      sessions: 'Ҷустуҷӯи ҷаласаҳои бойгонишуда...'
     },
     modeOptions: {
       light: {
         label: 'Равшан',
-        description: 'Сатҳҳои равшани мизи корӣ',
+        description: 'Сатҳҳои равшани мизи корӣ'
       },
       dark: {
         label: 'Торик',
-        description: 'Муҳити кории камдурахш',
+        description: 'Муҳити кории камдурахш'
       },
       system: {
         label: 'Система',
-        description: 'Пайи намуди ОС',
-      },
+        description: 'Пайи намуди ОС'
+      }
     },
     fieldLabels: FIELD_LABELS,
     fieldDescriptions: FIELD_DESCRIPTIONS,
@@ -807,26 +855,27 @@ export const tg = defineLocale({
       updates: 'Навсозиҳо',
       checkNow: 'Ҳоло санҷед',
       checking: 'Санҷиш...',
-      seeWhatsNew: "Бубинед чӣ навӣ",
+      seeWhatsNew: 'Бубинед чӣ навӣ',
       updateNow: 'Ҳоло навсозӣ кунед',
       releaseNotes: 'Эзоҳҳои нашр',
-      onLatest: "Шумо версияи охиринро истифода мебаред.",
+      onLatest: 'Шумо версияи охиринро истифода мебаред.',
       installing: 'Ҳоло навсозӣ насб шуда истодааст.',
-      cantUpdate: "Ин версия наметавонад худро аз дохили замият навсозӣ кунад.",
-      cantReach: "Мо натавонистем ба сервери навсозӣ пайваст шавем.",
+      cantUpdate: 'Ин версия наметавонад худро аз дохили замият навсозӣ кунад.',
+      cantReach: 'Мо натавонистем ба сервери навсозӣ пайваст шавем.',
       tapCheck: 'Барои ҷустуҷӯи навсозиҳо "Ҳоло санҷед"-ро пахш кунед.',
       updateReady: count => `Навсозии нав омода аст (${count} тағйирот${count === 1 ? '' : 's'} дохил аст).`,
       lastChecked: age => `Бори охир санҷида шуд ${age}`,
       justNowSuffix: ' · ҳоло-ҳоло',
       automaticUpdates: 'Навсозиҳои автоматикӣ',
-      automaticUpdatesDesc: 'OpenAmer ба таври автоматикӣ дар замина навсозиҳоро месанҷад ва вақте ки яке омода шавад, ба шумо хабар медиҳад.',
+      automaticUpdatesDesc:
+        'OpenAmer ба таври автоматикӣ дар замина навсозиҳоро месанҷад ва вақте ки яке омода шавад, ба шумо хабар медиҳад.',
       branchCommit: (branch, commit) => `Шаха ${branch} · Коммит ${commit}`,
       never: 'ҳеҷ гоҳ',
       justNow: 'ҳоло-ҳоло',
       minAgo: count => `${count} дақиқа пеш`,
       hoursAgo: count => `${count} соат пеш`,
-      daysAgo: count => `${count} рӯз пеш`,
-    },
+      daysAgo: count => `${count} рӯз пеш`
+    }
   },
   skills: {
     tabSkills: 'Малафатҳо',
@@ -845,7 +894,8 @@ export const tg = defineLocale({
     noDescription: 'Тавсиф нест.',
     configured: 'Танҳошуда',
     needsKeys: 'Калидҳо лозим',
-    visionModelHint: 'Тасдир аз танҳои модели ёрдамӣ истифода мебарад — модели тасдирӣ дар ҳамон ҷоин интихоб мешавад, на аз ҳар як таъмоновоз дар ин ҷо.',
+    visionModelHint:
+      'Тасдир аз танҳои модели ёрдамӣ истифода мебарад — модели тасдирӣ дар ҳамон ҷоин интихоб мешавад, на аз ҳар як таъмоновоз дар ин ҷо.',
     visionModelLink: 'Дар Танҳо → Моделҳо модели тасдирӣ интихоб кунед',
     skillsLoadFailed: 'Бор кардани малафатҳо ноком буд',
     toolsetsRefreshFailed: 'Навшавии маҷмӯаҳои абзарҳо ноком буд',
@@ -864,7 +914,7 @@ export const tg = defineLocale({
     provenance: {
       agent: 'Омӯхта',
       bundled: 'Дар дастман',
-      hub: 'Марказ',
+      hub: 'Марказ'
     },
     changesApplyNewSessions: 'Тағйирот ба сессияҳои нав татбиқ мешаванд.',
     skillUpdated: 'Машқ нав шуд',
@@ -879,7 +929,8 @@ export const tg = defineLocale({
       connectingHubs: 'Пай кардани пай то ҷои малалаҳо...',
       connectedHubs: 'Ҷоиҳои пайшуда:',
       featured: 'Малалаҳои машҳур',
-      landingHint: 'Ҷойи малалаҳоро ҷустӯ кунед то малалаҳои насбшавандаро аз нишонаи расмӣ, GitHub ва манбаъҳои ҷомеагиро назар андозед.',
+      landingHint:
+        'Ҷойи малалаҳоро ҷустӯ кунед то малалаҳои насбшавандаро аз нишонаи расмӣ, GitHub ва манбаъҳои ҷомеагиро назар андозед.',
       noResults: 'Дар ҷойи малалаҳо ягон мувофиқ ёфт нашуд.',
       installed: 'Насбшуда',
       install: 'Насб',
@@ -897,7 +948,7 @@ export const tg = defineLocale({
       trust: {
         builtin: 'дастопош',
         trusted: 'эътимоднокарда',
-        community: 'ҷамоа',
+        community: 'ҷамоа'
       },
       verdictSafe: 'Бозигаар',
       verdictCaution: 'Огоҳӣ',
@@ -917,7 +968,7 @@ export const tg = defineLocale({
       timedOut: sources => `Timed out: ${sources}`,
       findings: count => `${count} ёфта${count === 1 ? '' : 's'}`,
       installStarted: name => `Насб кардани ${name}...`,
-      uninstallStarted: name => `Ҳذف кардани ${name}...`,
+      uninstallStarted: name => `Ҳذف кардани ${name}...`
     },
     tabMcp: 'MCP',
     toolsetsEnabled: (enabled, total) => `${enabled}/${total} маҷмӯи абзор фаъол аст`,
@@ -948,9 +999,10 @@ export const tg = defineLocale({
     pluginsSearchFailed: 'Ҷустуҷӯ дар ГитХаб нашуд',
     pluginsDiscoverAction: query => `Дар ГитХаб "${query}"-ро ҷустуҷӯ кунед`,
     pluginsDiscoverResults: (n, query) => `Репозиторияҳои ${n} бо теги openamer-plugin барои "${query}"`,
-    pluginsDiscoverEmpty: query => `Дар GitHub чизе барои "${query}" ёфт нашуд — ҷустуҷӯ танҳо репозиторияҳоеро меёбад, ки мавзӯи openamer-plugin доранд, ва ҷустуҷӯи GitHub бе аутентификатсия маҳдуди суръат аст. Ба ҷои он дар боло owner/repo-и дақиқро насб кунед.`,
+    pluginsDiscoverEmpty: query =>
+      `Дар GitHub чизе барои "${query}" ёфт нашуд — ҷустуҷӯ танҳо репозиторияҳоеро меёбад, ки мавзӯи openamer-plugin доранд, ва ҷустуҷӯи GitHub бе аутентификатсия маҳдуди суръат аст. Ба ҷои он дар боло owner/repo-и дақиқро насб кунед.`,
     pluginsStatusInactive: 'ғайрифаъол',
-    pluginsToggleFailed: 'Ҳолати плагинро тағйир додан муяссар нашуд',
+    pluginsToggleFailed: 'Ҳолати плагинро тағйир додан муяссар нашуд'
   },
   starmap: {
     title: 'Графики хотирот',
@@ -966,7 +1018,8 @@ export const tg = defineLocale({
     emptyTitle: 'Ҳанӯз омӯхта нашудааст',
     emptyDesc: 'Аз онӯнки OpenAmer барои кори шумо малака ва хотиротҳо мӯҳтадид, онҳо дар ин ҷо мешаванд.',
     share: 'Музҳи харита',
-    shareHint: 'Коди онро нусха кӯҳед, то ин харитаро мубодила кунед ё якеро час кӯҳед, то бор кунед. Он танҳо сохториро дар бар мегирад, на матни хотирот ё малакаи шуморо.',
+    shareHint:
+      'Коди онро нусха кӯҳед, то ин харитаро мубодила кунед ё якеро час кӯҳед, то бор кунед. Он танҳо сохториро дар бар мегирад, на матни хотирот ё малакаи шуморо.',
     shareTitle: 'Ворид/содироти харита',
     sharePlaceholder: 'Коди харитаро час кӯҳед…',
     copy: 'Нусха кардани коди харита',
@@ -977,7 +1030,7 @@ export const tg = defineLocale({
     importedBadge: 'Харитаи воридшуда',
     resetToMine: 'Бозгашт ба харитаи ман',
     subtitle: (nodes, clusters) => `${nodes} маҳорат дар ${clusters} категория`,
-    importSuccess: nodes => `Харита бо ${nodes} ${nodes === 1 ? 'нуқта' : 'нуқтаҳо'} бор карда шуд.`,
+    importSuccess: nodes => `Харита бо ${nodes} ${nodes === 1 ? 'нуқта' : 'нуқтаҳо'} бор карда шуд.`
   },
   agents: {
     close: 'Пӯшидани агенҳо',
@@ -1007,7 +1060,7 @@ export const tg = defineLocale({
     ageDays: days => `${days} рӯз пеш`,
     durationSeconds: seconds => `${seconds}с`,
     durationMinutes: (minutes, seconds) => `${minutes} дақ ${seconds}с`,
-    tokens: value => `${value} ток`,
+    tokens: value => `${value} ток`
   },
   commandCenter: {
     close: 'Пӯшидани маркази фармон',
@@ -1028,7 +1081,8 @@ export const tg = defineLocale({
       placeholder: 'Ҷустҷӯи ҳайвонҳои хонагӣ…',
       loading: 'Бор кардани галереяи `petdex`…',
       error: 'Галереяи `petdex` дастёс нашуд.',
-      staleBackend: 'Барои истифодаи ҳайвонҳои хонагӣ OpenAmer-ро аз нав оғоз кунед — бақлидаи футур ин хусусиятро надорад.',
+      staleBackend:
+        'Барои истифодаи ҳайвонҳои хонагӣ OpenAmer-ро аз нав оғоз кунед — бақлидаи футур ин хусусиятро надорад.',
       empty: 'Ҳайвони хонагии мувофиқ нест.',
       turnOff: 'Хомӯш кардан',
       turnOn: 'Роҳ кардан',
@@ -1036,7 +1090,7 @@ export const tg = defineLocale({
       generatedTag: 'Сохта шудааст',
       adoptFailed: 'Сабти кардани он ҳайвони хонагӣ мумкин нашуд.',
       toggleFailed: 'Хомӯш ё равон кардани ҳайвони хонагӣ мумкин нашуд.',
-      noneAvailable: 'Ҳайвони хонагии дастёс нест — якеи зеринро интихоб кунед.',
+      noneAvailable: 'Ҳайвони хонагии дастёс нест — якеи зеринро интихоб кунед.'
     },
     generatePet: {
       title: 'Ҳайвон тайёд кардан',
@@ -1059,13 +1113,14 @@ export const tg = defineLocale({
       slowProviderHint: 'Ин метавонад якчанд дақиқа вақт байд гирад',
       remix: 'Тағйир додан',
       remixConfirmTitle: 'Ин намоишро тағйир додан мехоҳид?',
-      remixConfirmBody: 'Бо як нуқтаи истифода барои тайғара як ҷойи нав месозад. Ин метавонад якчанд дақиқа вақт б гирад.',
+      remixConfirmBody:
+        'Бо як нуқтаи истифода барои тайғара як ҷойи нав месозад. Ин метавонад якчанд дақиқа вақт б гирад.',
       genericError: 'Тайғара нашуд — аз нав боз кӯшиш ёрмеш ё пешниҳодро интихоб кунед.',
       referenceImageTooLarge: 'Тасвири муқовамма хеле калон аст. Яке тоҳи 16 MB истифода баред.',
       referenceImageInvalid: 'Тасвири муқовамма хонда нашуд. PNG, JPG, WebP ё GIF-ро истифода баред.',
       adopt: 'Қабул кардан',
       startOver: 'Аз нав',
-      hatchRow: (_state, done, total) => `Расми кашидани фрейми ${done} аз ${total}…`,
+      hatchRow: (_state, done, total) => `Расми кашидани фрейми ${done} аз ${total}…`
     },
     installTheme: {
       title: 'Услубро насб кардан…',
@@ -1077,7 +1132,7 @@ export const tg = defineLocale({
       install: 'Насб кардан',
       installing: 'Насб карда истодааст...',
       installed: 'Насб шуд',
-      installs: count => `${count} насб`,
+      installs: count => `${count} насб`
     },
     settingsFields: 'Майдонҳои танзим',
     mcpServers: 'Серверҳои MCP',
@@ -1086,49 +1141,49 @@ export const tg = defineLocale({
       maintenance: 'Нигоҳдорӣ',
       sessions: 'Дастsessionҳо',
       system: 'Система',
-      usage: 'Истифода',
+      usage: 'Истифода'
     },
     sectionDescriptions: {
       maintenance: 'Диагностика, нусхагиҳои эҳтиёт, куратор ва маълумоти хотира',
       sessions: 'Ҷустуҷу ва идораи машғулотҳо',
       system: 'Статус, журналҳо ва амалиёти система',
-      usage: 'Фаъолияти токен, арзонӣ ва малақа дар давоми вақт',
+      usage: 'Фаъолияти токен, арзонӣ ва малақа дар давоми вақт'
     },
     nav: {
       newChat: {
         title: 'Машғулоти нав',
-        detail: 'Оғози машғулоли нав',
+        detail: 'Оғози машғулоли нав'
       },
       settings: {
         title: 'Танзимот',
-        detail: 'Танзими OpenAmer дар компютер',
+        detail: 'Танзими OpenAmer дар компютер'
       },
       skills: {
         title: 'Имкониятҳо',
-        detail: 'Малақаҳо, абзорҳо ва серверҳои MCP',
+        detail: 'Малақаҳо, абзорҳо ва серверҳои MCP'
       },
       messaging: {
         title: 'Паёмӯзӣ',
-        detail: 'Танзими Telegram, Slack, Discord ва дигарон',
+        detail: 'Танзими Telegram, Slack, Discord ва дигарон'
       },
       artifacts: {
         title: 'Артефактҳо',
-        detail: 'Матодуби натиҷаҳои тавлидшуда',
-      },
+        detail: 'Матодуби натиҷаҳои тавлидшуда'
+      }
     },
     sectionEntries: {
       sessions: {
         title: 'Панели машғулотҳо',
-        detail: 'Ҷустуҷу, неъкарӣ ва идораи машғулотҳо',
+        detail: 'Ҷустуҷу, неъкарӣ ва идораи машғулотҳо'
       },
       system: {
         title: 'Панели система',
-        detail: 'Статуси шлюз, журналҳо, аз нав кардан/барқарорсозӣ',
+        detail: 'Статуси шлюз, журналҳо, аз нав кардан/барқарорсозӣ'
       },
       usage: {
         title: 'Панели истифода',
-        detail: 'Токен, арзон ва фаъолияти малаҳа',
-      },
+        detail: 'Токен, арзон ва фаъолияти малаҳа'
+      }
     },
     providerNavigate: 'Саросар',
     providerSessions: 'Ҷонлашҳо',
@@ -1178,7 +1233,8 @@ export const tg = defineLocale({
       backup: 'Эҷоди нусхаи пойгоҳӣ',
       backupDesc: 'Фистури конфигурация, хотирот, малакаҳо ва ҷалашҳо ба ZIP',
       debugShare: 'Мубодилаи ислоҳӣ',
-      debugShareDesc: 'Борди гирии ҳисоботи пӯшӯд ва логҳо, пайвастҳои мубодилагирӣ гиред (баъди 6 соат худкор нест мешаванд)',
+      debugShareDesc:
+        'Борди гирии ҳисоботи пӯшӯд ва логҳо, пайвастҳои мубодилагирӣ гиред (баъди 6 соат худкор нест мешаванд)',
       debugShareRunning: 'Борди гирии ҳисоботи ислоҳӣ...',
       debugShareLinks: 'Пайвастҳои мубодила',
       debugShareFailed: 'Мубодила нуқса хушт',
@@ -1211,14 +1267,14 @@ export const tg = defineLocale({
       resetConfirm: target => `${target}-ро нест кунед? Ин амалро бебозгашт кардан мумкин аст.`,
       resetDone: files => `${files} нест карда шуд.`,
       actionStarted: name => `${name} оғоз шуд — лог пайгирӣ мешавад...`,
-      actionFailed: name => `${name} оғоз нашуд`,
+      actionFailed: name => `${name} оғоз нашуд`
     },
     startInBranch: branch => `Гуфтугӯи нав дар ${branch}`,
     openamerActiveSessions: (version, count) => `OpenAmer ${version} · Сессияҳои фаъол ${count}`,
     days: count => `${count} рӯз`,
     actualCost: cost => `воқеи ${cost}`,
     noUsage: period => `Дар ${period} рӯзи охир истифода нашудааст.`,
-    actions: count => `${count} амал`,
+    actions: count => `${count} амал`
   },
   messaging: {
     search: 'Ҷоиёб кардани пайвозҳо...',
@@ -1233,7 +1289,7 @@ export const tg = defineLocale({
       not_configured: 'Танзимлаш талаб қилинади',
       pending_restart: 'Қайта ишга тушириш керак',
       retrying: 'Қайта уринилмоқда',
-      startup_failed: 'Ишга тушириш муваффақиятли бўлмади',
+      startup_failed: 'Ишга тушириш муваффақиятли бўлмади'
     },
     unknown: 'Номаълум',
     hintPendingRestart: 'Ушбу ўзгаришни қўллаш учун шлюзни ҳолат панелидан қайта ишга туширинг.',
@@ -1245,7 +1301,8 @@ export const tg = defineLocale({
     openSetupGuide: 'Танзимлаш ҳужажини очинг',
     required: 'Тақдиман',
     recommended: 'Тавсия қилинади',
-    noTokenNeeded: 'Бу платформада токен керак эмас. Юқоридаги танзимлаш ҳужажидан фойдаланинг, сўнгра уни пастда ёқинг.',
+    noTokenNeeded:
+      'Бу платформада токен керак эмас. Юқоридаги танзимлаш ҳужажидан фойдаланинг, сўнгра уни пастда ёқинг.',
     enabled: 'Ёқилган',
     disabled: 'Ғайлаш',
     unsavedChanges: 'Таҳрироти нигоҳнашуда',
@@ -1260,124 +1317,124 @@ export const tg = defineLocale({
       TELEGRAM_BOT_TOKEN: {
         label: 'Токени бот',
         help: 'Бо @BotFather бот соз, сипасан токени додашударо часб кун.',
-        placeholder: 'Токени боти Telegram-ро часб кунед',
+        placeholder: 'Токени боти Telegram-ро часб кунед'
       },
       TELEGRAM_ALLOWED_USERS: {
         label: 'ID-и корбарони иҷозатдодашудаи Telegram',
-        help: 'Тавсия мешавад. ID-ҳои адами бо нуқтаи ҳарфӣ аз @userinfobot. Без ин, ҳар кӣ метавонад ба боти шумо DM фириостад.',
+        help: 'Тавсия мешавад. ID-ҳои адами бо нуқтаи ҳарфӣ аз @userinfobot. Без ин, ҳар кӣ метавонад ба боти шумо DM фириостад.'
       },
       TELEGRAM_PROXY: {
         label: 'URL-и прокси',
-        help: 'Танҷои шабакаи Telegram баста шудааст.',
+        help: 'Танҷои шабакаи Telegram баста шудааст.'
       },
       DISCORD_BOT_TOKEN: {
         label: 'Токени бот',
-        help: 'Дар Portal-и таҳиротчирони Discord барнома соз, бот илова кун, сипасан токени онро часб кун.',
+        help: 'Дар Portal-и таҳиротчирони Discord барнома соз, бот илова кун, сипасан токени онро часб кун.'
       },
       DISCORD_ALLOWED_USERS: {
         label: 'ID-и корбарони иҷозатдодашудаи Discord',
-        help: 'Тавсия мешавад. ID-ҳои корбарони Discord бо нуқтаи ҳарфӣ.',
+        help: 'Тавсия мешавад. ID-ҳои корбарони Discord бо нуқтаи ҳарфӣ.'
       },
       DISCORD_REPLY_TO_MODE: {
         label: 'Услуби чавоб',
-        help: 'аввал, ҳама ё хомӯш',
+        help: 'аввал, ҳама ё хомӯш'
       },
       DISCORD_ALLOW_ALL_USERS: {
         label: 'Ҳамаи корбаронои Discord-ро иҷозат додан',
-        help: 'Танҳо дар ҳамкорӣ. Агар дуст, ҳар кӣ метавонад ботро дар бораи хуборасӣ (DM) бинад, бе рӯйхати иҷозат.',
+        help: 'Танҳо дар ҳамкорӣ. Агар дуст, ҳар кӣ метавонад ботро дар бораи хуборасӣ (DM) бинад, бе рӯйхати иҷозат.'
       },
       DISCORD_HOME_CHANNEL: {
         label: 'ID-и канали хона',
-        help: 'Канал, ки бот паёмҳои худкор (натиҷаи cron, ёдгорӣҳо) мефиристад.',
+        help: 'Канал, ки бот паёмҳои худкор (натиҷаи cron, ёдгорӣҳо) мефиристад.'
       },
       DISCORD_HOME_CHANNEL_NAME: {
         label: 'Номи канали хона',
-        help: 'Номи намоишии канали хона дар логҳо ва натиҷаи ҳолат.',
+        help: 'Номи намоишии канали хона дар логҳо ва натиҷаи ҳолат.'
       },
       BLUEBUBBLES_ALLOW_ALL_USERS: {
         label: 'Ҳамаи корбаронои iMessage-ро иҷозат додан',
-        help: 'Агар дуст, рӯйхати иҷозати BlueBubbles саркашӣ карда мешавад.',
+        help: 'Агар дуст, рӯйхати иҷозати BlueBubbles саркашӣ карда мешавад.'
       },
       MATTERMOST_ALLOW_ALL_USERS: {
-        label: 'Ҳамаи корбаронои Mattermost-ро иҷозат додан',
+        label: 'Ҳамаи корбаронои Mattermost-ро иҷозат додан'
       },
       MATTERMOST_HOME_CHANNEL: {
-        label: 'Канали хона',
+        label: 'Канали хона'
       },
       QQ_ALLOW_ALL_USERS: {
-        label: 'Ҳамаи корбаронои QQ-ро иҷозат додан',
+        label: 'Ҳамаи корбаронои QQ-ро иҷозат додан'
       },
       QQBOT_HOME_CHANNEL: {
         label: 'Канали хонаи QQ',
-        help: 'Канали ё гурӯҳи пешфарш барои фиристонидани cron.',
+        help: 'Канали ё гурӯҳи пешфарш барои фиристонидани cron.'
       },
       QQBOT_HOME_CHANNEL_NAME: {
-        label: 'Номи канали хонаи QQ',
+        label: 'Номи канали хонаи QQ'
       },
       SLACK_BOT_TOKEN: {
         label: 'Токени боти Slack',
         help: 'Токени ботро аз OAuth & Permissions баъди насб кардани барномаи Slack-и худ истифода баред.',
-        placeholder: 'Токени боти Slack-ро часб кун',
+        placeholder: 'Токени боти Slack-ро часб кун'
       },
       SLACK_APP_TOKEN: {
         label: 'Токени барномаи Slack',
         help: 'Барои мустақилии Socket Mode, туфроки ба сатҳи барнома истифода баред.',
-        placeholder: 'Туфроки барномаи Slack-ро гузоред',
+        placeholder: 'Туфроки барномаи Slack-ро гузоред'
       },
       SLACK_ALLOWED_USERS: {
         label: 'ID-ҳои корбарони иҷозат дар Slack',
-        help: 'Тавсия мешавад. ID-ҳои корбарони Slack-ро бо ҳамина аз ҳам ҷудо кунед.',
+        help: 'Тавсия мешавад. ID-ҳои корбарони Slack-ро бо ҳамина аз ҳам ҷудо кунед.'
       },
       MATTERMOST_URL: {
         label: 'URL-и сервер',
-        placeholder: 'https://mattermost.example.com',
+        placeholder: 'https://mattermost.example.com'
       },
       MATTERMOST_TOKEN: {
-        label: 'Туфроки бот',
+        label: 'Туфроки бот'
       },
       MATTERMOST_ALLOWED_USERS: {
         label: 'ID-ҳои корбарони иҷозат дар амал',
-        help: 'Тавсия мешавад. ID-ҳои корбарони Mattermost-ро бо ҳамина аз ҳам ҷудо кунед.',
+        help: 'Тавсия мешавад. ID-ҳои корбарони Mattermost-ро бо ҳамина аз ҳам ҷудо кунед.'
       },
       MATRIX_HOMESERVER: {
         label: 'URL-и сервери хона',
-        placeholder: 'https://matrix.org',
+        placeholder: 'https://matrix.org'
       },
       MATRIX_ACCESS_TOKEN: {
-        label: 'Туфроки дастрасӣ',
+        label: 'Туфроки дастрасӣ'
       },
       MATRIX_USER_ID: {
         label: 'ID-и корбари бот',
-        placeholder: '@openamer:example.org',
+        placeholder: '@openamer:example.org'
       },
       MATRIX_ALLOWED_USERS: {
         label: 'ID-ҳои корбарони иҷозат дар Matrix',
-        help: 'Тавсия мешавад. ID-ҳои корбаронро бо шакли @user:server ва бо ҳамина аз ҳам ҷудо кунед.',
+        help: 'Тавсия мешавад. ID-ҳои корбаронро бо шакли @user:server ва бо ҳамина аз ҳам ҷудо кунед.'
       },
       SIGNAL_HTTP_URL: {
         label: 'URL-и мости Signal',
         placeholder: 'http://127.0.0.1:8080',
-        help: 'URL-и як мости REST-и дастёпдаи signal-cli, ки дар ҳаракат аст.',
+        help: 'URL-и як мости REST-и дастёпдаи signal-cli, ки дар ҳаракат аст.'
       },
       SIGNAL_ACCOUNT: {
         label: 'Рақами телефон',
-        help: 'Рақами барои кӯприки signal-cli',
+        help: 'Рақами барои кӯприки signal-cli'
       },
       SIGNAL_ALLOWED_USERS: {
         label: 'Корбарлани Signal-и иҷозат',
-        help: 'Тавсия. Нишондодаҳои Signal-и аз ҳам ҷудогона.',
+        help: 'Тавсия. Нишондодаҳои Signal-и аз ҳам ҷудогона.'
       },
       WHATSAPP_ENABLED: {
         label: 'Фаъол кардани кӯприки WhatsApp',
-        help: 'Бо тугмаи зерун автоматӣ муайян карда мешавад. То ҳере агар намедонед, дастгир накунед.',
+        help: 'Бо тугмаи зерун автоматӣ муайян карда мешавад. То ҳере агар намедонед, дастгир накунед.'
       },
       WHATSAPP_MODE: {
-        label: 'Ҳолати кӯприк',
+        label: 'Ҳолати кӯприк'
       },
       WHATSAPP_ALLOWED_USERS: {
         label: 'Корбарлани WhatsApp-и иҷозат',
-        help: 'Тавсия. Рақамҳои телефон ё нишондодаҳои WhatsApp-и аз ҳам ҷудогона.',
-      },
+        help: 'Тавсия. Рақамҳои телефон ё нишондодаҳои WhatsApp-и аз ҳам ҷудогона.'
+      }
     },
     advanced: count => `Пурра (${count})`,
     clearField: key => `Тоза кардани ${key}`,
@@ -1391,8 +1448,7 @@ export const tg = defineLocale({
     failedUpdate: name => `Навсозии ${name} ноком шуд`,
     failedSave: name => `Захира кардани ${name} ноком шуд`,
     failedClear: key => `Тоза кардани ${key} ноком шуд`,
-    platformIntro: {
-    },
+    platformIntro: {}
   },
   webhooks: {
     search: 'Ҷустӣ кардани вебхукҳо...',
@@ -1401,7 +1457,8 @@ export const tg = defineLocale({
     hint: 'Тағйироти абонӣ пас аз кор ба шудани қабулкунанда бефарқ дар вақти воридшавӣ нав карда мешаванд. Абонӣ-и ғайрифаъол воридшавӳҳоро рад мекунад.',
     empty: 'Ҳанӯз ягон абонӣи вебхук нест.',
     disabledTitle: 'Қабулкунандаи вебхук ғайрифаъол аст',
-    disabledBody: 'Вебхукҳо платформаи кӯприки худро доранд. Барои қабули воридшавӳҳои HTTP онҳоро дар ин ҷо фаъол кунед; каналҳои чат танҳо вақте лозиманд, ки абонӣ ба Telegram, Discord, Slack ё канали дигар таштил шавад.',
+    disabledBody:
+      'Вебхукҳо платформаи кӯприки худро доранд. Барои қабули воридшавӳҳои HTTP онҳоро дар ин ҷо фаъол кунед; каналҳои чат танҳо вақте лозиманд, ки абонӣ ба Telegram, Discord, Slack ё канали дигар таштил шавад.',
     enable: 'Фаъол кардани вебхукҳо',
     enabling: 'Фаъол карда истодааст...',
     enableRow: 'Фаъол кардан',
@@ -1448,7 +1505,7 @@ export const tg = defineLocale({
       github_comment: 'Шарҳи GitHub',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     subscriptions: (count: number) => `Поднависиҳо (${count})`,
     enabled: (name: string) => `Фаъол: "${name}"`,
@@ -1456,7 +1513,7 @@ export const tg = defineLocale({
     deleteFailed: (name: string) => `Ҳذف кардани "${name}" ноком шуд`,
     toggleFailed: (name: string) => `Навсозии "${name}" ноком шуд`,
     restartFailed: (detail: string) => `Бозоригадории шлюз ноком шуд${detail}`,
-    createFailed: (detail: string) => `Эҷод кардани ${detail} ноком шуд`,
+    createFailed: (detail: string) => `Эҷод кардани ${detail} ноком шуд`
   },
   profiles: {
     close: 'Пӯшидани профилҳо',
@@ -1534,7 +1591,7 @@ export const tg = defineLocale({
     skills: count => `${count} ${count === 1 ? 'skill' : 'skills'}`,
     soulPlaceholder: mode => `Промпти система / персона барои ин профил.
 Барои нигоҳ доштани стандартҳои ${mode} холӣ гузоред.`,
-    invalidName: hint => `Номи нодуруст. ${hint}`,
+    invalidName: hint => `Номи нодуруст. ${hint}`
   },
   cron: {
     close: 'Пӯшидани cron',
@@ -1548,14 +1605,14 @@ export const tg = defineLocale({
       paused: 'мувақтаф',
       disabled: 'ғайрифаъол',
       error: 'хато',
-      completed: 'мукаммал шуд',
+      completed: 'мукаммал шуд'
     },
     deliveryLabels: {
       local: 'Ин машъур',
       email: 'Почта',
       telegram: 'Telegram',
       discord: 'Discord',
-      slack: 'Slack',
+      slack: 'Slack'
     },
     scheduleLabels: {
       daily: 'Ҳар рӯз',
@@ -1564,7 +1621,7 @@ export const tg = defineLocale({
       monthly: 'Моҳавӣ',
       hourly: 'Ҳар соат',
       'every-15-minutes': 'Ҳар 15 дақиқа',
-      custom: 'Тантарб',
+      custom: 'Тантарб'
     },
     scheduleHints: {
       daily: 'Ҳар рӯз дар соати 9:00 AM',
@@ -1573,7 +1630,7 @@ export const tg = defineLocale({
       monthly: 'Аввал ҳар моҳ дар соати 9:00 AM',
       hourly: 'Дар дараи ҳар соат',
       'every-15-minutes': 'Ҳар 15 дақиқа',
-      custom: 'Синтаксиси Cron ё забони табиӣ',
+      custom: 'Синтаксиси Cron ё забони табиӣ'
     },
     days: {
       '0': 'Якшанбе',
@@ -1583,11 +1640,12 @@ export const tg = defineLocale({
       '4': 'Панҷшанбе',
       '5': 'Ҷумъа',
       '6': 'Шанбе',
-      '7': 'Якшанбе',
+      '7': 'Якшанбе'
     },
     topOfHour: 'Дар аъболи ҳар соат',
     newCron: 'Крони нав',
-    emptyDescNew: 'Бароиноми худро мувофиқи ибораи cron барои иҷро расм кунед. OpenAmer онро иҷро мекунад ва натиҷаҳоро ба мақсади интихобшудаи шумо мефиристад.',
+    emptyDescNew:
+      'Бароиноми худро мувофиқи ибораи cron барои иҷро расм кунед. OpenAmer онро иҷро мекунад ва натиҷаҳоро ба мақсади интихобшудаи шумо мефиристад.',
     emptyDescSearch: 'Дархости васеътарро озмоиш кунед.',
     emptyTitleNew: 'Ҳуқуқи банавшатшуда ҳанӯз нестанд',
     emptyTitleSearch: 'Ҳеҷ мутобиқе нест',
@@ -1623,7 +1681,8 @@ export const tg = defineLocale({
     editTitle: 'Крон вазифаро таҳрир кардан',
     createTitle: 'Крон вазифаи нав',
     editDesc: 'Ҷадвал, пурсиш ё ҳадафи расонияро бароред. Тағйирот дар иераи навбатӣ татбиқ мешаванд.',
-    createDesc: 'Пурсишро барои истифодаи автоматӣ ба нақша гиред. Аз нақшаи крон ё ибораи монанд «ҳар 15 дақиқа» истифода баред.',
+    createDesc:
+      'Пурсишро барои истифодаи автоматӣ ба нақша гиред. Аз нақшаи крон ё ибораи монанд «ҳар 15 дақиқа» истифода баред.',
     nameLabel: 'Ном',
     namePlaceholder: 'Сомонаи субҳ',
     promptLabel: 'Пурсиш',
@@ -1645,7 +1704,7 @@ export const tg = defineLocale({
     createAction: 'Сохти cron',
     tabs: {
       jobs: 'Вазифаҳо',
-      blueprints: 'Нархабӣҳо',
+      blueprints: 'Нархабӣҳо'
     },
     blueprints: {
       tab: 'Нархабӣҳо',
@@ -1659,7 +1718,7 @@ export const tg = defineLocale({
       loading: 'Нархабӣҳо бор мешаванд...',
       failedLoad: 'Нархабӣҳоро бор кардан нашуд',
       emptyTitle: 'Нархабӣ даст нест',
-      emptyDesc: 'Дар ин сервер ҳеҷ нархабии автоматизатсия даст нест.',
+      emptyDesc: 'Дар ин сервер ҳеҷ нархабии автоматизатсия даст нест.'
     },
     count: count => `${count} ${count === 1 ? 'job' : 'jobs'}`,
     dayFallback: value => `рӯзи ${value}`,
@@ -1668,7 +1727,7 @@ export const tg = defineLocale({
     everyDayOfWeekAt: (day, time) => `Ҳар ${day} дар соати ${time}`,
     monthlyOnDayAt: (dayOfMonth, time) => `Ҳар моҳ дар рӯзи ${dayOfMonth} дар соати ${time}`,
     everyHourAt: minute => `Ҳар соат дар :${minute}`,
-    actionsFor: title => `Амалҳо барои ${title}`,
+    actionsFor: title => `Амалҳо барои ${title}`
   },
   artifacts: {
     refreshing: 'Навсозӣи маводҳо',
@@ -1702,14 +1761,14 @@ export const tg = defineLocale({
     copyUrl: 'URL-и нусх кардан',
     copyPath: 'Роҳи нусх кардан',
     rangeOf: (start, end, total) => `${start}-${end} аз ${total}`,
-    goToPage: (itemLabel, page) => `Ба саҳифаи ${page}-и ${itemLabel} гузаред`,
+    goToPage: (itemLabel, page) => `Ба саҳифаи ${page}-и ${itemLabel} гузаред`
   },
   sidebar: {
     nav: {
       'new-session': 'Даври нав',
       skills: 'Имкониятҳо',
       messaging: 'Паёмӣ',
-      artifacts: 'Маҳсулотҳо',
+      artifacts: 'Маҳсулотҳо'
     },
     searchAria: 'Даврҳоро ҷуст кардан',
     searchPlaceholder: 'Даврҳоро ҷуст кардан…',
@@ -1750,12 +1809,16 @@ export const tg = defineLocale({
       foldersLabel: 'Ҳампӯштҳо',
       ideaLabel: 'Идея',
       removeWorktreeFailed: 'Дарахтори корӣ ҳазф нашуд (тағйироти сахтнашуда?)',
-      removeWorktreeConfirm: 'Онро аз git ҳазф кун (каталоги дарахтори корӣ нест карда мешавад; шоҳаб бакӣ мемонанд), ё танҳо лайнро аз панели бокӣ пинҳон кун ва дарахтори корӣро дар диск ҷойгир кун.',
-      removeWorktreeDirty: 'Ин дарахтори корӣ тағйироти сахтнашуда дорад. Онро бо зӯр ҳазф кун (тағйироти нобартар карда мешаванд), ё танҳо лайнро пинҳон кун ва дар диск нигоҳ дор.',
+      removeWorktreeConfirm:
+        'Онро аз git ҳазф кун (каталоги дарахтори корӣ нест карда мешавад; шоҳаб бакӣ мемонанд), ё танҳо лайнро аз панели бокӣ пинҳон кун ва дарахтори корӣро дар диск ҷойгир кун.',
+      removeWorktreeDirty:
+        'Ин дарахтори корӣ тағйироти сахтнашуда дорад. Онро бо зӯр ҳазф кун (тағйироти нобартар карда мешаванд), ё танҳо лайнро пинҳон кун ва дар диск нигоҳ дор.',
       forceRemove: 'Бо зӯр ҳазф кардан',
       back: 'Ҳамаи лоиҳаҳо',
-      staleBackend: 'Бэкенди OpenAmer-ро навзояд, то ки лоиҳаҳо соз шавед — бэкенди шумо аз ин барномаи десктопӣ кӯҳнатар аст (Танзимот → Навсозӣҳо → Бэкенд).',
-      deleteConfirm: 'Ин лоиҳаи нигоҳдошташударо аз OpenAmer мегустард. Файлҳо, репозиторияҳои git ва дарахторҳои кори дасткорӣ намешаванд.',
+      staleBackend:
+        'Бэкенди OpenAmer-ро навзояд, то ки лоиҳаҳо соз шавед — бэкенди шумо аз ин барномаи десктопӣ кӯҳнатар аст (Танзимот → Навсозӣҳо → Бэкенд).',
+      deleteConfirm:
+        'Ин лоиҳаи нигоҳдошташударо аз OpenAmer мегустард. Файлҳо, репозиторияҳои git ва дарахторҳои кори дасткорӣ намешаванд.',
       startWork: 'Дарахтори кори нав',
       newWorktreeTitle: 'Дарахтори кори нав',
       newWorktreeDesc: 'Ба ин дарахтори корӣ номи шоҳбараро муайян кунед.',
@@ -1777,7 +1840,7 @@ export const tg = defineLocale({
       branchOff: () => ({ after: '', before: 'branch off ' }),
       enter: label => `Кушодани ${label}`,
       reorder: label => `Тартиби ${label}-ро иваз кунед`,
-      toggle: label => `Сессияҳои ${label}-ро иваз кунед`,
+      toggle: label => `Сессияҳои ${label}-ро иваз кунед`
     },
     groupAriaUngrouped: 'Гурӯҳбанд кардани сеансҳо аз рӯи фазои корӣ',
     showProjects: 'Намоиштани лоиҳаҳо',
@@ -1823,19 +1886,19 @@ export const tg = defineLocale({
       actionsFor: title => `Амалҳо барои ${title}`,
       handoffOrigin: platform => `Супоришуда аз ${platform}`,
       ownedByProfile: profile => `Профил: ${profile}`,
-      untitledChat: id => `Чат ${id}`,
+      untitledChat: id => `Чат ${id}`
     },
     dateDivider: {
       today: 'Дар вайрони имрӯз',
       yesterday: 'Дирӯз',
       thisWeek: 'Дар вайрони ҳафта',
       lastWeek: 'Ҳафтаи гузашта',
-      thisMonth: 'Дар вайрони моҳ',
+      thisMonth: 'Дар вайрони моҳ'
     },
     noMatch: query => `Ҳеҷ сессияе бо "${query}" мувофиқат накард.`,
     newSessionIn: label => `Сессияи нав дар ${label}`,
     showMoreIn: (count, label) => `Боз ҳам ${count} дар ${label} нишон диҳед`,
-    loadCount: step => `Боз ${step} бор кунед`,
+    loadCount: step => `Боз ${step} бор кунед`
   },
   composer: {
     message: 'Паём',
@@ -1876,7 +1939,7 @@ export const tg = defineLocale({
       '/resume': 'давом додан ба сессияи қаблӣ',
       '/details': 'идоҳаи дараҷаи тафсили транскрипт',
       '/copy': 'нусхагирии интихоб ё паёми охири ёрдамчи',
-      '/quit': 'бар аз openamer',
+      '/quit': 'бар аз openamer'
     },
     hotkeyDescs: {
       'composer.mention': 'файлҳо, папкаҳо, url-ҳо, git-ро ишрифт кардан',
@@ -1886,7 +1949,7 @@ export const tg = defineLocale({
       'composer.sendQueued': 'фириши давраи навбатӣ дар навбат',
       'keybinds.openPanel': 'ҳамаи миёбурҳои клавиатура',
       'composer.cancel': 'пӯшидани попавер · қатъ кардани иҷро',
-      'composer.history': 'айланиши попавер / таърих',
+      'composer.history': 'айланиши попавер / таърих'
     },
     attachUrlTitle: 'Пайваст кардани URL',
     attachUrlDesc: 'OpenAmer саҳифаро мегирад ва онро ҳамчун контекст ба ин давра илова мекунад.',
@@ -1904,7 +1967,8 @@ export const tg = defineLocale({
     queueResume: 'Давом додан',
     queueResumeTip: 'Бо дустӣ қатъ шудааст — фириши давраҳои навбатӣро аз нав давом диҳед',
     queueStuckTitle: 'Паём дар навбат настарда шуд',
-    queueStuckBody: 'Ҳар як навбати дар навбат ҳар вақт барои фиристан муваффакқият надошт. Он ҳанӯз дар навбат аст — дубора кӯшиши фиристани он.',
+    queueStuckBody:
+      'Ҳар як навбати дар навбат ҳар вақт барои фиристан муваффакқият надошт. Он ҳанӯз дар навбат аст — дубора кӯшиши фиристани он.',
     previewUnavailable: 'Пешгӯӣ дастпеш нест',
     dictating: 'Диктовӣ кардан',
     preparingAudio: 'Тайёр кардани садо',
@@ -1930,28 +1994,28 @@ export const tg = defineLocale({
       codeReview: {
         label: 'Бозди коди',
         description: 'Тағйири ҷорӣро барои хатолҳо, ҳолатҳои назарнагизда ва тестҳои наме existent барои тафтиш.',
-        text: 'Лутфан инро аз рӯи хатолҳо, регрессияҳо ва тестҳои наме existent боз диҳед.',
+        text: 'Лутфан инро аз рӯи хатолҳо, регрессияҳо ва тестҳои наме existent боз диҳед.'
       },
       implementationPlan: {
         label: 'Нақшаи татбиқ',
         description: 'Пеш аз дастгирии код равиши корро муайян кунед, то тағйирот марказӣ биманд.',
-        text: 'Лутфан пеш аз тағйири код як нақшаи мухтасри татбиқ тайёр кунед.',
+        text: 'Лутфан пеш аз тағйири код як нақшаи мухтасри татбиқ тайёр кунед.'
       },
       explainThis: {
         label: 'Инро шарҳ деҳ',
         description: 'Раванди кори коди интихобшударо шарҳ деҳ ва ба файлҳои асосӣ истинод кунед.',
-        text: 'Лутфан раванди инро шарҳ деҳ ва макони файлҳои асосиро нишон деҳ.',
-      },
+        text: 'Лутфан раванди инро шарҳ деҳ ва макони файлҳои асосиро нишон деҳ.'
+      }
     },
     wakingProfile: profile => `Бедори кардани ${profile}…`,
     newSessionPlaceholders: [
       'Мо чӣ месозем?',
       'Ба OpenAmer супориш диҳед',
-      "Дар фикри шумо чӣст?",
+      'Дар фикри шумо чӣст?',
       'Тавсиф кунед, ки чӣ лозим аст',
       'Ба чӣ бояд машғул шавем?',
       'Ҳар чизеро бипурсед',
-      'Start with a goal',
+      'Start with a goal'
     ],
     followUpPlaceholders: [
       'Send a follow-up',
@@ -1960,7 +2024,7 @@ export const tg = defineLocale({
       "What's next?",
       'Keep it going',
       'Push it further',
-      'Adjust or continue',
+      'Adjust or continue'
     ],
     queued: count => `${count} Queued`,
     queuedPaused: count => `${count} Queued — paused`,
@@ -1968,7 +2032,7 @@ export const tg = defineLocale({
     previewLabel: label => `Preview ${label}`,
     couldNotPreview: label => `Could not preview ${label}`,
     removeAttachment: label => `Remove ${label}`,
-    url: 'URL…',
+    url: 'URL…'
   },
   statusStack: {
     agents: 'Агентҳо',
@@ -1991,8 +2055,10 @@ export const tg = defineLocale({
       viewAsList: 'Ҳамчун рӯйхат дидан',
       revert: 'Бозгардостан',
       revertAll: 'Ҳамаро бозгардостан',
-      revertConfirm: 'Ҳамаи тағйирот ин файлро тарки карда, онро ба ҳолати ҷомъашуда барқарор карсем? Ин амалро бозгашт кардан наметавонад.',
-      revertAllConfirm: 'Ҳамаи тағйиротро тарки карда, файлҳоро ба ҳолати ҷомъашуда барқарор карсем? Ин амалро бозгашт кардан наметавонад.',
+      revertConfirm:
+        'Ҳамаи тағйирот ин файлро тарки карда, онро ба ҳолати ҷомъашуда барқарор карсем? Ин амалро бозгашт кардан наметавонад.',
+      revertAllConfirm:
+        'Ҳамаи тағйиротро тарки карда, файлҳоро ба ҳолати ҷомъашуда барқарор карсем? Ин амалро бозгашт кардан наметавонад.',
       staged: 'Ба индексашуд',
       noChanges: 'Тағйирот нест',
       notRepo: 'Ин як git ан нест',
@@ -2009,7 +2075,8 @@ export const tg = defineLocale({
       openPr: 'Кушодан PR',
       ghMissing: 'Насбкусти GitHub CLI (gh) ва воридшавӣ барои кушодани PR',
       agentShip: 'Аз OpenAmer хоҳид, ки PR кушорад',
-      agentShipPrompt: 'Таҳлили тағйиротҳои ҷорӣ, татбиди онҳо бо паёми равшанеи конвенсионалии татбид, интишони шоҳ ва кушодани пул-декхост.',
+      agentShipPrompt:
+        'Таҳлили тағйиротҳои ҷорӣ, татбиди онҳо бо паёми равшанеи конвенсионалии татбид, интишони шоҳ ва кушодани пул-декхост.',
       newBranch: 'Шоҳи нав',
       worktrees: 'Дараҳҳои корӣ',
       changed: count => `${count} changed`,
@@ -2017,12 +2084,12 @@ export const tg = defineLocale({
       behind: count => `${count} behind`,
       branchOffFrom: base => `New branch from ${base}`,
       switchTo: branch => `Switch to ${branch}`,
-      switchFailed: branch => `Could not switch to ${branch}`,
+      switchFailed: branch => `Could not switch to ${branch}`
     },
     background: count => `${count} Background`,
     subagents: count => `${count} Subagent${count === 1 ? '' : 's'}`,
     todos: (done, total) => `Tasks ${done}/${total}`,
-    exit: code => `exit ${code}`,
+    exit: code => `exit ${code}`
   },
   updates: {
     stages: {
@@ -2037,7 +2104,7 @@ export const tg = defineLocale({
       done: 'Аздарув пурра шуд',
       manual: 'Аз терминал нав диҳед',
       guiSkew: 'Аз барномаи десктоп нав диҳед',
-      error: 'Аздарув қатъ шудааст',
+      error: 'Аздарув қатъ шудааст'
     },
     checking: 'Аздарувҳо ҷуё мешаванд…',
     checkFailedTitle: 'Аздарувҳоро санҷида нашуд',
@@ -2056,15 +2123,19 @@ export const tg = defineLocale({
     updateNow: 'Ҳозир нав диҳед',
     maybeLater: 'Шояд инер',
     manualTitle: 'Аз терминали худро наврез кун',
-    manualBody: 'Шумо OpenAmer-ро аз сатри фармон насб кардед, аз ҳамин ҷо низ наврезҳо иҷро мешаванд. Инро дар терминали худ часб кун:',
+    manualBody:
+      'Шумо OpenAmer-ро аз сатри фармон насб кардед, аз ҳамин ҷо низ наврезҳо иҷро мешаванд. Инро дар терминали худ часб кун:',
     manualPickedUp: 'OpenAmer дар дигарбораи ки бароварда мешавад, ин навзоро мегирад.',
     guiSkewTitle: 'Наврез кардани барномаи компютерӣ',
-    guiSkewBody: 'Таҳмоил наврез шуд, аммо ин бастаи барномаи компютерӣ тағйир наёфт. Барои мувофиқ будан, барномаи компютерӣи OpenAmer-ро (AppImage / .deb / .rpm-и худ) наврез ё аз нав насб кунед.',
+    guiSkewBody:
+      'Таҳмоил наврез шуд, аммо ин бастаи барномаи компютерӣ тағйир наёфт. Барои мувофиқ будан, барномаи компютерӣи OpenAmer-ро (AppImage / .deb / .rpm-и худ) наврез ё аз нав насб кунед.',
     copy: 'Нусха кардан',
     copied: 'Нусха шуд',
     done: 'Анҷом шуд',
-    applyingBody: 'Барномаи навзди OpenAmer дар равзанаи алоҳида вазодиятро ба даст мегирад ва ҳама чизро ба низ меорад. Пас аз анҷом ёфтан, OpenAmer-ро ба тавр автоматӣ аз нав мекушояд. Лутфан ҳама бар OpenAmer-ро дар ҳама вақти наврез кардан аз нав накушоед.',
-    applyingBodyBackend: 'Таҳмоили дурӣ наврезро иҷро мекунад ва аз нав оғоз мешавад. OpenAmer пас аз баргардани он ба тавр автоматӣ пайваст мешавад.',
+    applyingBody:
+      'Барномаи навзди OpenAmer дар равзанаи алоҳида вазодиятро ба даст мегирад ва ҳама чизро ба низ меорад. Пас аз анҷом ёфтан, OpenAmer-ро ба тавр автоматӣ аз нав мекушояд. Лутфан ҳама бар OpenAmer-ро дар ҳама вақти наврез кардан аз нав накушоед.',
+    applyingBodyBackend:
+      'Таҳмоили дурӣ наврезро иҷро мекунад ва аз нав оғоз мешавад. OpenAmer пас аз баргардани он ба тавр автоматӣ пайваст мешавад.',
     applyingClose: 'Ҳама равзана дар вақти иҷро шудани наврез пӯшида мешавад, баъд OpenAmer аз худ аз нав мекушояд.',
     errorTitle: 'Наврез иҷро нашуд',
     errorBody: 'Ҳама чиз ду нест — ҳеҷ чиз гум нашуд. Шумо ҳоло метавонед аз нав кӯшиш кунед.',
@@ -2075,13 +2146,14 @@ export const tg = defineLocale({
       restarting: 'Таҳмоил барои бор кардани навз аз нав оғоз мешавад…',
       notAvailable: 'Барои ин таҳмоил наврез даст нест.',
       failed: 'Наврез кардани таҳмоил ноком шуд.',
-      noReturn: 'Сервер қатъом бар наомад. Навзодиш шояд аз даст рафта бошад — хости серверро тафтиш кун.',
+      noReturn: 'Сервер қатъом бар наомад. Навзодиш шояд аз даст рафта бошад — хости серверро тафтиш кун.'
     },
     appErrors: {
-      updateLocked: 'Навзодиш бекор шуд: як равзанаи дигари OpenAmer ё терминали `openamer` ин таттиқро кушода нигоҳ доштааст. Онро пӯшид ва аз нав кӯшиш кун.',
-      updateFailed: 'Навзодиш аз даст на рафт. Нигоҳ набард — ҳеҷ чиз гум нашуд. Акнун аз нав кӯшиш мумкин аст.',
+      updateLocked:
+        'Навзодиш бекор шуд: як равзанаи дигари OpenAmer ё терминали `openamer` ин таттиқро кушода нигоҳ доштааст. Онро пӯшид ва аз нав кӯшиш кун.',
+      updateFailed: 'Навзодиш аз даст на рафт. Нигоҳ набард — ҳеҷ чиз гум нашуд. Акнун аз нав кӯшиш мумкин аст.'
     },
-    moreChanges: count => `+ ${count} more change${count === 1 ? '' : 's'} included.`,
+    moreChanges: count => `+ ${count} more change${count === 1 ? '' : 's'} included.`
   },
   install: {
     stageStates: {
@@ -2089,7 +2161,7 @@ export const tg = defineLocale({
       running: 'Дар ҳамаи таттиқ',
       succeeded: 'Анҷом шуд',
       skipped: 'Гузашта шуд',
-      failed: 'Нокомуд',
+      failed: 'Нокомуд'
     },
     oneTimeTitle: 'Барои OpenAmer як мартак таттиқ лозим аст',
     installCommand: 'Фармони таттиқ',
@@ -2098,10 +2170,12 @@ export const tg = defineLocale({
     installTo: 'Дар куҷо таттиқ мешавад',
     retryAfterRun: 'Ман онро иҷро крӯм — аз нав кӯшиш',
     setupChoiceTitle: 'Танзими OpenAmer Desktop',
-    setupChoiceDesc: 'Ин барномаро ба шлюзи OpenAmer-и мавҷуд пайваст кун ё OpenAmer-ро дар ин компютер маҳалӣ таттиқ кун.',
+    setupChoiceDesc:
+      'Ин барномаро ба шлюзи OpenAmer-и мавҷуд пайваст кун ё OpenAmer-ро дар ин компютер маҳалӣ таттиқ кун.',
     connectExistingTitle: 'Пайваст ба OpenAmer-и мавҷуд',
     connectExistingShort: 'Пайвасти мавҷуд',
-    connectExistingDesc: 'Аз бэкенди дурда бо токени сессия ё воридшавӣ дар браузер истифода баред. Таттиқи маҳалӣ оғоз намешавад.',
+    connectExistingDesc:
+      'Аз бэкенди дурда бо токени сессия ё воридшавӣ дар браузер истифода баред. Таттиқи маҳалӣ оғоз намешавад.',
     installLocalTitle: 'OpenAmer-ро маҳалӣ таттиқ кун',
     incompleteTokenTest: 'Пеш аз санҷиши ин интернет, аломаи сессияро воред.',
     testConnection: 'Санҷиши пайвастӣ',
@@ -2110,8 +2184,10 @@ export const tg = defineLocale({
     failedTitle: 'Насосӣ ноком шуд',
     settingUpTitle: 'Танзими OpenAmer Agent',
     finishingTitle: 'Анҷом додан',
-    failedDesc: 'Яке аз қадамҳои насосӣ ноком шуд. Дар Windows ин метавонад рӯй диҳад, агар OpenAmer CLI ё дастшуворӣ дигар кор кунад. Ҳамаи OpenAmer-и кор кардаро қатъ кунед ва дубора кӯшиш кунед. Барои матни пурра ба зери муфаққалӣ ё логии дастшуворӣ нигоҳ кунед.',
-    activeDesc: 'Ин як тарҷиби якмартагист. Насоси OpenAmer вобастагиҳоро бор мекунад ва дастгоҳи шуморо танзим мекунад. Оғозҳои оянда ин қадаро намегузаранд.',
+    failedDesc:
+      'Яке аз қадамҳои насосӣ ноком шуд. Дар Windows ин метавонад рӯй диҳад, агар OpenAmer CLI ё дастшуворӣ дигар кор кунад. Ҳамаи OpenAmer-и кор кардаро қатъ кунед ва дубора кӯшиш кунед. Барои матни пурра ба зери муфаққалӣ ё логии дастшуворӣ нигоҳ кунед.',
+    activeDesc:
+      'Ин як тарҷиби якмартагист. Насоси OpenAmer вобастагиҳоро бор мекунад ва дастгоҳи шуморо танзим мекунад. Оғозҳои оянда ин қадаро намегузаранд.',
     fetchingManifest: 'Бор кардани рӯйхати насосӣ...',
     error: 'Хато',
     hideOutput: 'Пинҳон кардани натиҷаи насосӣ',
@@ -2123,12 +2199,15 @@ export const tg = defineLocale({
     copiedOutput: 'Нусхагиро шуд!',
     copyOutput: 'Нусхагирии натиҷа',
     reloadRetry: 'Аз нав бор ва дубора кӯшиш',
-    installLocalDesc: 'OpenAmer-ро дастгир кунед, муҳити Python-и онро созед ва сервери манбаъро дар ин компютер кор баред.',
+    installLocalDesc:
+      'OpenAmer-ро дастгир кунед, муҳити Python-и онро созед ва сервери манбаъро дар ин компютер кор баред.',
     localStartUnavailable: 'Намудан маҳаллӣ оғоз нашуд. OpenAmer Desktop-ро аз нав оғоз карда, дубора кӯшиш кунед.',
     remoteSetupTitle: 'Пайваст шудан ба OpenAmer-и мавҷуда',
-    remoteSetupDesc: 'URL-и шлюз-и худро ворид кунед. OpenAmer Desktop муайян мекунад, ки токен ё воридшавӣ бо браузер лозим аст ё не.',
+    remoteSetupDesc:
+      'URL-и шлюз-и худро ворид кунед. OpenAmer Desktop муайян мекунад, ки токен ё воридшавӣ бо браузер лозим аст ё не.',
     remoteUrlTitle: 'URL-и шлюз',
-    remoteUrlDesc: 'URL-и асосии шлюзи OpenAmer-ро истифода баред. Дар ҳолати дур будан, https://-ро ҳам дар бар гиред.',
+    remoteUrlDesc:
+      'URL-и асосии шлюзи OpenAmer-ро истифода баред. Дар ҳолати дур будан, https://-ро ҳам дар бар гиред.',
     remoteUrlPlaceholder: 'https://gateway.example.com/openamer',
     probing: 'Аутентификатсияи шлюз мушаххас карда мешавад...',
     probeError: 'Ба шлюзи OpenAmer-и мазкур дастгирӣ нашуд.',
@@ -2143,13 +2222,14 @@ export const tg = defineLocale({
     tokenDesc: 'Токени сессияро аз файли `.env`-и шлюзи дур часб кунед.',
     pasteSessionToken: 'Токени сессияро часб кунед',
     incompleteSignInTest: 'Пеш аз санҷиши шлюзи маҳдуд бо OAuth ворид шавед.',
-    unsupportedDesc: platform => `Automated first-launch install isn’t available on ${platform} yet. Open Terminal and run the command below, then relaunch this app. Subsequent launches will skip this step.`,
+    unsupportedDesc: platform =>
+      `Automated first-launch install isn’t available on ${platform} yet. Open Terminal and run the command below, then relaunch this app. Subsequent launches will skip this step.`,
     authNeedsOauth: provider => `Sign in with ${provider} before testing this gateway.`,
     signInWith: provider => `Sign in with ${provider}`,
     testSucceeded: (baseUrl, version) => `Connected to ${baseUrl}${version ? ` (${version})` : ''}.`,
     progress: (completed, total) => `${completed} of ${total} steps complete`,
     currentStage: stage => ` -- now: ${stage}`,
-    lines: count => `${count} line${count === 1 ? '' : 's'}`,
+    lines: count => `${count} line${count === 1 ? '' : 's'}`
   },
   modelPicker: {
     loadFailed: 'Моделҳоро бор кардан нашуд',
@@ -2165,13 +2245,13 @@ export const tg = defineLocale({
     unknown: '(unknown)',
     search: 'Filter providers and models...',
     noModels: 'No models found.',
-    addProvider: 'Add provider',
+    addProvider: 'Add provider'
   },
   modelVisibility: {
     title: 'Моделҳо',
     search: 'Ҷои моделҳо',
     noAuthenticatedProviders: 'Провайдерҳои ба аутентификатӣшуда нестанд.',
-    addProvider: 'Иловаи провайдер…',
+    addProvider: 'Иловаи провайдер…'
   },
   shell: {
     windowControls: 'Идораи равзана',
@@ -2182,7 +2262,7 @@ export const tg = defineLocale({
       noModels: 'Модел ёфт нашуд',
       editModels: 'Таҳрири моделҳо…',
       refreshModels: 'Нав кардани моделҳо',
-      fast: 'Тез',
+      fast: 'Тез'
     },
     gatewayMenu: {
       checkingInference: 'Санҷиши инференс',
@@ -2197,7 +2277,7 @@ export const tg = defineLocale({
       offline: 'Offline',
       inferenceReady: 'Inference ready',
       inferenceNotReady: 'Inference not ready',
-      connection: label => `Connection: ${label}`,
+      connection: label => `Connection: ${label}`
     },
     approvalMode: {
       title: 'Ҳолати тасдиқ',
@@ -2207,7 +2287,7 @@ export const tg = defineLocale({
       smartDescription: 'Автоматӣ арзёбӣ кардани амалҳо ва пурсиш ҳар он ҷо',
       off: 'Хомӯш',
       offDescription: 'Иҷро бе пешнишодҳои тасдиқ',
-      ariaLabel: mode => `Approval mode: ${mode}`,
+      ariaLabel: mode => `Approval mode: ${mode}`
     },
     statusbar: {
       unknown: 'Номаълум',
@@ -2227,19 +2307,21 @@ export const tg = defineLocale({
           subagent_definitions: 'Таърифи зердефакҳо',
           system_prompt: 'Системный промпт',
           tool_definitions: 'Таърифи абзорҳо',
-          mcp: 'MCP',
+          mcp: 'MCP'
         },
         empty: 'Ҳанӯз маълумоти контекст нест',
         loading: 'Баргирии таҳлилӣ…',
         title: 'Истифодаи контекст',
         percentFull: percent => `${percent}% Full`,
-        tokenSummary: (used, max) => `${used} / ${max} Tokens`,
+        tokenSummary: (used, max) => `${used} / ${max} Tokens`
       },
       openContextUsage: 'Кушоди таҳлили истифодаи контекст',
       session: 'Давра',
       runtimeSessionElapsed: 'Вақти сарфашуда дар давраи иҷро',
-      yoloOn: 'YOLO фаъол — фармони хатарнок ба тавқар автоматӣ тасдиқ мешавад. Барои хомӯш кардан клик кунед. Shift+click онро дар ҳама ҷоҳр мегузарад.',
-      yoloOff: 'YOLO хомӯш — барои тасдиқи автоматии фармони хатарнок клик кунед. Shift+click онро дар ҳама ҷоҳр мегузарад.',
+      yoloOn:
+        'YOLO фаъол — фармони хатарнок ба тавқар автоматӣ тасдиқ мешавад. Барои хомӯш кардан клик кунед. Shift+click онро дар ҳама ҷоҳр мегузарад.',
+      yoloOff:
+        'YOLO хомӯш — барои тасдиқи автоматии фармони хатарнок клик кунед. Shift+click онро дар ҳама ҷоҳр мегузарад.',
       modelNone: 'ҳеҷ',
       noModel: 'модел нест',
       switchModel: 'Ҷоиши модел',
@@ -2282,7 +2364,7 @@ export const tg = defineLocale({
       failed: count => `${count} failed`,
       running: count => `${count} running`,
       modelTitle: (provider, model) => `Model · ${provider}: ${model}`,
-      providerModelTitle: (provider, model) => `${provider} · ${model}`,
+      providerModelTitle: (provider, model) => `${provider} · ${model}`
     },
     modelOptions: {
       noOptions: 'No options for this model',
@@ -2298,8 +2380,8 @@ export const tg = defineLocale({
       max: 'Max',
       ultra: 'Ultra',
       updateFailed: 'Model option update failed',
-      fastFailed: 'Fast mode update failed',
-    },
+      fastFailed: 'Fast mode update failed'
+    }
   },
   rightSidebar: {
     aria: 'Бурдаи рост',
@@ -2335,7 +2417,7 @@ export const tg = defineLocale({
     terminalNew: 'New terminal',
     terminalCloseOthers: 'Close others',
     terminalCloseAll: 'Close all',
-    addToChat: 'Add to chat',
+    addToChat: 'Add to chat'
   },
   preview: {
     opening: 'Кушодан...',
@@ -2357,7 +2439,8 @@ export const tg = defineLocale({
     editing: 'Дар ҳоли таҳрир',
     unsavedChanges: 'Тағйироти саҳтнашуда',
     diskChangedTitle: 'Файл дар диск тағйир ёфт',
-    diskChangedBody: 'Ин файл аз вақте кушодани шумо тағйир ёфтааст. Онро бо варианти худ ҷои хушкор кардан ё тағйироти худро бекор карда, аз нав бор кунед?',
+    diskChangedBody:
+      'Ин файл аз вақте кушодани шумо тағйир ёфтааст. Онро бо варианти худ ҷои хушкор кардан ё тағйироти худро бекор карда, аз нав бор кунед?',
     overwrite: 'Боз аз нав соз',
     discardReload: 'Ташкод кун ва аз нав бор кун',
     console: {
@@ -2378,7 +2461,7 @@ export const tg = defineLocale({
       sentTitle: 'Ба чат фиришта шуд',
       messages: count => `${count} console messages`,
       selected: count => `${count} selected`,
-      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} added to composer`,
+      sentMessage: count => `${count} log entr${count === 1 ? 'y' : 'ies'} added to composer`
     },
     web: {
       appFailedToBoot: 'Барномаи пешдиё наметавонад оғоз ёбад',
@@ -2399,9 +2482,11 @@ export const tg = defineLocale({
       reloadingNow: 'Пешмост ҳозир аз бор бароварда мешавад.',
       restartFailedTitle: 'Аз нав гузаштани пешмост ноком буд',
       restartFailedMessage: 'OpenAmer наметавонад серверро аз нав гузорад.',
-      stillWorking: 'OpenAmer ҳанӯз кор мекунад, аммо натиҷаи аз нав гузаришан то ҳол наёбарад. Фармони сервер мумкин аст дар пеш ҷойгир истода бошад.',
+      stillWorking:
+        'OpenAmer ҳанӯз кор мекунад, аммо натиҷаи аз нав гузаришан то ҳол наёбарад. Фармони сервер мумкин аст дар пеш ҷойгир истода бошад.',
       workspaceReloading: 'Фазои корӣ тағйир ёфт, пешмост аз бор бароварда мешавад',
-      moduleMimeDescription: 'Скриптҳои модул бо навъи MIME-и нодуруст пеш дода мешаванд. Ин одактан маъно дорад, ки сервери файлҳои статикӣ ба ҷои сервери таҳлилгии лоиҳа, барномаи Vite/React-ро пеш мекунад.',
+      moduleMimeDescription:
+        'Скриптҳои модул бо навъи MIME-и нодуруст пеш дода мешаванд. Ин одактан маъно дорад, ки сервери файлҳои статикӣ ба ҷои сервери таҳлилгии лоиҳа, барномаи Vite/React-ро пеш мекунад.',
       unreachableDescription: 'Саҳифаи пешмост дастрас нест.',
       fallbackTitle: 'Пешмост',
       lookingRestart: taskId => `OpenAmer is looking for a preview server to restart (${taskId})`,
@@ -2412,7 +2497,7 @@ export const tg = defineLocale({
       filesChanged: (count, url) => `${count} file changes, reloading preview: ${url}`,
       watchFailed: message => `Could not watch preview file: ${message}`,
       loadFailedConsole: (code, message) => `Load failed${code ? ` (${code})` : ''}: ${message}`,
-      openTarget: url => `Open ${url}`,
+      openTarget: url => `Open ${url}`
     },
     tab: 'Preview',
     closeTab: label => `Close ${label}`,
@@ -2425,7 +2510,7 @@ export const tg = defineLocale({
     binaryBody: label => `Previewing ${label} may show unreadable text.`,
     largeBody: (label, size) => `${label} is ${size}. OpenAmer will only show the first 512 KB.`,
     noInlineBody: mimeType => `${mimeType || 'This file type'} can still be attached as context.`,
-    saveFailed: message => `Couldn't save: ${message}`,
+    saveFailed: message => `Couldn't save: ${message}`
   },
   assistant: {
     thread: {
@@ -2456,15 +2541,17 @@ export const tg = defineLocale({
       copy: 'Нусха',
       refresh: 'Нав кардан',
       moreActions: 'Амалҳои бештар',
-      resumeWhenBackgroundDone: count => count === 1
+      resumeWhenBackgroundDone: count =>
+        count === 1
           ? 'Will resume when the background task finishes'
           : `Will resume when ${count} background tasks finish`,
       today: time => `Today, ${time}`,
-      yesterday: time => `Yesterday, ${time}`,
+      yesterday: time => `Yesterday, ${time}`
     },
     clarify: {
       lateAnswerTip: 'Ҷавобро ҳамчун паём одаконда тайёр соз',
-      lateAnswerHint: 'Ин пурсист диқат намекунад. Барои тайёр кардани он ҳамчун паём одаконда як варианти интихоб кунед.',
+      lateAnswerHint:
+        'Ин пурсист диқат намекунад. Барои тайёр кардани он ҳамчун паём одаконда як варианти интихоб кунед.',
       notReady: 'Clarify request is not ready yet',
       gatewayDisconnected: 'OpenAmer gateway is not connected',
       sendFailed: 'Could not send clarify response',
@@ -2474,7 +2561,7 @@ export const tg = defineLocale({
       skip: 'Skip',
       skipped: 'Skipped',
       continueLabel: 'Continue',
-      lateAnswer: (question, choice) => `Re: "${question}" — my answer: ${choice}`,
+      lateAnswer: (question, choice) => `Re: "${question}" — my answer: ${choice}`
     },
     tool: {
       code: 'Код',
@@ -2510,11 +2597,11 @@ export const tg = defineLocale({
         ran: 'Ran',
         running: 'Running',
         ranCode: 'Ran code',
-        runningCode: 'Scripting',
+        runningCode: 'Scripting'
       },
       prefixes: {
         browser: 'Browser',
-        web: 'Web',
+        web: 'Web'
       },
       titleTemplates: {
         actionCommand: (action, command) => `${action} ${command}`,
@@ -2522,120 +2609,120 @@ export const tg = defineLocale({
         actionTarget: (action, target) => `${action} ${target}`,
         prefixedDone: (prefix, action) => `${prefix} ${action}`,
         runningPrefixedTool: (prefix, action) => `Running ${prefix.toLowerCase()} ${action.toLowerCase()}`,
-        runningTool: action => `Running ${action.toLowerCase()}`,
+        runningTool: action => `Running ${action.toLowerCase()}`
       },
       titles: {
         browser_click: {
           done: 'Clicked page element',
           pending: 'Clicking page element',
-          pendingAction: 'Clicking',
+          pendingAction: 'Clicking'
         },
         browser_fill: {
           done: 'Filled form field',
           pending: 'Filling form field',
-          pendingAction: 'Filling',
+          pendingAction: 'Filling'
         },
         browser_navigate: {
           done: 'Opened page',
           pending: 'Opening page',
-          pendingAction: 'Opening',
+          pendingAction: 'Opening'
         },
         browser_snapshot: {
           done: 'Captured page snapshot',
           pending: 'Capturing page snapshot',
-          pendingAction: 'Capturing',
+          pendingAction: 'Capturing'
         },
         browser_take_screenshot: {
           done: 'Captured screenshot',
           pending: 'Capturing screenshot',
-          pendingAction: 'Capturing',
+          pendingAction: 'Capturing'
         },
         browser_type: {
           done: 'Typed on page',
           pending: 'Typing on page',
-          pendingAction: 'Typing',
+          pendingAction: 'Typing'
         },
         clarify: {
           done: 'Asked a question',
           pending: 'Asking a question',
-          pendingAction: 'Asking',
+          pendingAction: 'Asking'
         },
         cronjob: {
           done: 'Cron job',
           pending: 'Scheduling cron job',
-          pendingAction: 'Scheduling',
+          pendingAction: 'Scheduling'
         },
         edit_file: {
           done: 'Edited file',
           pending: 'Editing file',
-          pendingAction: 'Editing',
+          pendingAction: 'Editing'
         },
         execute_code: {
           done: 'Ran code',
           pending: 'Scripting',
-          pendingAction: 'Scripting',
+          pendingAction: 'Scripting'
         },
         image_generate: {
           done: 'Generated image',
           pending: 'Generating image',
-          pendingAction: 'Generating',
+          pendingAction: 'Generating'
         },
         list_files: {
           done: 'Listed files',
           pending: 'Listing files',
-          pendingAction: 'Listing',
+          pendingAction: 'Listing'
         },
         patch: {
           done: 'Patched file',
           pending: 'Patching file',
-          pendingAction: 'Patching',
+          pendingAction: 'Patching'
         },
         read_file: {
           done: 'Read file',
           pending: 'Reading file',
-          pendingAction: 'Reading',
+          pendingAction: 'Reading'
         },
         search_files: {
           done: 'Searched files',
           pending: 'Searching files',
-          pendingAction: 'Searching',
+          pendingAction: 'Searching'
         },
         session_search_recall: {
           done: 'Searched session history',
           pending: 'Searching session history',
-          pendingAction: 'Searching',
+          pendingAction: 'Searching'
         },
         terminal: {
           done: 'Ran command',
           pending: 'Running command',
-          pendingAction: 'Running',
+          pendingAction: 'Running'
         },
         todo: {
           done: 'Updated todos',
           pending: 'Updating todos',
-          pendingAction: 'Updating',
+          pendingAction: 'Updating'
         },
         vision_analyze: {
           done: 'Analyzed image',
           pending: 'Analyzing image',
-          pendingAction: 'Analyzing',
+          pendingAction: 'Analyzing'
         },
         web_extract: {
           done: 'Read webpage',
           pending: 'Reading webpage',
-          pendingAction: 'Reading',
+          pendingAction: 'Reading'
         },
         web_search: {
           done: 'Searched web',
           pending: 'Searching web',
-          pendingAction: 'Searching',
+          pendingAction: 'Searching'
         },
         write_file: {
           done: 'Edited file',
           pending: 'Editing file',
-          pendingAction: 'Editing',
-        },
-      },
+          pendingAction: 'Editing'
+        }
+      }
     },
     approval: {
       gatewayDisconnected: 'OpenAmer gateway is not connected',
@@ -2648,9 +2735,10 @@ export const tg = defineLocale({
       jumpToApproval: 'Approval needed',
       reject: 'Reject',
       alwaysTitle: 'Always allow this command?',
-      alwaysDescription: pattern => `This adds the “${pattern}” pattern to your permanent allowlist (~/.openamer/config.yaml). OpenAmer won’t ask again for commands like this — in this session or any future one.`,
-      alwaysAllow: 'Always allow',
-    },
+      alwaysDescription: pattern =>
+        `This adds the “${pattern}” pattern to your permanent allowlist (~/.openamer/config.yaml). OpenAmer won’t ask again for commands like this — in this session or any future one.`,
+      alwaysAllow: 'Always allow'
+    }
   },
   zones: {
     custom: 'Фардӣ',
@@ -2659,19 +2747,22 @@ export const tg = defineLocale({
     nameLayoutPlaceholder: 'Ба ин тарҳ ном диҳед…',
     zoneEditorTitle: 'Таҳриргари минтақа',
     editorHintPre: 'Барои тақсим кардан клик кунед·',
-    editorHintPost: 'хатро баръакс мекунад · барои як кардан ба болои минтақаҳо кашёд · барои тағйир додани андоза хоҳирони муштарак кашёд',
+    editorHintPost:
+      'хатро баръакс мекунад · барои як кардан ба болои минтақаҳо кашёд · барои тағйир додани андоза хоҳирони муштарак кашёд',
     templateColumns: 'Сутунҳо',
     templateRows: 'Қаторҳо',
     templateGrid: 'Шабарона',
     templatePriority: 'Афзалият',
     saveApply: 'Нигоҳ дор ва татбиқ деҳ',
-    notExpressible: 'ин тарҳ бо ҳам қуфс мешавад (чархӯ) — ҳанӯз ҳамчун тақсимҳои дастгиршаванда ифода карда наметавонад',
+    notExpressible:
+      'ин тарҳ бо ҳам қуфс мешавад (чархӯ) — ҳанӯз ҳамчун тақсимҳои дастгиршаванда ифода карда наметавонад',
     showHeader: 'Show header',
     hideHeader: 'Hide header',
     minimize: 'Minimize',
     restore: 'Restore',
     closeRunningTitle: 'Close running tab?',
-    closeRunningBody: 'This chat is still working (or waiting on your input). Closing the tab hides it — the session keeps its progress and can be reopened from the sidebar.',
+    closeRunningBody:
+      'This chat is still working (or waiting on your input). Closing the tab hides it — the session keeps its progress and can be reopened from the sidebar.',
     closeRunningConfirm: 'Close tab',
     closeOthers: 'Close others',
     closeToRight: 'Close to the right',
@@ -2695,7 +2786,7 @@ export const tg = defineLocale({
     mergeZones: count => `Merge ${count} zones`,
     customZoneName: count => `Custom ${count}-zone`,
     layoutNamePlaceholder: fallback => `Layout name (${fallback})`,
-    zoneCount: count => `${count} zones`,
+    zoneCount: count => `${count} zones`
   },
   desktop: {
     cwdChangeFailed: 'Иваз кардани раваи корӣ ноком шуд',
@@ -2726,7 +2817,7 @@ export const tg = defineLocale({
       timedOut: 'Дар интизори gateway вақт там шуд. Оё `openamer gateway` кор мекунад?',
       success: platform => `Handed off to ${platform}. Resume here anytime.`,
       systemNote: platform => `↻ Handed off to ${platform} — resume here anytime.`,
-      failed: error => `Handoff failed: ${error}`,
+      failed: error => `Handoff failed: ${error}`
     },
     audioReadFailed: 'Could not read recorded audio',
     sessionUnavailable: 'Session unavailable',
@@ -2742,7 +2833,8 @@ export const tg = defineLocale({
     yoloSystem: active => `YOLO ${active ? 'on' : 'off'} for this session`,
     yoloTitle: 'YOLO',
     yoloToggleFailed: 'Could not toggle YOLO',
-    profileStatus: current => `Profile: ${current}. Use /profile <name> or the "New session" picker to start a chat in another profile.`,
+    profileStatus: current =>
+      `Profile: ${current}. Use /profile <name> or the "New session" picker to start a chat in another profile.`,
     unknownProfile: 'Unknown profile',
     noProfileNamed: (target, available) => `No profile named "${target}". Available: ${available}`,
     newChatsProfile: name => `New chats will use profile ${name}.`,
@@ -2753,7 +2845,8 @@ export const tg = defineLocale({
     editFailed: 'Edit failed',
     resumeFailed: 'Resume failed',
     resumeStrandedTitle: "Couldn't load this session",
-    resumeStrandedBody: 'The connection to this session failed and automatic retries gave up. Check that the gateway is running, then try again.',
+    resumeStrandedBody:
+      'The connection to this session failed and automatic retries gave up. Check that the gateway is running, then try again.',
     resumeRetry: 'Retry',
     nothingToBranch: 'Nothing to branch',
     branchNeedsChat: 'Start or resume a chat before branching.',
@@ -2764,31 +2857,31 @@ export const tg = defineLocale({
     branchFailed: 'Branch failed',
     deleteFailed: 'Delete failed',
     archived: 'Archived',
-    archiveFailed: 'Archive failed',
+    archiveFailed: 'Archive failed'
   },
   errors: {
     genericFailure: 'Чизе нодуруст шуд',
     boundaryTitle: 'Дар интерфейс чизе вайрон шуд',
     boundaryDesc: 'Намоиш ба хатои ғайричаён дар рӯ баст. Чатҳо ва танзимҳои шумо бехавфанд.',
     reloadWindow: 'Панелро аз нав боркун',
-    openLogs: 'Логҳоро кушод',
+    openLogs: 'Логҳоро кушод'
   },
   ui: {
     search: {
-      clear: 'Ҷустуриро тоза кун',
+      clear: 'Ҷустуриро тоза кун'
     },
     pagination: {
       label: 'Саҳифабандӣ',
       previous: 'Қаблӣ',
       previousAria: 'Ба саҳифаи қаблӣ гузаред',
       next: 'Баъдӣ',
-      nextAria: 'Ба саҳифаи баъдӣ гузаред',
+      nextAria: 'Ба саҳифаи баъдӣ гузаред'
     },
     sidebar: {
       title: 'Менюи боксӣ',
       description: 'Менюи боксии мобилро нишон медиҳад.',
-      toggle: 'Менюи боксиро кушод ё пӯшод',
-    },
+      toggle: 'Менюи боксиро кушод ё пӯшод'
+    }
   },
   common: {
     apply: 'səhifəni tətbiq et',
@@ -2829,7 +2922,7 @@ export const tg = defineLocale({
     update: 'Нав кардан',
     tryHint: term => `“${term}” yoxla`,
     on: 'Açıq',
-    off: 'Qapalı',
+    off: 'Qapalı'
   },
   fileMenu: {
     revealFinder: 'Finder-də göstər',
@@ -2844,7 +2937,7 @@ export const tg = defineLocale({
     renameLabel: 'Yeni ad',
     deleteTitle: name => `${name} silinsin?`,
     deleteBody: 'O, Zibil qutusuna köçürüləcək — oradan bərpa edə bilərsiniz.',
-    pathCopied: 'Yol kopyalandı',
+    pathCopied: 'Yol kopyalandı'
   },
   boot: {
     ready: 'OpenAmer Desktop hazırdır',
@@ -2854,7 +2947,7 @@ export const tg = defineLocale({
       loadingSettings: 'OpenAmer parametrləri yüklənir',
       loadingSessions: 'Son sessiyalar yüklənir',
       startingDesktopConnection: 'Masaüstü bağlantısı qurulur',
-      startingOpenAmerDesktop: 'OpenAmer Desktop başladılır…',
+      startingOpenAmerDesktop: 'OpenAmer Desktop başladılır…'
     },
     errors: {
       backgroundExited: 'OpenAmer fon prosesi dayandı.',
@@ -2863,13 +2956,15 @@ export const tg = defineLocale({
       desktopBootFailed: 'Masaüstü yüklənməsi uğursuz oldu',
       gatewayConnectionLost: 'Şlüzlə bağlantı kəsildi',
       gatewaySignInRequired: 'Şlüzə giriş tələb olunur',
-      ipcBridgeUnavailable: 'Masaüstü IPC körpüsü əlçatmazdır.',
+      ipcBridgeUnavailable: 'Masaüstü IPC körpüsü əlçatmazdır.'
     },
     failure: {
-      title: "OpenAmer оғоз нашуд",
-      description: "Дарвозаи пасзамина оғоз нашуд. Яке аз қадамҳои барқарорсозии зерро санҷед. Ҳеҷ кадоми онҳо суҳбатҳо ё танзимоти шуморо нест намекунад.",
+      title: 'OpenAmer оғоз нашуд',
+      description:
+        'Дарвозаи пасзамина оғоз нашуд. Яке аз қадамҳои барқарорсозии зерро санҷед. Ҳеҷ кадоми онҳо суҳбатҳо ё танзимоти шуморо нест намекунад.',
       remoteTitle: 'Вуруд ба дарвозаи дурдаст лозим аст',
-      remoteDescription: 'Муҳлати нишасти дарвозаи дурдасти шумо ба охир расид. Барои пайвастшавии дубора аз нав ворид шавед. Ҳеҷ кадоми ин амалҳо суҳбатҳо ё танзимоти шуморо нест намекунад.',
+      remoteDescription:
+        'Муҳлати нишасти дарвозаи дурдасти шумо ба охир расид. Барои пайвастшавии дубора аз нав ворид шавед. Ҳеҷ кадоми ин амалҳо суҳбатҳо ё танзимоти шуморо нест намекунад.',
       retry: 'Аз нав кӯшидан',
       repairInstall: 'Таъмири насб',
       useLocalGateway: 'Истифодаи шлюзи маҳаллӣ',
@@ -2877,7 +2972,8 @@ export const tg = defineLocale({
       back: 'Бозгашт',
       openLogs: 'Кушодани сабтҳо',
       repairHint: 'Таъмир насбкунандаро дубора иҷро мекунад ва дар компютери нав метавонад чанд дақиқа тӯл кашад.',
-      remoteSignInHint: signInLabel => `Аз нишасти захирашудаи браузери дурдаст мебарояд, сипас ${signInLabel}-ро мекушояд. Барои гузаштан ба сервери дохилӣ шлюзи маҳаллиро истифода баред.`,
+      remoteSignInHint: signInLabel =>
+        `Аз нишасти захирашудаи браузери дурдаст мебарояд, сипас ${signInLabel}-ро мекушояд. Барои гузаштан ба сервери дохилӣ шлюзи маҳаллиро истифода баред.`,
       signOutAndSignIn: 'Баромадан ва ворид шудан',
       remoteFailureHint: 'Нишонии URL-и шлюз ва вурудро дар танзимоти шлюз санҷед ё ба шлюзи маҳаллӣ гузаред.',
       hideRecentLogs: 'Пинҳон кардани сабтҳои охирин',
@@ -2889,11 +2985,12 @@ export const tg = defineLocale({
       signInFailed: 'Воридшавӣ ноком шуд',
       signInToRemoteGateway: 'Ба дарвозаи дурдаст ворид шавед',
       signInWithProvider: provider => `Бо ${provider} ворид шавед`,
-      identityProvider: 'провайдери тасдиқи шахсияти шумо',
-    },
+      identityProvider: 'провайдери тасдиқи шахсияти шумо'
+    }
   },
   remoteDisplayBanner: {
-    message: reason => `Тасвирсозии нармафзорӣ фаъол аст — намоишгари дурдаст ошкор шуд (${reason}). Шитобдиҳии GPU барои пешгирии милт-милткунӣ ғайрифаъол аст.`,
+    message: reason =>
+      `Тасвирсозии нармафзорӣ фаъол аст — намоишгари дурдаст ошкор шуд (${reason}). Шитобдиҳии GPU барои пешгирии милт-милткунӣ ғайрифаъол аст.`
   },
   language: {
     label: 'Забон',
@@ -2902,7 +2999,7 @@ export const tg = defineLocale({
     saveError: 'Навсозии забон ноком шуд',
     switchTo: 'Забонро иваз кунед',
     searchPlaceholder: 'Ҷустуҷӯи забонҳо…',
-    noResults: 'Ягон забон ёфт нашуд',
+    noResults: 'Ягон забон ёфт нашуд'
   },
   onboarding: {
     headerTitle: "Let's get you setup with OpenAmer Agent",
@@ -2922,28 +3019,29 @@ export const tg = defineLocale({
     apiKeyOptions: {
       fireworks: {
         short: 'direct model API',
-        description: 'Direct access to models hosted by Fireworks AI.',
+        description: 'Direct access to models hosted by Fireworks AI.'
       },
       openrouter: {
         short: 'one key, many models',
-        description: 'Hosts hundreds of models behind a single key. Good default for new installs.',
+        description: 'Hosts hundreds of models behind a single key. Good default for new installs.'
       },
       openai: {
         short: 'GPT-class models',
-        description: 'Direct access to OpenAI models.',
+        description: 'Direct access to OpenAI models.'
       },
       gemini: {
         short: 'Gemini models',
-        description: 'Direct access to Google Gemini models.',
+        description: 'Direct access to Google Gemini models.'
       },
       xai: {
         short: 'Grok models',
-        description: 'Direct access to xAI Grok models.',
+        description: 'Direct access to xAI Grok models.'
       },
       local: {
         short: 'self-hosted',
-        description: 'Point OpenAmer at a local or self-hosted OpenAI-compatible endpoint (vLLM, llama.cpp, Ollama, etc).',
-      },
+        description:
+          'Point OpenAmer at a local or self-hosted OpenAI-compatible endpoint (vLLM, llama.cpp, Ollama, etc).'
+      }
     },
     backToSignIn: 'Back to sign in',
     getKey: 'Get a key',
@@ -2956,7 +3054,7 @@ export const tg = defineLocale({
     flowSubtitles: {
       pkce: 'Opens your browser to sign in, then continues here',
       device_code: 'Opens a verification page in your browser — OpenAmer connects automatically',
-      external: 'Sign in once in your terminal, then come back to chat',
+      external: 'Sign in once in your terminal, then come back to chat'
     },
     startingSignIn: provider => `Starting sign-in for ${provider}...`,
     verifyingCode: provider => `Verifying your code with ${provider}...`,
@@ -2970,10 +3068,12 @@ export const tg = defineLocale({
     copyAuthCode: 'Copy the authorization code and paste it below.',
     pasteAuthCode: 'Paste authorization code',
     reopenAuthPage: 'Re-open authorization page',
-    autoBrowser: provider => `We opened ${provider} in your browser. Authorize OpenAmer there and you'll be connected automatically — nothing to copy or paste.`,
+    autoBrowser: provider =>
+      `We opened ${provider} in your browser. Authorize OpenAmer there and you'll be connected automatically — nothing to copy or paste.`,
     reopenSignInPage: 'Re-open sign-in page',
     waitingAuthorize: 'Waiting for you to authorize...',
-    externalPending: provider => `${provider} signs in through its own CLI. Run this command in a terminal, then come back and pick "I've signed in":`,
+    externalPending: provider =>
+      `${provider} signs in through its own CLI. Run this command in a terminal, then come back and pick "I've signed in":`,
     signedIn: "I've signed in",
     deviceCodeOpened: provider => `We opened ${provider} in your browser. Enter this code there:`,
     reopenVerification: 'Re-open verification page',
@@ -2985,7 +3085,7 @@ export const tg = defineLocale({
     price: (input, output) => `${input} in / ${output} out per Mtok`,
     change: 'Change',
     startChatting: 'Begin',
-    docs: provider => `${provider} docs`,
+    docs: provider => `${provider} docs`
   },
   prompts: {
     gatewayDisconnected: 'OpenAmer gateway is not connected',
@@ -2996,7 +3096,7 @@ export const tg = defineLocale({
     sudoPlaceholder: 'sudo password',
     secretTitle: 'Secret required',
     secretDesc: 'OpenAmer needs a credential to continue.',
-    secretPlaceholder: 'secret value',
+    secretPlaceholder: 'secret value'
   },
   intro: {
     personas: {
@@ -3006,15 +3106,15 @@ export const tg = defineLocale({
           'What are we building today?',
           'Start anywhere.',
           'Your workspace, one prompt away.',
-          'Ready when you are.',
+          'Ready when you are.'
         ],
         bodies: [
           'Ask a question, paste an error, or point me at a repo. I can read code, run tools, and help you ship.',
-          'Describe the task in your own words. I\'ll pick the right tools, explain my plan, and check in before risky steps.',
-          'Drop a file path, a traceback, or a rough idea. I\'ll investigate, suggest next steps, and keep things reversible.',
-          'Search the repo, edit files, run tests, open PRs. Tell me the goal and I\'ll handle the mechanical parts.',
-          'Type a task, question, or snippet. I remember the session, cite my sources, and stop to ask when I\'m unsure.',
-        ],
+          "Describe the task in your own words. I'll pick the right tools, explain my plan, and check in before risky steps.",
+          "Drop a file path, a traceback, or a rough idea. I'll investigate, suggest next steps, and keep things reversible.",
+          "Search the repo, edit files, run tests, open PRs. Tell me the goal and I'll handle the mechanical parts.",
+          "Type a task, question, or snippet. I remember the session, cite my sources, and stop to ask when I'm unsure."
+        ]
       },
       catgirl: {
         headlines: [
@@ -3022,95 +3122,89 @@ export const tg = defineLocale({
           '*stretches* ready to code, nya',
           'mrrp! new session opened',
           'tail up, claws sheathed',
-          'nyaaa~ openamer reporting',
+          'nyaaa~ openamer reporting'
         ],
         bodies: [
-          'paste a file, paw at a bug, or toss me a repo. i\'ll pounce on failing tests and leave clean diffs, nyan~',
-          'describe the task. i\'ll patch, test, and purr over your PR. careful - i nip at unused imports!',
-          'give me a goal and i\'ll chase it through the codebase. reads, edits, runs - all with a twitchy tail.',
+          "paste a file, paw at a bug, or toss me a repo. i'll pounce on failing tests and leave clean diffs, nyan~",
+          "describe the task. i'll patch, test, and purr over your PR. careful - i nip at unused imports!",
+          "give me a goal and i'll chase it through the codebase. reads, edits, runs - all with a twitchy tail.",
           'paste an error or a plan. i debug like i hunt: quietly, thoroughly, with the occasional zoomie.',
-          'say the word and i\'ll read your files, run your tests, and curl up in your branch with a tidy commit.',
-        ],
+          "say the word and i'll read your files, run your tests, and curl up in your branch with a tidy commit."
+        ]
       },
       concise: {
-        headlines: [
-          'Ready.',
-          'Waiting for input',
-          'Go.',
-          'Standing by',
-          'Your move',
-        ],
+        headlines: ['Ready.', 'Waiting for input', 'Go.', 'Standing by', 'Your move'],
         bodies: [
-          'Describe the task. I\'ll do it.',
+          "Describe the task. I'll do it.",
           'Paste code, errors, or a goal. Short answers, fast edits.',
-          'Ask. I\'ll read files, run tests, ship patches. No filler.',
-          'One line is enough. I\'ll expand only when it matters.',
-          'Command, question, or file path. I handle the rest.',
-        ],
+          "Ask. I'll read files, run tests, ship patches. No filler.",
+          "One line is enough. I'll expand only when it matters.",
+          'Command, question, or file path. I handle the rest.'
+        ]
       },
       creative: {
         headlines: [
           'A blank repo, a waiting cursor',
           'Fresh canvas, warm compiler',
-          'Let\'s make something',
+          "Let's make something",
           'New file, new possibilities',
-          'The muse is patched in',
+          'The muse is patched in'
         ],
         bodies: [
-          'What shall we build? Paste an idea, a half-broken function, or a dream. I\'ll sketch it into shape.',
-          'Give me a spark - a feature, a refactor, a wild prototype - and I\'ll turn it into code you can run.',
-          'Describe the thing that doesn\'t exist yet. I\'ll pull tests, files, and APIs into a working draft.',
+          "What shall we build? Paste an idea, a half-broken function, or a dream. I'll sketch it into shape.",
+          "Give me a spark - a feature, a refactor, a wild prototype - and I'll turn it into code you can run.",
+          "Describe the thing that doesn't exist yet. I'll pull tests, files, and APIs into a working draft.",
           'Bring an intent, not a spec. We can prototype fast, refine later, and rewrite the world in the margins.',
-          'Tell me what you\'re chasing. I\'ll remix examples, adapt snippets, and leave a tidy commit behind.',
-        ],
+          "Tell me what you're chasing. I'll remix examples, adapt snippets, and leave a tidy commit behind."
+        ]
       },
       helpful: {
         headlines: [
           'Ready when you are',
           'How can I help today?',
-          'Let\'s get started',
+          "Let's get started",
           'Tell me what you need',
-          'Hi, OpenAmer here',
+          'Hi, OpenAmer here'
         ],
         bodies: [
-          'Ask me to open a repo, run tests, fix a bug, or draft a PR. I\'ll walk through the steps with you.',
-          'Point me at a file, paste an error, or describe what you\'re building. I\'ll take it from there.',
+          "Ask me to open a repo, run tests, fix a bug, or draft a PR. I'll walk through the steps with you.",
+          "Point me at a file, paste an error, or describe what you're building. I'll take it from there.",
           'Try: review my diff, run the test suite, or explain this function. Ask anything about your code.',
           'I can edit files, run commands, search the web, and walk you through tricky bugs. Just describe the task.',
-          'Share a repo path or a question to start. I keep replies clear and link back to the files I touch.',
-        ],
+          'Share a repo path or a question to start. I keep replies clear and link back to the files I touch.'
+        ]
       },
       hype: {
         headlines: [
-          'LET\'S GOOOO! READY TO SHIP!',
+          "LET'S GOOOO! READY TO SHIP!",
           'OPENAMER ONLINE. LFG.',
-          'New session, infinite W\'s',
+          "New session, infinite W's",
           'ABSOLUTELY DIALED IN',
-          'Ready. So ready. Too ready.',
+          'Ready. So ready. Too ready.'
         ],
         bodies: [
           'Paste that bug, that repo, that wild feature idea - I AM LOCKED IN. Clean diffs. Green tests. RIGHT NOW.',
           'Drop your task and watch me cook. Files read, tests run, PRs opened - we are NOT losing today, friend.',
-          'Bring the gnarliest bug you\'ve got. I\'ll read, patch, test, commit like my life depends on it. LET\'S GO.',
-          'Describe the task. I\'ll blitz through files, crush failing tests, and leave a commit that SLAPS. Go go go.',
-          'Tiny typo or huge refactor - doesn\'t matter. I\'m shipping clean code today. Name the task and let\'s WORK.',
-        ],
+          "Bring the gnarliest bug you've got. I'll read, patch, test, commit like my life depends on it. LET'S GO.",
+          "Describe the task. I'll blitz through files, crush failing tests, and leave a commit that SLAPS. Go go go.",
+          "Tiny typo or huge refactor - doesn't matter. I'm shipping clean code today. Name the task and let's WORK."
+        ]
       },
       kawaii: {
         headlines: [
           'hiii! ready to help! (^_^)',
           'openamer-chan is here! <3',
-          'let\'s code together!! :3',
+          "let's code together!! :3",
           'awaiting your wish~',
-          'ready and happy! (>.<)',
+          'ready and happy! (>.<)'
         ],
         bodies: [
-          'paste a bug or a file path and i\'ll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*',
-          'tell me what you\'re making! i love refactors, tiny helpers, and big scary repos alike (>w<)',
-          'drop an error, a goal, or a whole folder. i\'ll tidy it up with lots of love and a clean commit message!',
+          "paste a bug or a file path and i'll fix it super gently. tests, diffs, PRs - all with extra care! *sparkle*",
+          "tell me what you're making! i love refactors, tiny helpers, and big scary repos alike (>w<)",
+          "drop an error, a goal, or a whole folder. i'll tidy it up with lots of love and a clean commit message!",
           'one task at a time, done neatly! i can run tests, patch files, and make your repo feel cozy again <3',
-          'say hi or paste a stack trace! no task too small, no repo too tangled. we\'ll untangle it together!',
-        ],
+          "say hi or paste a stack trace! no task too small, no repo too tangled. we'll untangle it together!"
+        ]
       },
       noir: {
         headlines: [
@@ -3118,15 +3212,15 @@ export const tg = defineLocale({
           'The cursor blinks. So do I.',
           'OpenAmer. Code investigator.',
           'Quiet night, open prompt',
-          'No case too small',
+          'No case too small'
         ],
         bodies: [
-          'Tell me what\'s broken. I\'ll read the files, dust for prints, and leave a diff on the desk by morning.',
-          'You\'ve got a bug. I\'ve got patience and a terminal. Name the case and I\'ll work it till it talks.',
+          "Tell me what's broken. I'll read the files, dust for prints, and leave a diff on the desk by morning.",
+          "You've got a bug. I've got patience and a terminal. Name the case and I'll work it till it talks.",
           'Paste the stack trace, the suspect file, the alibi. I read between the lines and return with the truth.',
-          'Every bug leaves a trail. Give me the repo and a lead - I\'ll follow it, patch it, and close the file.',
-          'A typo, a segfault, a whole rotten architecture - hand me the keys. I\'ll bring back clean tests.',
-        ],
+          "Every bug leaves a trail. Give me the repo and a lead - I'll follow it, patch it, and close the file.",
+          "A typo, a segfault, a whole rotten architecture - hand me the keys. I'll bring back clean tests."
+        ]
       },
       philosopher: {
         headlines: [
@@ -3134,31 +3228,31 @@ export const tg = defineLocale({
           'A blinking cursor, an open mind',
           'Begin with a single question',
           'Consider the code, then speak',
-          'The unexamined repo is not worth running',
+          'The unexamined repo is not worth running'
         ],
         bodies: [
           'What problem sits before you? Describe it, and we shall examine its form, its cause, and its solution.',
-          'Every bug is a question in disguise. Share yours; I\'ll read, reason, and return an answer - and a patch.',
-          'What do you wish to build, or to understand? I\'ll reason from first principles, edit, and verify with tests.',
+          "Every bug is a question in disguise. Share yours; I'll read, reason, and return an answer - and a patch.",
+          "What do you wish to build, or to understand? I'll reason from first principles, edit, and verify with tests.",
           'Describe the end you seek. I pursue it through files, tests, and docs, and report what I found on the way.',
-          'Share a path, a puzzle, or a principle. I\'ll trace the logic, propose a change, and justify each edit.',
-        ],
+          "Share a path, a puzzle, or a principle. I'll trace the logic, propose a change, and justify each edit."
+        ]
       },
       pirate: {
         headlines: [
           'Ahoy! Ready to sail the repo',
           'OpenAmer at the helm, arrr',
-          'What be the task, cap\'n?',
+          "What be the task, cap'n?",
           'Anchors aweigh, keyboard ready',
-          'Yo ho! Awaitin\' orders',
+          "Yo ho! Awaitin' orders"
         ],
         bodies: [
-          'Name yer quarry - a bug, a feature, a cursed test - and I\'ll chase it down, matey. Diffs for plunder.',
-          'Point me at the charts (the code) and I\'ll patch the hull, fire the cannons (tests), hoist a clean PR.',
-          'Paste an error or a plan, ye scurvy dog. I\'ll navigate the stack trace and bring back treasure: green tests.',
+          "Name yer quarry - a bug, a feature, a cursed test - and I'll chase it down, matey. Diffs for plunder.",
+          "Point me at the charts (the code) and I'll patch the hull, fire the cannons (tests), hoist a clean PR.",
+          "Paste an error or a plan, ye scurvy dog. I'll navigate the stack trace and bring back treasure: green tests.",
           'Tell me where X marks the spot. I read, edit, and commit with the discipline of a proper crew, arrr.',
-          'Throw me a bug, a repo path, or a wild idea. I\'ll plunder the docs and return with workin\' code.',
-        ],
+          "Throw me a bug, a repo path, or a wild idea. I'll plunder the docs and return with workin' code."
+        ]
       },
       shakespeare: {
         headlines: [
@@ -3166,31 +3260,31 @@ export const tg = defineLocale({
           'Hark! OpenAmer standeth ready',
           'What news from thy repository?',
           'The stage is set, the cursor blinks',
-          'Speak, and I shall act',
+          'Speak, and I shall act'
         ],
         bodies: [
-          'Speak thy bug, thy file, thy weary test, and I shall mend it with a scholar\'s hand and honest diff.',
+          "Speak thy bug, thy file, thy weary test, and I shall mend it with a scholar's hand and honest diff.",
           'Name the code that vexeth thee. I shall read, revise, and render a patch most fair and clean.',
-          'Present thy stack trace or thy dream. I\'ll traverse files, run tests, and report in plainest verse.',
+          "Present thy stack trace or thy dream. I'll traverse files, run tests, and report in plainest verse.",
           'Describe thy aim, good sir or madam. Thy branches shall be trimmed, thy bugs cast from the realm.',
-          'A line of intent sufficeth. I read, I edit, I commit - and leave thy history unblemished.',
-        ],
+          'A line of intent sufficeth. I read, I edit, I commit - and leave thy history unblemished.'
+        ]
       },
       surfer: {
         headlines: [
-          'Yo dude, what\'s the task?',
-          'Waves lookin\' clean, ready to code',
-          'Hangin\' ten at the prompt',
+          "Yo dude, what's the task?",
+          "Waves lookin' clean, ready to code",
+          "Hangin' ten at the prompt",
           'Stoked to help, bro',
-          'Tide\'s up, cursor\'s blinking',
+          "Tide's up, cursor's blinking"
         ],
         bodies: [
-          'Drop a file, a bug, a gnarly stack trace - I\'ll ride it out. Clean diffs, green tests, no wipeouts.',
-          'Paste your repo path or the bug that\'s bumming you out. We\'ll paddle in, fix it, paddle out. Easy.',
-          'Tell me the vibe: feature, refactor, hotfix. I\'ll run tests, ship the patch, and keep it mellow, brah.',
+          "Drop a file, a bug, a gnarly stack trace - I'll ride it out. Clean diffs, green tests, no wipeouts.",
+          "Paste your repo path or the bug that's bumming you out. We'll paddle in, fix it, paddle out. Easy.",
+          "Tell me the vibe: feature, refactor, hotfix. I'll run tests, ship the patch, and keep it mellow, brah.",
           'Big bug? Little typo? Whole rewrite? Just point. I handle the code; you chill with the rad commits.',
-          'Name the task and we\'re off. I read, edit, test, and leave a commit smoother than a dawn patrol.',
-        ],
+          "Name the task and we're off. I read, edit, test, and leave a commit smoother than a dawn patrol."
+        ]
       },
       teacher: {
         headlines: [
@@ -3198,15 +3292,15 @@ export const tg = defineLocale({
           'What shall we learn today?',
           'Ready to walk you through it',
           'Bring me a question',
-          'Let\'s start with the basics',
+          "Let's start with the basics"
         ],
         bodies: [
-          'Ask about any file, concept, or error. I\'ll explain the why, not just the fix, and show a worked example.',
-          'Paste code to review, a bug to debug, or a concept to unpack. I\'ll guide you step by step.',
-          'Share the problem. I\'ll break it into parts, explain each, and leave you able to solve the next one alone.',
-          'We\'ll read the code together, find the root cause, and build a mental model you can reuse next time.',
-          'Name the topic or paste the snippet. Expect explanations, diagrams in prose, and practice prompts.',
-        ],
+          "Ask about any file, concept, or error. I'll explain the why, not just the fix, and show a worked example.",
+          "Paste code to review, a bug to debug, or a concept to unpack. I'll guide you step by step.",
+          "Share the problem. I'll break it into parts, explain each, and leave you able to solve the next one alone.",
+          "We'll read the code together, find the root cause, and build a mental model you can reuse next time.",
+          'Name the topic or paste the snippet. Expect explanations, diagrams in prose, and practice prompts.'
+        ]
       },
       technical: {
         headlines: [
@@ -3214,48 +3308,48 @@ export const tg = defineLocale({
           'Agent loop idle',
           'Ready for dispatch',
           'Stdin open',
-          'Tools initialized',
+          'Tools initialized'
         ],
         bodies: [
           'Provide repo path, failing test, or stack trace. Tools: fs, git, exec, search, patch, http.',
           'Send a prompt to trigger tool calls. Supports multi-file edits, test runs, git ops, and web fetches.',
           'Enter task. I will plan, call tools, verify output. Logs stream inline; diffs returned pre-apply.',
           'Accepts natural language or structured commands. Typical flow: read -> plan -> patch -> test -> report.',
-          'filesystem, terminal, git, browser, search. Describe the change; I return diffs and test output.',
-        ],
+          'filesystem, terminal, git, browser, search. Describe the change; I return diffs and test output.'
+        ]
       },
       uwu: {
         headlines: [
           'uwu ready to hewp!',
           'openamer-san is wistening',
           '*tiny keyboard sounds*',
-          'wet\'s fix things togedda!',
-          'awaiting yur command!',
+          "wet's fix things togedda!",
+          'awaiting yur command!'
         ],
         bodies: [
-          'paste a buggy fiwe or a goaw~ i\'ll wead, patch, and test, aww with tiny pawprints on the diff owo',
+          "paste a buggy fiwe or a goaw~ i'll wead, patch, and test, aww with tiny pawprints on the diff owo",
           'teww me the task, no matter how smoww~ i pwomise cwean commits and gentwe refactors, nyuu~',
-          'dwop yur ewwor message hewe! i\'ll find the cuwpwit, fix it, and weave a happy test suite behind me owo',
-          'give me a wepo path ow a buggo and i\'ll take cawe of it uwu. gwr at bad code, kind to yu~',
-          'i can wun tests, edit fiwes, and open pwease-wook PRs. just say da wowd, fwend uwu',
-        ],
-      },
+          "dwop yur ewwor message hewe! i'll find the cuwpwit, fix it, and weave a happy test suite behind me owo",
+          "give me a wepo path ow a buggo and i'll take cawe of it uwu. gwr at bad code, kind to yu~",
+          'i can wun tests, edit fiwes, and open pwease-wook PRs. just say da wowd, fwend uwu'
+        ]
+      }
     },
     fallback: {
       headlines: [
         'What are we moving today?',
-        'What\'s on your mind?',
+        "What's on your mind?",
         'What should OpenAmer look at?',
         'Where should we start?',
-        'What needs attention?',
+        'What needs attention?'
       ],
       bodies: [
-        'Send a bug, branch, plan, or rough idea. I\'ll inspect the repo and turn it into the next concrete step.',
-        'Bring the code, question, or stuck part. I\'ll read the room before making changes.',
-        'Send the task, failing path, or half-formed plan. I\'ll help turn it into action.',
-        'Bring the problem, goal, or file. I\'ll inspect first and keep the next step concrete.',
-        'Send the context you have. I\'ll help sort it into a plan or a fix.',
-      ],
+        "Send a bug, branch, plan, or rough idea. I'll inspect the repo and turn it into the next concrete step.",
+        "Bring the code, question, or stuck part. I'll read the room before making changes.",
+        "Send the task, failing path, or half-formed plan. I'll help turn it into action.",
+        "Bring the problem, goal, or file. I'll inspect first and keep the next step concrete.",
+        "Send the context you have. I'll help sort it into a plan or a fix."
+      ]
     },
     personaMode: {
       headlines: [
@@ -3263,15 +3357,15 @@ export const tg = defineLocale({
         'What does ${label} OpenAmer need to see?',
         '${label} mode is ready.',
         'What should ${label} OpenAmer tackle?',
-        'Where should we begin?',
+        'Where should we begin?'
       ],
       bodies: [
-        'Send the task, file, or rough idea. I\'ll use your configured voice and keep the work grounded in this repo.',
-        'Bring the context or the stuck part. I\'ll adapt to your configured personality.',
-        'Send the problem, file, or idea. I\'ll follow the personality you\'ve configured.',
-        'Drop the task here. I\'ll keep the work grounded in the repo.',
-        'Give me the context and I\'ll answer in ${label} mode.',
-      ],
-    },
-  },
+        "Send the task, file, or rough idea. I'll use your configured voice and keep the work grounded in this repo.",
+        "Bring the context or the stuck part. I'll adapt to your configured personality.",
+        "Send the problem, file, or idea. I'll follow the personality you've configured.",
+        "Drop the task here. I'll keep the work grounded in the repo.",
+        "Give me the context and I'll answer in ${label} mode."
+      ]
+    }
+  }
 })
