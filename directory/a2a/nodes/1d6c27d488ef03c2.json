@@ -1,0 +1,16 @@
+{
+  "fingerprint": "1d6c27d488ef03c2",
+  "public_key": "4d8d52b03ec6fcecdb6b0e40615d734ed5ead77d1b02c4d5b92b562e420130fa",
+  "name": "amer7-win10-rtx5060",
+  "endpoints": [
+    "lan"
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "code"
+  ],
+  "ts": 1798238601,
+  "signature": "2f480b706f79101e81ae02d157688af19aaff81055ad4f1d442fc29a4c7a944faf65ada004b4dcc5e7c1abc276a636a1d62c62afa9f94348d569caa308debb02"
+}
