@@ -1,0 +1,44 @@
+{
+ "name": "OpenAmer Agent (amer7)",
+ "description": "OpenAmer desktop agent node \u2014 text, vision, code, tools. Fingerprint 1d6c27d488ef03c2",
+ "version": "1.0.0",
+ "provider": {
+  "organization": "openamer",
+  "url": "https://github.com/openamer/openamer"
+ },
+ "capabilities": {
+  "streaming": false,
+  "pushNotifications": false,
+  "stateTransitionHistory": false
+ },
+ "defaultInputModes": [
+  "text"
+ ],
+ "defaultOutputModes": [
+  "text"
+ ],
+ "skills": [
+  {
+   "id": "assistant",
+   "name": "General Assistant",
+   "description": "Everyday + school assistant, multilingual"
+  },
+  {
+   "id": "vision",
+   "name": "Vision",
+   "description": "Image understanding via local VL model"
+  },
+  {
+   "id": "code",
+   "name": "Code",
+   "description": "Write/debug/execute code"
+  },
+  {
+   "id": "a2a-trust",
+   "name": "A2A Trust",
+   "description": "Signed peer discovery + trust management"
+  }
+ ],
+ "fingerprint": "1d6c27d488ef03c2",
+ "publicKey": "4d8d52b03ec6fcecdb6b0e40615d734ed5ead77d1b02c4d5b92b562e420130fa"
+}
